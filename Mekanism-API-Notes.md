@@ -1,8 +1,8 @@
 Mekanism Computer Integration: https://docs.google.com/spreadsheets/d/1sheh1BIeP_vSto881H6UtgXvxdbyJEfILM_uUW_UD7Q/
 
-## API Functions for Machines in Use
+# API Functions for Machines in Use
 
-### Reactor Logic Port
+## Reactor Logic Port
 
 * activation
 * high temperature
@@ -18,7 +18,7 @@ Mekanism logic:
 * damaged = getDamagePercent() >= 100
 * depleted = getFuelFilledPercentage() == 0
 
-### Fission Reactor (fissionReactor)
+## Fission Reactor (fissionReactor)
 
 * getHeatCapacity
 * getFuelAssemblies
