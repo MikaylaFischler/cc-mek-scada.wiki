@@ -59,7 +59,7 @@ Mekanism logic:
 * setBurnRate
 * activate
 
-## Boiler
+## Boiler (boiler)
 
 * getSuperheaters
 * getBoilCapacity
@@ -90,7 +90,7 @@ Mekanism logic:
 * getCooledCoolantNeeded
 * getCooledCoolantFilledPercentage
 
-## Turbine
+## Turbine (turbine)
 
 * getCoils
 * getBlades
