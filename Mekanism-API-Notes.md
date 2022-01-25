@@ -27,34 +27,27 @@ Mekanism logic:
 * getWasteCapacity
 * getCoolantCapacity
 * getHeatedCoolantCapacity
-
 * getStatus
 * getHeatingRate
 * getTemperature
 * getDamagePercent
 * getBoilEfficiency
 * getEnvironmentalLoss
-
 * getFuel
 * getFuelNeeded
 * getFuelFilledPercentage
-
 * getWaste
 * getWasteNeeded
 * getWasteFilledPercentage
-
 * getCoolant = ['name': mekanism:sodium, 'amount': 45000000]
 * getCoolantNeeded
 * getCoolantFilledPercentage
-
 * getHeatedCoolant
 * getHeatedCoolantNeeded
 * getHeatedCoolantFilledPercentage
-
 * getBurnRate
 * getActualBurnRate
 * getMaxBurnRate
-
 * scram
 * setBurnRate
 * activate
@@ -67,25 +60,19 @@ Mekanism logic:
 * getWaterCapacity
 * getHeatedCoolantCapacity
 * getCooledCoolantCapacity
-
 * getTemperature
 * getEnvironmentalLoss
-
 * getBoilRate
 * getMaxBoilRate
-
 * getSteamNeeded
 * getSteam
 * getSteamFilledPercentage
-
 * getWater
 * getWaterNeeded
 * getWaterFilledPercentage
-
 * getHeatedCoolant
 * getHeatedCoolantNeeded
 * getHeatedCoolantFilledPercentage
-
 * getCooledCoolant
 * getCooledCoolantNeeded
 * getCooledCoolantFilledPercentage
@@ -99,15 +86,12 @@ Mekanism logic:
 * getCondensers
 * getDumpingMode
 * getSteamCapacity
-
 * getProductionRate
 * getMaxProduction
 * getLastSteamInputRate
-
 * getFlowRate
 * getMaxFlowRate
 * getMaxWaterOutput
-
 * getSteam
 * getSteamNeeded
 * getSteamFilledPercentage
