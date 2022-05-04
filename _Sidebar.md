@@ -10,5 +10,7 @@
    1. PPM - Protected Peripherals Manager
    1. ISS - Internal Safety System
    1. RSIO - Redstone I/O
-3. **Notes**
+3. **Control Room User Manual**
+   1. Alarms
+4. **Notes**
    1. [Mekanism API Notes](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Mekanism-API-Notes)
