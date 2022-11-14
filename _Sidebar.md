@@ -3,13 +3,14 @@
 1. **Device Feature Lists**
    1. Reactor PLC
    1. RTUs
-   1. Supervisory Computers
-   1. Coordinator
+   1. Supervisory Computer
+   1. Coordinator Computer
    1. Pocket
-2. **Core Component Feature Lists**
+2. **Core Components**
+   1. RPS - Reactor Protection System
    1. PPM - Protected Peripherals Manager
-   1. ISS - Internal Safety System
    1. RSIO - Redstone I/O
+   1. Comms & Crypto
 3. **Control Room User Manual**
    1. [Alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
 4. **Notes**
