@@ -10,7 +10,7 @@
 
 [General Electric Systems Technology Manual, Chapter 3.3: Feedwater Control System](https://www.nrc.gov/docs/ML1125/ML11258A319.pdf)
 
-# Control Room Design
+## Control Room Design
 
 [IAEA-TECDOC-812: Control room systems design for nuclear power plants](https://inis.iaea.org/collection/NCLCollectionStore/_Public/27/002/27002051.pdf)
 
