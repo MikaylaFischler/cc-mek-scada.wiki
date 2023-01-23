@@ -14,5 +14,6 @@
 3. **Control Room User Manual**
    1. [Alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
 4. **Notes**
+   1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
    1. [Mekanism API Notes](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Mekanism-API-Notes)
    1. [Design & Regulatory References](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Design-and-Regulatory-References)
