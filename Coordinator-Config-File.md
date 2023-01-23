@@ -18,7 +18,7 @@ Fields in the `coord.settings` configuration file. These don't need to be user m
   * `gen_target` = target generation rate
   * `limits` = table of unit limits (fractional format)
 
-#### WASTE_MODES
+### WASTE_MODES
 * `type` table
 * `length` number of units
 * `contents` table of `types.WASTE_MODE` integers
