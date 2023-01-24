@@ -1,14 +1,16 @@
+Here are some terms specific to this application in addition to general good-to-know terms.
+
 # Control Room Terms
 
-* **RPS**: Reactor Protection System
+* **ACK**: Alarm ACKnowledge
+* **Nominal**: Normal operation
+* **PPM**: Protected Peripheral Manager
 * **RCP**: Reactor Coolant Pump (not a literal component, using real-world terminology to describe coolant flow
 * **RCS**: Reactor Coolant System
-* **ACK**: Alarm ACKnowledge
-* **PPM**: Protected Peripheral Manager
-
+* **RPS**: Reactor Protection System
 * **Transient**: A change in state from normal operation
 
 # Software Terms
 
 ## Control System
-`br10` is the burn rate converted by `math.floor(burn_rate * 10.0)` to get it as an integer. This makes math/checks easier.
+* **br10**: This is the burn rate converted by `math.floor(burn_rate * 10.0)` to get it as an integer. This makes math/checks easier.
