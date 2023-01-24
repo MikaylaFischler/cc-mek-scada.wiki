@@ -12,7 +12,7 @@
    1. RSIO - Redstone I/O
    1. Comms & Crypto
 3. **Control Room User Manual**
-   1. [Alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
+   1. [Annunciator Panels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
 4. **Notes**
    1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
    1. [Process Closed Loop Controller](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller)
