@@ -15,6 +15,8 @@ Here are some terms specific to this application in addition to general good-to-
 * **Nominal**: Normal operation
 * **Ringback**: An indication that an alarm had gone off so that the operator is aware, even if the alarm condition is no longer met
 * **Transient**: A change in state from normal operation
+* **Tripped**: An alarm condition has been met and is still met
+* **Tripping**: An alarm condition is met but has not met the minimum time before a condition is deemed a problem
 
 # Software Terms
 
