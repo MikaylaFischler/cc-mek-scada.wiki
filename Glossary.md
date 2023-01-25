@@ -2,13 +2,18 @@ Here are some terms specific to this application in addition to general good-to-
 
 # Control Room Terms
 
+## Abbreviations
+
 * **ACK**: Alarm ACKnowledge
 * **Nominal**: Normal operation
 * **PPM**: Protected Peripheral Manager
 * **RCP**: Reactor Coolant Pump (not a literal component, using real-world terminology to describe coolant flow
 * **RCS**: Reactor Coolant System
-* **Ringback**: An indication that an alarm had gone off so that the operator is aware, even if the alarm condition is no longer met
 * **RPS**: Reactor Protection System
+
+## Terminology
+
+* **Ringback**: An indication that an alarm had gone off so that the operator is aware, even if the alarm condition is no longer met
 * **Transient**: A change in state from normal operation
 
 # Software Terms
