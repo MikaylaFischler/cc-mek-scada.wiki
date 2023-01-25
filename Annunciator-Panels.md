@@ -16,7 +16,7 @@
 * **No Fuel**: There is 0mB of fuel present
 * **Coolant Level Low Low**: Cooled coolant (water or sodium) level is below 2%
 * **PPM Fault**: A ComputerCraft peripheral problem has occurred, reactor SCRAM may not be possible
-* **Tiemout**: The supervisor took too long to respond to the PLC
+* **Timeout**: The supervisor took too long to respond to the PLC
 * **System Failure**: The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
 
 ### RCS Panel
