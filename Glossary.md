@@ -7,6 +7,7 @@ Here are some terms specific to this application in addition to general good-to-
 * **PPM**: Protected Peripheral Manager
 * **RCP**: Reactor Coolant Pump (not a literal component, using real-world terminology to describe coolant flow
 * **RCS**: Reactor Coolant System
+* **Ringback**: An indication that an alarm had gone off so that the operator is aware, even if the alarm condition is no longer met
 * **RPS**: Reactor Protection System
 * **Transient**: A change in state from normal operation
 
