@@ -3,11 +3,13 @@
 ## Unit Annunciator
 
 ### Main Panel
+![image](https://user-images.githubusercontent.com/2926271/216485979-5ef8e2fb-f7b7-47d0-bbd8-6dd9c768d1de.png)
 * **Reactor SCRAM**: Reactor was SCRAMed, and that command is being applied continuously until the RPS is reset, enable not possible
 * **Manual Reactor SCRAM**: Reactor was SCRAMed by the operator, this condition will also light up RPS Trip on the RPS panel
 * **Auto Reactor SCRAM**: Reactor was SCRAMed by the facility process controller, see main display for cause
 
 ### RPS Panel
+![image](https://user-images.githubusercontent.com/2926271/216486022-4b5b9e34-9d5b-4bf7-8057-8d269db254a9.png)
 * **RPS Trip**: Reactor Protection System has tripped, see below items for the cause (or Manual/Auto trip on main panel)
 * **Damage Critical**: The core has sustained at least 90% damage
 * **Excess Heated Coolant**: The heated coolant level has exceeded 95% full, this is symptomatic of low coolant flow
@@ -20,5 +22,6 @@
 * **System Failure**: The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
 
 ### RCS Panel
+![image](https://user-images.githubusercontent.com/2926271/216486257-fdcbe142-15bd-431e-b377-3c0c2ad3e825.png)
 * **Turbine Trip**: Turbine has stopped moving during operation
 
