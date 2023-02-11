@@ -1,4 +1,4 @@
-The facility process controller uses a PID control system. Error is rounded to even kFE to 0 the error at low values to avoid integral windup. Additionally, when the controller output is saturated, the integrator accumulator is put on pause to avoid integral windup.
+The facility process controller uses a [PID](https://en.wikipedia.org/wiki/PID_controller) control system. Error is rounded to even kFE to 0 the error at low values to avoid integral windup. Additionally, when the controller output is saturated, the integrator accumulator is put on pause to avoid integral windup.
 
 ### Charge Level PD Controller
 
