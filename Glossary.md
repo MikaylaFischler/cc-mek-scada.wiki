@@ -21,4 +21,4 @@ Here are some terms specific to this application in addition to general good-to-
 # Software Terms
 
 ## Control System
-* **br10**: This is the burn rate converted by `math.floor(burn_rate * 10.0)` to get it as an integer. This makes math/checks easier.
+* **br100**: This is the burn rate converted by `math.floor(burn_rate * 100.0)` to get it as an integer. This makes math/checks easier.
