@@ -15,6 +15,7 @@
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
    1. [Annunciator Panels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
 4. **Notes**
+   1. [Known Issues](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues)
    1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
    1. [Process Closed Loop Controller](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller)
    1. [Mekanism API Notes](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Mekanism-API-Notes)
