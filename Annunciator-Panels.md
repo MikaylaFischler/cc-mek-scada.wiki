@@ -11,7 +11,8 @@
 * **Auto Reactor SCRAM**: Reactor was SCRAMed by the facility process controller, see main display for cause
 
 ### RPS Panel
-![image](https://user-images.githubusercontent.com/2926271/216486022-4b5b9e34-9d5b-4bf7-8057-8d269db254a9.png)
+<img width="526" alt="image" src="https://user-images.githubusercontent.com/2926271/221377225-ee922e87-db9c-4195-87d0-7c7d68943273.png">
+
 * **RPS Trip**: Reactor Protection System has tripped, see below items for the cause (or Manual/Auto trip on main panel)
 * **Damage Critical**: The core has sustained at least 90% damage
 * **Excess Heated Coolant**: The heated coolant level has exceeded 95% full, this is symptomatic of low coolant flow
