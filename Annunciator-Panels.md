@@ -3,7 +3,9 @@
 ## Unit Annunciator
 
 ### Main Panel
-![image](https://user-images.githubusercontent.com/2926271/216485979-5ef8e2fb-f7b7-47d0-bbd8-6dd9c768d1de.png)
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221377084-0fa9f085-3594-4f58-841d-818969225d90.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221377096-5af8a181-22e8-4792-9819-929703e86968.png">
+
 * **Reactor SCRAM**: Reactor was SCRAMed, and that command is being applied continuously until the RPS is reset, enable not possible
 * **Manual Reactor SCRAM**: Reactor was SCRAMed by the operator, this condition will also light up RPS Trip on the RPS panel
 * **Auto Reactor SCRAM**: Reactor was SCRAMed by the facility process controller, see main display for cause
