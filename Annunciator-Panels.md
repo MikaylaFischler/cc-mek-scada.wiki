@@ -1,6 +1,9 @@
 # Control Room Annunciator Panels
 
-## Unit Annunciator
+## Facility Annunciator Panel
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/2926271/221378549-4fcc9a01-2b00-4d6e-b437-7d3864c78683.png">
+
+## Unit Annunciator Panels
 
 ### Main Panel
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221377084-0fa9f085-3594-4f58-841d-818969225d90.png">
