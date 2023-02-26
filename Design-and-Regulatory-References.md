@@ -28,3 +28,9 @@
 [Advanced Alarm Systems: Revision of Guidance and Its Technical Basis](https://www.nrc.gov/docs/ML0037/ML003770903.pdf)
 
 [e2s - References And Guidelines](https://www.e2s.com/references-and-guidelines/listen-and-download-alarm-tones)
+
+# Minecraft Resources
+
+[Fission Reactor](https://wiki.aidancbrady.com/wiki/Fission_Reactor)
+
+[Environment Detector](https://docs.intelligence-modding.de/peripherals/environment_detector/)
