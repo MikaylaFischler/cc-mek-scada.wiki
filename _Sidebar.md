@@ -17,6 +17,7 @@
    1. [Alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
    1. [System Views](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views)
    1. [Operating Procedure](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Operating-Procedure)
+   1. [Status Messages](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Status-Messages)
 4. **Notes**
    1. [Known Issues](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues)
    1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
