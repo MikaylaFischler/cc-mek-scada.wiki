@@ -14,9 +14,13 @@
 3. **Control Room User Manual**
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
    1. [Annunciator Panels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
+   1. [Alarms]()
+   1. [System Views]()
+   1. [Operating Procedure]()
 4. **Notes**
    1. [Known Issues](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues)
    1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
    1. [Process Closed Loop Controller](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller)
-   1. [Mekanism API Notes](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Mekanism-API-Notes)
+   1. Startup Rate High
    1. [Design & Regulatory References](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Design-and-Regulatory-References)
+   1. [Mekanism API Notes](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Mekanism-API-Notes)
