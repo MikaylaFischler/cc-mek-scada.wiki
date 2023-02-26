@@ -6,7 +6,6 @@ Here are some terms specific to this application in addition to general good-to-
 
 * **ACK**: Alarm ACKnowledge
 * **PPM**: Protected Peripheral Manager
-* **RCP**: Reactor Coolant Pump (not a literal component, using real-world terminology to describe coolant flow
 * **RCS**: Reactor Coolant System
 * **RPS**: Reactor Protection System
 
