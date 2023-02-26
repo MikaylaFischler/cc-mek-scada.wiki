@@ -70,6 +70,19 @@ The blue tag next to RCS transient and turbine trip indicates those are tied to 
 
 A speaker is used to play auditory alarms to accompany the alarm lights. For the sake of everyone's ears, alarms do not stack up. Multiple different sine waves start sounding really bad if you add them all together, so that is minimized by only playing alarms in combination that sound okay together.
 
+### Tones
+
+* `T_340Hz_Int_2Hz` → 340Hz @ 2Hz Intermittent
+* `T_544Hz_440Hz_Alt` → 544Hz 100mS / 440Hz 400mS Alternating
+* `T_660Hz_Int_125ms` → 660Hz @ 125ms On 125ms Off
+* `T_745Hz_Int_1Hz` → 745Hz @ 1Hz Intermittent
+* `T_800Hz_Int` → 800Hz @ 0.25s On 1.75s Off
+* `T_800Hz_1000Hz_Alt` → 800/1000Hz @ 0.25s Alternating
+* `T_1000Hz_Int` → 1KHz 1s on, 1s off Intermittent
+* `T_1800Hz_Int_4Hz` → 1.8KHz @ 4Hz Intermittent
+
+### Tone Assignments
+
 * `Containment Breach` → 1.8KHz @ 4Hz Intermittent
 * `Containment Radiation` → 800/1000Hz @ 0.25s Alternating
 * `Critical Damage` → 660Hz @ 125ms On 125ms Off
@@ -82,3 +95,20 @@ A speaker is used to play auditory alarms to accompany the alarm lights. For the
 * `RPS Transient` → 1KHz 1s on, 1s off Intermittent
 * `RCS High Waste` → 800Hz @ 0.25s On 1.75s Off
 * `Turbine Trip` → 745Hz @ 1Hz Intermittent
+
+### Preemption
+
+* `Containment Breach` takes priority and will play instead of any other alarms.
+* otherwise
+  * `Critical Damage`
+  * `RPS Transient` (and disable T_340Hz_Int_2Hz)
+  * if not critical damage:
+     1. `Reactor Damage` or `Reactor Over Temp` or `Reactor Waste Leak`
+     2. `Turbine Trip`
+     3. `Reactor Lost`
+     4. `Reactor High Temp` or `Reactor High Waste` or `RCS Transient`
+  
+`Containment Radiation` will always play in synchrony with any other alarms, including `Containment Breach`. In order to avoid bad audio combinations:
+* Disable `RPS Transient` alarm if active due to conflict
+* Re-enable `Reactor Lost` alarm due to no longer conflicting with `RPS Transient` (if alarm is active)
+* Also disable T_745Hz_Int_1Hz, T_800Hz_Int, T_1000Hz_Int
