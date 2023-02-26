@@ -68,4 +68,17 @@ The blue tag next to RCS transient and turbine trip indicates those are tied to 
 
 ## Alarm Sounder
 
-A speaker is used to play auditory alarms to accompany the alarm lights.
+A speaker is used to play auditory alarms to accompany the alarm lights. For the sake of everyone's ears, alarms do not stack up. Multiple different sine waves start sounding really bad if you add them all together, so that is minimized by only playing alarms in combination that sound okay together.
+
+* `Containment Breach` → 1.8KHz @ 4Hz Intermittent
+* `Containment Radiation` → 800/1000Hz @ 0.25s Alternating
+* `Critical Damage` → 660Hz @ 125ms On 125ms Off
+* `Reactor Lost` → 340Hz @ 2Hz Intermittent
+* `Reactor Damage` → 544Hz 100mS / 440Hz 400mS Alternating
+* `Reactor Over Temp` → 544Hz 100mS / 440Hz 400mS Alternating
+* `Reactor High Temp` → 800Hz @ 0.25s On 1.75s Off
+* `Reactor Waste Leak` → 544Hz 100mS / 440Hz 400mS Alternating
+* `Reactor High Waste` → 800Hz @ 0.25s On 1.75s Off
+* `RPS Transient` → 1KHz 1s on, 1s off Intermittent
+* `RCS High Waste` → 800Hz @ 0.25s On 1.75s Off
+* `Turbine Trip` → 745Hz @ 1Hz Intermittent
