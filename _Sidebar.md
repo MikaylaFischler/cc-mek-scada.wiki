@@ -14,7 +14,7 @@
 3. **Control Room User Manual**
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
    1. [Annunciator Panels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
-   1. [Alarms]()
+   1. [Alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
    1. [System Views]()
    1. [Operating Procedure]()
 4. **Notes**
