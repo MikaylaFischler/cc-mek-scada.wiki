@@ -51,7 +51,7 @@ This display dynamically scales based on the number of boilers and turbines. The
 <img width="265" alt="image" src="https://user-images.githubusercontent.com/2926271/221395747-80206d35-4adf-41a7-8451-77f5b1e9db17.png">
 <img width="751" alt="image" src="https://user-images.githubusercontent.com/2926271/221395739-1f54eaa4-305e-4356-a85c-4c74033837b9.png">
 
-Facility level SCRAM and alarm ACK (ack all alarms for all units) are to the left of the process controls, above the facility annunciator.
+Facility level SCRAM and alarm ACK (ack all alarms for all units) are to the left of the process controls, above the [facility annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#facility-annunciator-panel).
 
 ### Induction Matrix
 
