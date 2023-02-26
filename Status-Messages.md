@@ -2,6 +2,14 @@
 
 ## Facility Process Control Statuses
 
+> "UNKNOWN", "awaiting data..."
+
+Supervisor data has not been received.
+
+> "START UP", "initializing..."
+
+Initial status of facility before evaluating system state.
+
 ## Unit Statuses
 
 ### Disconnected
