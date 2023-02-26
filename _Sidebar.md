@@ -6,12 +6,12 @@
    1. Supervisory Computer
    1. Coordinator Computer
    1. Pocket
-2. **Core Components**
+2. **Core System Components**
    1. RPS - Reactor Protection System
    1. PPM - Protected Peripherals Manager
    1. RSIO - Redstone I/O
    1. Comms & Crypto
-3. **Control Room User Manual**
+3. **User Manual**
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
    1. [System Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup)
    1. [Redstone Waste Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup)
