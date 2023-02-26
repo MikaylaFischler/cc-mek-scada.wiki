@@ -2,13 +2,15 @@
 
 ## Unit Alarms
 
-### Timely Alarms
+### `TIMELY` Alarms
 
 Timely alarms should be looked at, but as their name implies are not as urgent as the others.
-* RPS Transient: An RPS trip has occurred that was not due to manual operator SCRAM or a timeout
-* RCS Transient: RCS transient conditions have been met (see below)
+* `Reactor Lost`: In isolation this generally isn't a big deal (probably a timeout, or something got turned off), but it could be bad, so it's up to operator discretion. If the reactor was at high damage, then `Containment Breach` will be tripped as well, which is a `CRITICAL` alarm
+* `Reactor High Temp`: Reactor temperature at or exceeded 1150K
+* `RPS Transient`: An RPS trip has occurred that was not due to manual operator SCRAM or a timeout
+* `RCS Transient`: RCS transient conditions have been met (see below)
 
-#### RCS Transient Conditions
+#### `RCS Transient` Conditions
 
 An RCS transient is caused by any of the following per the [Annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
 * Reactor coolant level low
@@ -21,6 +23,10 @@ An RCS transient is caused by any of the following per the [Annunciator](https:/
   * Boil rate mismatch
   * Coolant feed mismatch
   * Steam feed mismatch
+
+### `URGENT` Alarms
+### `EMERGENCY` Alarms
+### `CRITICAL` Alarms
 
 ## Alarm Panel
 
