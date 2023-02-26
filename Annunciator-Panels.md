@@ -8,14 +8,14 @@
 * **Radiation Monitor**: [green] The facility radiation monitor is connected
 * **Configured Units Ready**: [green] All units configured for auto control are ready for auto control
 * **Process Active**: [green] Automatic process control is active
-* **Process Ramping**: [white, blinking] Automatic process control is performing an initial ramp-up of the reactors for later PID control (generation and charge mode)
+* **Process Ramping**: [white, 4Hz] Automatic process control is performing an initial ramp-up of the reactors for later PID control (generation and charge mode)
 * **Min/Max Burn Rate**: [yellow] Auto control has either commanded 0 mB/t or the maximum total burn rate available
-* **Automatic SCRAM**: [red] Process control triggered an automatic SCRAM of all assigned units
-* **Matrix Disconnected**: [red] Automatic SCRAM occurred to loss of induction matrix connection
-* **Matrix Charge High**: [red] Automatic SCRAM occurred to induction matrix charge exceeding acceptable limit
-* **Unit Critical Alarm**: [red] Automatic SCRAM occurred to critical level unit alarm
-* **Facility Radiation High**: [red] Automatic SCRAM occurred to high facility radiation levels
-* **Gen. Control Fault**: [red] Automatic SCRAM occurred to a loss of an assigned units
+* **Automatic SCRAM**: [red, 4Hz] Process control triggered an automatic SCRAM of all assigned units
+* **Matrix Disconnected**: [red, 2Hz] Automatic SCRAM occurred to loss of induction matrix connection
+* **Matrix Charge High**: [red, 2Hz] Automatic SCRAM occurred to induction matrix charge exceeding acceptable limit
+* **Unit Critical Alarm**: [red, 4Hz] Automatic SCRAM occurred to critical level unit alarm
+* **Facility Radiation High**: [red, 4Hz] Automatic SCRAM occurred to high facility radiation levels
+* **Gen. Control Fault**: [red, 2Hz] Automatic SCRAM occurred to a loss of an assigned units
 
 
 ## Unit Annunciator Panels
@@ -32,32 +32,46 @@
 * **Reactor SCRAM**: [red] Reactor was SCRAMed, and that command is being applied continuously until the RPS is reset, enable not possible
 * **Manual Reactor SCRAM**: [red] Reactor was SCRAMed by the operator, this condition will also light up RPS Trip on the RPS panel
 * **Auto Reactor SCRAM**: [red] Reactor was SCRAMed by the facility process controller, see main display for cause
-* **Radiation Warning**: Radiation levels are above normal background radiation (> 10 uSv/hr)
-* **RCP Trip**: Reactor coolant "pump" trip (RPS tripped on excess heated coolant or no coolant)
+* **Radiation Warning**: [yellow] Radiation levels are above normal background radiation (> 10 uSv/hr)
+* **RCP Trip**: [red] Reactor coolant "pump" trip (RPS tripped on excess heated coolant or no coolant)
 * **RCS Flow Low**: [yellow] Reactor cooled coolant level is falling by more than 2 mB/t
 * **Coolant Level Low**: [yellow] Reactor cooled coolant level is less than 40% full
-* **Reactor Temp High**: Reactor temperature is greater than 1000K
-* **Reactor High Delta T**: Reactor temperature is rising by more than 50K per second
-* **Fuel Input Rate Low**: Reactor fuel level is falling by more than 1 mB/t or is less than or equal to 5% full
-* **Waste Line Occlusion**: Reactor waste level is rising by more than 1 mB/t or is greater than or equal to 85% full
-* **Startup Rate High**: System computes this burn rate requires that extra coolant is buffered in pipes in order to not overheat (see the page on this for more information)
+* **Reactor Temp High**: [red] Reactor temperature is greater than 1000K
+* **Reactor High Delta T**: [yellow] Reactor temperature is rising by more than 50K per second
+* **Fuel Input Rate Low**: [yellow] Reactor fuel level is falling by more than 1 mB/t or is less than or equal to 5% full
+* **Waste Line Occlusion**: [yellow] Reactor waste level is rising by more than 1 mB/t or is greater than or equal to 85% full
+* **Startup Rate High**: [yellow] System computes this burn rate requires that extra coolant is buffered in pipes in order to not overheat (see the page on this for more information)
 
 ### RPS Panel
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/2926271/221377225-ee922e87-db9c-4195-87d0-7c7d68943273.png">
 
-* **RPS Trip**: Reactor Protection System has tripped, see below items for the cause (or Manual/Auto trip on main panel)
-* **Damage Critical**: The core has sustained at least 90% damage
-* **Excess Heated Coolant**: The heated coolant level has exceeded 95% full, this is symptomatic of low coolant flow
-* **Excess Waste**: The waste level has exceeded 80% full
-* **Core Temperature High**: The core temperature has exceeded 1200K
-* **No Fuel**: There is 0% fuel available
-* **Coolant Level Low Low**: Cooled coolant (water or sodium) level is below 10%
-* **PPM Fault**: A ComputerCraft peripheral problem has occurred, reactor SCRAM may not be possible
-* **Connection Timeout**: The supervisor took too long to respond to the PLC
-* **System Failure**: The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
+* **RPS Trip**: [red, 4Hz] Reactor Protection System has tripped, see below items for the cause (or Manual/Auto trip on main panel)
+* **Damage Critical**: [red, 4Hz] The core has sustained at least 90% damage
+* **Excess Heated Coolant**: [yellow] The heated coolant level has exceeded 95% full, this is symptomatic of low coolant flow
+* **Excess Waste**: [yellow] The waste level has exceeded 80% full
+* **Core Temperature High**: [red, 4Hz] The core temperature has exceeded 1200K
+* **No Fuel**: [yellow] There is 0% fuel available
+* **Coolant Level Low Low**: [yellow] Cooled coolant (water or sodium) level is below 10%
+* **PPM Fault**: [yellow, 2Hz] A ComputerCraft peripheral problem has occurred, reactor SCRAM may not be possible
+* **Connection Timeout**: [yellow, 2Hz] The supervisor took too long to respond to the PLC
+* **System Failure**: [orange, 2Hz] The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
 
 ### RCS Panel
-<img width="338" alt="image" src="https://user-images.githubusercontent.com/2926271/221378481-ac91720a-788f-48e1-be02-d4fb5183d3ef.png">
+<img width="395" alt="image" src="https://user-images.githubusercontent.com/2926271/221389596-1292e870-90fa-410b-8c88-e21b60013330.png">
+<img width="395" alt="image" src="https://user-images.githubusercontent.com/2926271/221389579-00d5a7d8-2fb3-410c-93f6-0bb9ccad1d71.png">
 
-* **Turbine Trip**: Turbine has stopped moving during operation
+* **RCS Hardware Fault**: [yellow] A boiler/turbine RTU has faulted
+* **Emergency Coolant**: [white, green] Off if no emergency coolant redstone output is available, white if valve is closed, green if valve is opened (coolant is allowed to flow)
+* **Coolant Feed Mismatch**: [yellow] Coolant system is accumulating heated coolant or losing cooled coolant
+* **Boil Rate Mismatch**: [yellow] The total heating rate of the reactor is more than 4% off from the steam input rate of the turbines OR for sodium setups, the boiler boil rates are more than 4% off from the steam input rate of the turbines
+* **Steam Feed Mismatch**: [yellow] There is an above tolerance (default 10mB/t) difference between turbine flow and steam input rates or boilers/the reactor are gaining steam or losing water
+* **Max Water Return Feed**: [yellow] The turbines are condensing the max rate of water that they can per the build
+* **Turbine Trip**: [red, 4Hz] Turbine has stopped moving during operation, cannot cool heated coolant reactor
 
+#### Machine-Specific Checks
+These are "tagged" by IDs to their right, such as B1 being Boiler #1, T2 being Turbine #2 (as configured on the RTU, not arbitrary)
+* **Water Level Low**: [red] Boiler water level < 40%
+* **Heating Rate Low**: [yellow] Boiler heating rate insufficient to reach boiling temperatures
+* **Steam Relief Valve Open**: [yellow, red] Turbine dumping mode set to dumping excess (yellow) or dumping (red)
+* **Turbine Over Speed**: [red] Turbine at max speed but still accumulating steam
+* **Turbine Trip**: [red, 4Hz] Turbine stalled but steam is still flowing in
