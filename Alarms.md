@@ -46,3 +46,26 @@ Remaining in the facility (if near the reactors) is very much not recommended at
 ## Alarm Panel
 
 <img width="301" alt="image" src="https://user-images.githubusercontent.com/2926271/221391025-4ee79c61-6a32-47c8-bcb9-0b31f7f710b7.png">
+
+The orange button can be used to acknowledge (mute) individual alarms. The green button will **R**eset alarms in the "ring-back" state (alarm condition has been resolved). A green light indicates the alarm is in the ring-back state, meaning that the triggering conditions are no longer met, but the alarm had tripped since last reset. This allows the operator to know if something had happened that they missed.
+
+The cyan tag next to the RPS transient indicates it is tied RPS data (which is in the cyan-bordered annunciator panel).
+
+The blue tag next to RCS transient and turbine trip indicates those are tied to RCS data (which is in the blue-bordered annunciator panel).
+
+* `Containment Breach` → red @ 4Hz light
+* `Containment Radiation` → red @ 4Hz light
+* `Critical Damage` → red @ 4Hz light
+* `Reactor Lost` → red @ 4Hz light
+* `Reactor Damage` → red @ 4Hz light
+* `Reactor Over Temp` → red @ 4Hz light
+* `Reactor High Temp` → yellow @ 2Hz light
+* `Reactor Waste Leak` → red @ 4Hz light
+* `Reactor High Waste` → yellow @ 2Hz light
+* `RPS Transient` → yellow @ 2Hz light
+* `RCS High Waste` → yellow @ 2Hz light
+* `Turbine Trip` → red @ 4Hz light
+
+## Alarm Sounder
+
+A speaker is used to play auditory alarms to accompany the alarm lights.
