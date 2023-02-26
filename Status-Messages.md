@@ -10,6 +10,70 @@ Supervisor data has not been received.
 
 Initial status of facility before evaluating system state.
 
+> "NOT READY", "assigned units not ready"
+
+Units assigned to automatic control are not ready.
+
+> "IDLE", "control disengaged"
+
+Assigned units are ready but auto control has not been started.
+
+> "START FAILED", "no units were assigned"
+
+A start was attempted without any assigned units.
+
+> "START FAILED", "turbine blade count mismatch"
+
+A start was attempted with turbines with inconsistent blade matches, which would cause issues with the closed loop control system and initial burn rate calculations.
+
+### Process Control Mode Active States
+
+> "MONITORED MODE", "running reactors at limit"
+
+The system is running nominally in monitored max burn rate mode.
+
+> "BURN RATE MODE", "running"
+
+The system is running nominally in combined burn rate mode.
+
+> "CHARGE MODE", "running control loop"
+
+The system is running the closed loop controller in charge level mode.
+
+> "GENERATION MODE", "starting up"
+
+Generation mode has started and is ramping to the initial rate estimated by the number of turbine blades.
+
+> "GENERATION MODE", "holding ramped rate"
+
+Generation mode is waiting for flow stability before starting the closed loop controller.
+
+> "GENERATION MODE", "running control loop"
+
+Generation mode is now running the closed loop controller.
+
+### Automatic SCRAM
+
+> "AUTOMATIC SCRAM", "critical unit alarm tripped"
+
+Automatic SCRAM on all assigned units performed due to critical unit alarm trip.
+
+> "AUTOMATIC SCRAM", "facility radiation high"
+
+Automatic SCRAM on all assigned units performed due to high facility radiation levels.
+
+> "AUTOMATIC SCRAM", "induction matrix disconnected"
+
+Automatic SCRAM on all assigned units performed due to induction matrix disconnection.
+
+> "AUTOMATIC SCRAM", "induction matrix fill high"
+
+Automatic SCRAM on all assigned units performed due to induction matrix charge high.
+
+> "GENERATION MODE IDLE", "paused: system not ready"
+
+Temporary automatic SCRAM was performed on all assigned units, but they will be resumed once the fault has been resolved. 
+
 ## Unit Statuses
 
 ### Disconnected
