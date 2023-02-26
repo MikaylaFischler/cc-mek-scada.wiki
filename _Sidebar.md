@@ -13,12 +13,13 @@
    1. Comms & Crypto
 3. **Control Room User Manual**
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
+   1. [System Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup)
+   1. [Redstone Waste Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup)
    1. [Annunciator Panels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
    1. [Alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
    1. [System Views](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views)
    1. [Operating Procedure](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Operating-Procedure)
    1. [Status Messages](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Status-Messages)
-   1. [Redstone Waste Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup)
 4. **Notes**
    1. [Known Issues](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues)
    1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
