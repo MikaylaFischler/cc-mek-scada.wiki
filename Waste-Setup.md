@@ -1,6 +1,6 @@
 # Redstone Waste Routing Control
 
-In order to produce plutonium, polonium, and antimatter pellets, 4 valves are required. These are the redstone outputs `WASTE_PU` (waste plutonium pellets), `WASTE_PO` (waste polonium), `WASTE_AM` (waste anti-matter pellets), `WASTE_POPL` (waste polonium pellets).
+In order to produce plutonium, polonium, and antimatter pellets, 4 valves are required. The redstone outputs are as follows; `WASTE_PU` (waste plutonium pellets), `WASTE_PO` (waste polonium), `WASTE_AM` (waste anti-matter pellets), `WASTE_POPL` (waste polonium pellets).
 
 ## Setup and Operation
 
