@@ -24,6 +24,6 @@
    1. [Known Issues](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues)
    1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
    1. [Process Closed Loop Controller](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller)
-   1. Startup Rate High
+   1. [Startup Rate High](https://github.com/MikaylaFischler/cc-mek-scada/wiki/High-Rate-Calculation)
    1. [Design & Regulatory References](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Design-and-Regulatory-References)
    1. [Mekanism API Notes](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Mekanism-API-Notes)
