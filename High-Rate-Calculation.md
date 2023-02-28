@@ -8,7 +8,7 @@ My theory is that at higher rates, at any given tick, less and less cooled coola
 2. A tick of a boiler [moves coolant from its heated coolant tank to its cooled coolant tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/main/java/mekanism/common/content/boiler/BoilerMultiblockData.java#L127)
 3. A tick of a turbine is similar to the boiler in that it [moves coolant as steam from its gas tank into water in its vent tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/generators/java/mekanism/generators/common/content/turbine/TurbineMultiblockData.java#L117)
 
-Since in a sodium cooled reactor the boiler-turbine loop is separate from the reactor-boiler cooling loop. Therefor only a boiler OR a turbine needs to be accounted for in server ticks of the reactor cooling.
+Since in a sodium cooled reactor the boiler-turbine loop is separate from the reactor-boiler cooling loop, only a boiler OR a turbine needs to be accounted for in server ticks of the reactor cooling.
 
 It appears the reactors start losing stability (core temp starts rising with a constant burn rate) after falling below about 27% cooled coolant tank fill. I was not able to get this to occur with a water cooled reactor, which makes sense given the math below showing the destabilizing threshold for water exceeding the max burn of the reactor (see estimated limit for water in the tables). For higher burn rates it just becomes a problem of water being an insufficiently efficient method of cooling so the core temp rises for that other reason.
 
