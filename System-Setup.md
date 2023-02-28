@@ -4,6 +4,10 @@ Here you will find information on how to set up your system.
 
 ## Device Layout
 
+One common thing with all devices is that they each require one wireless modem to allow connections. The comms code as currently written *requires* the use of a wireless modem (devices will not operate without one, except for the reactor PLC which can run in a standalone mode). The `TRUSTED_RANGE` configuration option offers some of the security that using wired modems for comms would offer without the headache of dealing with CC: Tweaked network cables.
+
+A typical setup would have a reactor PLC per reactor, one or more RTUs connected to the turbines (and boilers if present), one supervisor, and one coordinator. There can ONLY be one supervisor and one coordinator per system. There can ONLY be one reactor PLC per reactor. One RTU can be connected to multiple devices, such as all your turbines and boilers regardless of which reactor they are connected to since the RTU config file lets you declare which is which. More than one RTU can be of course used as well.
+
 ### Coordinator Displays
 
 There must always be one main system display, which will need to be the maximum monitor width of 8 monitor blocks. The height depends on the number of units configured, ranging from 4 to 6 blocks. Each unit will additionally require its own unit monitor, which is always a square 4 blocks by 4 blocks.
@@ -135,7 +139,9 @@ config.RTU_REDSTONE = {
 return config
 ```
 
-The most important part of an RTU config file is the `RTU_DEVICES` and `RTU_REDSTONE` tables. In the above example, the `RTU_DEVICES` lists a boiler connected via wired modem (which why it has a network name not a side), a turbine connected via a wired modem, and an environment detector at the bottom of the computer. The index field defines which number device this is. If you have two turbines for one reactor, then one would be `index = 1` and the other would be `index = 2`. This would be used to identify it on the [annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rcs-panel) or define its vertical ordering shown on the coordinator [unit overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views#unit-overview).
+The most important part of an RTU config file is the `RTU_DEVICES` and `RTU_REDSTONE` tables. In the above example, the `RTU_DEVICES` lists a boiler connected via wired modem (which why it has a network name not a side), a turbine connected via a wired modem, and an environment detector at the bottom of the computer. Note that you can use the computercraft `peripherals` command in the computer terminal to see the list of peripheral names on a wired network.
+
+The index field defines which number device this is. If you have two turbines for one reactor, then one would be `index = 1` and the other would be `index = 2`. This would be used to identify it on the [annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rcs-panel) or define its vertical ordering shown on the coordinator [unit overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views#unit-overview).
 
 The `RTU_REDSTONE` definition above allows [full waste routing using the four waste valves](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup). The outer block contains the two fields `for_reactor` and `io` which declare the `io` table is for a particular reactor (or the facility). The `io` table lists the redstone `port`, the `side` of the redstone output, and optionally the `color`. The color is used for bundled redstone, which requires additional mods (such as Immersive Engineering). This makes wiring for valve controls *much* easier, so it or another mod with bundled redstone is encouraged.
 
