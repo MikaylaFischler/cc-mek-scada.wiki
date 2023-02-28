@@ -7,6 +7,7 @@ My theory is that at higher rates, at any given tick, less and less cooled coola
 1. A tick of the reactor [heats cooled coolant from the cooled coolant tank into the heated coolant tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/generators/java/mekanism/generators/common/content/fission/FissionReactorMultiblockData.java#L343)
 2. A tick of a boiler [moves coolant from its heated coolant tank to its cooled coolant tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/main/java/mekanism/common/content/boiler/BoilerMultiblockData.java#L127)
 3. A tick of a turbine is similar to the boiler in that it [moves coolant as steam from its gas tank into water in its vent tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/generators/java/mekanism/generators/common/content/turbine/TurbineMultiblockData.java#L117)
+4. From what I can gather about [pipe/tube/etc networks](https://github.com/mekanism/Mekanism/tree/1.19.x/src/main/java/mekanism/common/content/network) my guess is that coolant spends 1 tick a pipe if there is sufficient space at the acceptor end
 
 Since in a sodium cooled reactor the boiler-turbine loop is separate from the reactor-boiler cooling loop, only a boiler OR a turbine needs to be accounted for in server ticks of the reactor cooling.
 
