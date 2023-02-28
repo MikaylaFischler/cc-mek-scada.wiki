@@ -133,15 +133,25 @@ config.RTU_REDSTONE = {
 return config
 ```
 
-The most important part of an RTU config file is the `RTU_DEVICES` and `RTU_REDSTONE` tables. In the above example, the `RTU_DEVICES` lists a boiler connected via wired modem (which why it has a network name not a side), a turbine connected via a wired modem, and an environment detector at the bottom of the computer. The index field defines which number device this is. If you have two turbines for one reactor, then one would be `index = 1` and the other would be `index = 2`. This would be used to identify it on the [annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rcs-panel) or define its vertical order shown on the [main coordinator unit overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views#unit-overview).
+The most important part of an RTU config file is the `RTU_DEVICES` and `RTU_REDSTONE` tables. In the above example, the `RTU_DEVICES` lists a boiler connected via wired modem (which why it has a network name not a side), a turbine connected via a wired modem, and an environment detector at the bottom of the computer. The index field defines which number device this is. If you have two turbines for one reactor, then one would be `index = 1` and the other would be `index = 2`. This would be used to identify it on the [annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rcs-panel) or define its vertical ordering shown on the coordinator [unit overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views#unit-overview).
 
-All of these are for unit #1 (`for_reactor = 1`). Devices can also be configured for the facility in general (not unit specific), like for an induction matrix or facility radiation detector.
+The `RTU_REDSTONE` definition above allows [full waste routing using the four waste valves](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup). The outer block contains the two fields `for_reactor` and `io` which declare the `io` table is for a particular reactor (or the facility). The `io` table lists the redstone `port`, the `side` of the redstone output, and optionally the `color`. The color is used for bundled redstone, which requires additional mods (such as Immersive Engineering). This makes wiring for valve controls *much* easier, so it or another mod with bundled redstone is encouraged.
+
+All of these shown in the above example are for unit #1 (`for_reactor = 1`). Devices can also be configured for the facility in general (not unit specific), like for an induction matrix or facility radiation detector.
 
 #### Facility Devices
 
-Devices for the facility (not a reactor) use a `for_reactor` option of '0' as shown below for the facility SCRAM.
+Devices and redstone entries for the facility (not a specific reactor) use a `for_reactor` option of '0' as shown below for the facility induction matrix and the facility SCRAM.
 
 ```lua
+config.RTU_DEVICES = {
+    {
+        name = "back",
+        index = 1,
+        for_reactor = 0
+    }
+}
+
 config.RTU_REDSTONE = {
     {
         for_reactor = 0,
