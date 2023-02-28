@@ -16,6 +16,8 @@ There must always be one main system display, which will need to be the maximum 
 
 This project has a whole lot of files, so the typical use of a single `wget` or pastbin download is not recommended. Therefor, a single file installation program is available titled `ccmsi.lua` (cc-mek-scada installer). The installation process pulls down a file called `install_manifest.json`. Do not delete this as it is required for updating or uninstalling an already installed application.
 
+To download the installer from GitHub using wget, use this command: `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
+
 `ccmsi` or `ccmsi help` or an invalid command will display this following help information. 
 
 <img width="479" alt="image" src="https://user-images.githubusercontent.com/2926271/221738559-77a7527d-bf77-4212-bd68-0c6532b83986.png">
