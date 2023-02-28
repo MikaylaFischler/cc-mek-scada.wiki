@@ -1,8 +1,8 @@
 # High Burn Rate Calculation
 
-At higher burn rates, additional coolant is required to be buffered in coolant pipes between the reactor and the boiler or turbine (if water cooled).
+At higher burn rates, additional coolant is required to be buffered in coolant pipes between the reactor and the boiler or turbine (if water cooled). Theoretically there should be math to figure this out but no one seems to know it.
 
-The theory is that at higher rates, at any given tick, less and less cooled coolant is present in the reactor. This mathematically becomes a problem for sodium cooling due to the higher heating rates.
+My theory is that at higher rates, at any given tick, less and less cooled coolant is present in the reactor. This mathematically becomes a problem for sodium cooling due to the 10x higher heating rate than with water. What can happen is that there is not enough coolant left in the reactor since at any given tick it has to be in one of many places, and if its all been heated out of the cooled coolant tank of the reactor then there is nothing left to dissipate heat from the core. So lets find out what happens in our ticks.
 
 1. A tick of the reactor [heats cooled coolant from the cooled coolant tank into the heated coolant tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/generators/java/mekanism/generators/common/content/fission/FissionReactorMultiblockData.java#L343)
 2. A tick of a boiler [moves coolant from its heated coolant tank to its cooled coolant tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/main/java/mekanism/common/content/boiler/BoilerMultiblockData.java#L127)
