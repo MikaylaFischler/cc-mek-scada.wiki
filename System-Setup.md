@@ -1,6 +1,6 @@
 # Facility Setup Guide
 
-Here you will find information on how to set up your system.
+Here you will find detailed information on how to set up your system. If you want something brief, check out [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart).
 
 ## Device Layout
 
