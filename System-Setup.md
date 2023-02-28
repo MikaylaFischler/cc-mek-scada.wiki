@@ -164,3 +164,92 @@ config.RTU_REDSTONE = {
     }
 }
 ```
+
+### Supervisor Configuration
+
+Unlike with the client devices (PLC/RTU/Coordinator), the ports here should not be unique. `SCADA_DEV_LISTEN` is the channel that was used as `SERVER_PORT` for the RTUs and reactor PLCs. `SCADA_SV_LISTEN` is the listening channel for supervisor access by the coordinator. This device has three `COMMS_TIMEOUT`-like fields, one per each device type that can connect.
+
+Here you must define the number of reactors (4 in the below example) and their cooling configurations. This system supports a maximum of 2 boilers and 3 turbines per unit, because as per the Mekanism documentation, this is what is required to operate a max size reactor. If you have more than this...then...well, that isn't supported as of now. Try downsizing :)
+
+This example is for four units, so with two for example you would only have two rows in `REACTOR_COOLING`. This configuration is sent to the coordinator on connection establish so that the coordinator knows how many units there are and how they are cooled, so it knows what to render.
+
+```lua
+local config = {}
+
+-- scada network listen for PLC's and RTU's
+config.SCADA_DEV_LISTEN = 16000
+-- listen port for SCADA supervisor access by coordinators
+config.SCADA_SV_LISTEN = 16100
+-- max trusted modem message distance (0 to disable check)
+config.TRUSTED_RANGE = 0
+-- time in seconds (>= 2) before assuming a remote device is no longer active
+config.PLC_TIMEOUT = 5
+config.RTU_TIMEOUT = 5
+config.CRD_TIMEOUT = 5
+
+-- expected number of reactors
+config.NUM_REACTORS = 4
+-- expected number of boilers/turbines for each reactor
+config.REACTOR_COOLING = {
+    { BOILERS = 1, TURBINES = 1 },  -- reactor unit 1
+    { BOILERS = 1, TURBINES = 1 },  -- reactor unit 2
+    { BOILERS = 1, TURBINES = 1 },  -- reactor unit 3
+    { BOILERS = 1, TURBINES = 1 }   -- reactor unit 4
+}
+
+-- log path
+config.LOG_PATH = "/log.txt"
+-- log mode
+--  0 = APPEND (adds to existing file on start)
+--  1 = NEW (replaces existing file on start)
+config.LOG_MODE = 0
+
+return config
+```
+
+### Coordinator Configuration
+
+This config has a whole exciting 3 ports. `SCADA_SV_PORT` is the `SCADA_SV_LISTEN` port for the supervisor. `SCADA_SV_LISTEN` is the channel that the coordinator has for supervisor replies, so this should be unique. `SCADA_API_LISTEN` will be the listening channel for pocket connection once that is implemented.
+
+`NUM_UNITS` here is used to validate the number of displays before a supervisor connection has been established, which provides the final ruling on how many units there actually are. `SOUNDER_VOLUME` is used for `speaker.play()` for the alarm sounder, this defaults to `1.0`. If you want things to be extra loud or quite, feel free to change it here. `TIME_24_HOUR` allows you to selected 24-hour or 12-hour time for the coordinator's main clock display. Do note, there [is a bug](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues#user-experience) with 12-hour time formatting on older versions of CC: Tweaked.
+
+```lua
+local config = {}
+
+-- port of the SCADA supervisor
+config.SCADA_SV_PORT = 16100
+-- port to listen to incoming packets from supervisor
+config.SCADA_SV_LISTEN = 16101
+-- listen port for SCADA coordinator API access
+config.SCADA_API_LISTEN = 16200
+-- max trusted modem message distance (0 to disable check)
+config.TRUSTED_RANGE = 0
+-- time in seconds (>= 2) before assuming a remote device is no longer active
+config.COMMS_TIMEOUT = 5
+
+-- expected number of reactor units, used only to require that number of unit monitors
+config.NUM_UNITS = 4
+
+-- alarm sounder volume (0.0 to 3.0, 1.0 being standard max volume, this is the option given to to speaker.play())
+-- note: alarm sine waves are at half saturation, so that multiple will be required to reach full scale
+config.SOUNDER_VOLUME = 1.0
+
+-- true for 24 hour time on main view screen
+config.TIME_24_HOUR = true
+
+-- log path
+config.LOG_PATH = "/log.txt"
+-- log mode
+--  0 = APPEND (adds to existing file on start)
+--  1 = NEW (replaces existing file on start)
+config.LOG_MODE = 0
+
+return config
+```
+
+## Initial Startup
+
+For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTUs perform extensive validation of the config tables, so any errors there will be listed. Please be sure not to duplicate indexes on RTUs or reactor unit IDs on PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal and log file). The successful RTU and PLC terminal outputs are shown below.
+
+<img width="538" alt="image" src="https://user-images.githubusercontent.com/2926271/221735250-be6c96c0-7341-4a19-99fa-85425e7166b1.png">
+<img width="535" alt="image" src="https://user-images.githubusercontent.com/2926271/221735269-ae462986-f733-4047-9220-5f9e759960c5.png">
