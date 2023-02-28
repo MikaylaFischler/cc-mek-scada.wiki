@@ -14,11 +14,25 @@ There must always be one main system display, which will need to be the maximum 
 
 ## Application Installation
 
+This project has a whole lot of files, so the typical use of a single `wget` or pastbin download is not recommended. Therefor, a single file installation program is available titled `ccmsi.lua` (cc-mek-scada installer). The installation process pulls down a file called `install_manifest.json`. Do not delete this as it is required for updating or uninstalling an already installed application.
+
+`ccmsi` or `ccmsi help` or an invalid command will display this following help information. 
+
+<img width="479" alt="image" src="https://user-images.githubusercontent.com/2926271/221738559-77a7527d-bf77-4212-bd68-0c6532b83986.png">
+
+Note that the tag/branch should generally be left alone as `main` would provide the most up-to-date released code. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Here is an example of using the check command with/without a branch before this program has been released. Since main has no `install_manifest.json` when I ran this pre-release, it gives an error. Specifying `devel` gives me the development branch manifest.
+
+<img width="479" alt="image" src="https://user-images.githubusercontent.com/2926271/221739186-03816780-c8d8-4fec-a9bd-23b3e6518d09.png">
+
+To reiterate, typically _**you should not be using `devel` as it may not be fully tested**_.
+
 ### Installation
 
 ### Updating
 
 ### Uninstalling
+
+
 
 ## Config Files
 
