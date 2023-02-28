@@ -6,6 +6,8 @@ Here you will find information on how to set up your system.
 
 ### Coordinator Displays
 
+There must always be one main system display, which will need to be the maximum monitor width of 8 monitor blocks. The height depends on the number of units configured, ranging from 4 to 6 blocks. Each unit will additionally require its own unit monitor, which is always a square 4 blocks by 4 blocks.
+
 ## Application Installation
 
 ### Installation
