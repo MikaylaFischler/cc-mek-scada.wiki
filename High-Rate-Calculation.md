@@ -24,7 +24,7 @@ Terms:
 * ALIM: actual safe rate limit used in testing
 * ELIM: estimated safe rate limit
 
-The sodium/water per mB/t shows what burn rate would be required to instantly heat the entire coolant tank. I then divide that by the 4 ticks I estimated to get what should divide that into 4 (25% left in tank about). Since I observed that overheating occurs around 27%, this shouldn't actually be the limit, it should be a smaller number. But what smaller number?
+The sodium/water per mB/t shows what burn rate would be required to instantly heat the entire coolant tank. I then divide that by the 4 ticks I estimated to get what burn rate should leave coolant in all stages of the loop.
 
 ### The 52 mB/t Reactor
 
