@@ -251,5 +251,5 @@ return config
 
 For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTUs perform extensive validation of the config tables, so any errors there will be listed. Please be sure not to duplicate indexes on RTUs or reactor unit IDs on PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal and log file). The successful RTU and PLC terminal outputs are shown below.
 
-<img width="538" alt="image" src="https://user-images.githubusercontent.com/2926271/221735250-be6c96c0-7341-4a19-99fa-85425e7166b1.png">
-<img width="535" alt="image" src="https://user-images.githubusercontent.com/2926271/221735269-ae462986-f733-4047-9220-5f9e759960c5.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221735250-be6c96c0-7341-4a19-99fa-85425e7166b1.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221735269-ae462986-f733-4047-9220-5f9e759960c5.png">
