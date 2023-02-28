@@ -13,14 +13,29 @@ Since in a sodium cooled reactor the boiler-turbine loop is separate from the re
 
 It appears the reactors start losing stability (core temp starts rising with a constant burn rate) after falling below about **27% cooled coolant tank fill**. I was not able to get this to occur with a water cooled reactor, which makes sense given the math below showing the destabilizing threshold for water exceeding the max burn of the reactor (see estimated limit for water in the tables). For higher burn rates it just becomes a problem of water being an insufficiently efficient method of cooling so the core temp rises for that other reason. So, I will only be talking about sodium cooling for this issue, and it is the only type that will light up the startup rate high light on the [reactor annunciator panel](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#main-panel).
 
-## The 52 mB/t Reactor
+## Testing
 
-This design I tested with both sodium and water cooling on the same biome. The 
+I performed some tests to test this hypothesis, data for the two reactor sizes are shown below.
+
+Terms:
+* AH: actual heating rate observed at the actual safe rate limit
+* AC: actual coolant level observed at the actual safe rate limit
+* ABR: actual burn rate (if it was 100% efficient) computed from actual heating rate
+* ALIM: actual safe rate limit used in testing
+* ELIM: estimated safe rate limit
+
+The sodium/water per mB/t shows what burn rate would be required to instantly heat the entire coolant tank. I then divide that by the 4 ticks I estimated to get what should divide that into 4 (25% left in tank about). Since I observed that overheating occurs around 27%, this shouldn't actually be the limit, it should be a smaller number. But what smaller number?
+
+### The 52 mB/t Reactor
+
+This design I tested with both sodium and water cooling on the same biome. This found a maximum safe limit of 47.6 mB/t, producing a ratio of 3.603 instead of the expected 4.
 
 <img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221909085-d214158f-389b-45b5-8adb-4ae420484632.png">
 
-## The 250 mB/t Reactor
+### The 250 mB/t Reactor
 
 This is one of my main sodium-cooled reactors in my nuclear power facility that was used for development. It is in a different biome type than the two 52 mB/t test reactors. Biomes matter slightly for thermal efficiencies, so some of then differences could be related to that, others due to proportions.
+
+This design I tested with both sodium and water cooling on the same biome. This found a maximum safe limit of 143.9 mB/t, producing a ratio of 3.659 instead of the expected 4. This is different than the other reactor by a larger factor than I would assume is due to biome related temperature effects which can be seen by the `ABR/ALIM`. From just these two tests, it seems its around 3.6, but gets bigger for larger reactors?
 
 <img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221909165-77e02541-5be3-4523-9025-a5e5e796dfd6.png">
