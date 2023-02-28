@@ -12,7 +12,6 @@
    1. RSIO - Redstone I/O
    1. Comms & Crypto
 3. **User Manual**
-   1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
    1. [System Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup)
    1. [Redstone Waste Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup)
    1. [TL;DR Quickstart](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart)
@@ -21,6 +20,7 @@
    1. [System Views](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views)
    1. [Operating Procedure](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Operating-Procedure)
    1. [Status Messages](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Status-Messages)
+   1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
 4. **Notes**
    1. [Known Issues](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues)
    1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
