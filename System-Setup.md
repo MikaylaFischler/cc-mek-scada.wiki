@@ -34,11 +34,15 @@ If there is not space and an update is requested, the user has the option to try
 
 ### Installation
 
+Following the help info shown above, a command like `ccmsi install reactor-plc` would install the reactor PLC application. Installation overwrites any existing config file. Only one application can be installed at any one time.
+
 ### Updating
+
+Following the help info shown above, a command like `ccmsi update reactor-plc` would update the reactor PLC application. Updating does not touch the existing config file or the log file. If configuration options have changed in terms of the architecture, then there should be a warning about the config missing a field on startup. Also note that `update` will only update application components that are found to have newer versions.
 
 ### Uninstalling
 
-
+Two types of uninstalls can be performed; `remove` and `purge` (`ccmsi remove reactor-plc` for example). Remove deletes the application but leaves the config file and log file intact. Purge deletes all application files include the config and log files.
 
 ## Config Files
 
