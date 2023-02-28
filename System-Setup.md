@@ -253,3 +253,13 @@ For all devices, if there is some big issue preventing boot, a reasonably detail
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221735250-be6c96c0-7341-4a19-99fa-85425e7166b1.png">
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221735269-ae462986-f733-4047-9220-5f9e759960c5.png">
+
+The supervisor will list out all the connections as they are established (and will list disconnections as well). The type, version, and remote channels are shown for each connection, so the `[:14001]` for reactor PLC unit #1 indicates the PLC is on channel 14001.
+
+<img width="536" alt="image" src="https://user-images.githubusercontent.com/2926271/221735479-727a942b-22ae-4e98-8ec6-af2ec110bd3c.png">
+
+The coordinator gives a nice fancy output on its main monitor (including a nice little spinny line as it attempts to connect to the supervisor).
+
+<img width="830" alt="image" src="https://user-images.githubusercontent.com/2926271/221736223-3e34952c-0436-4bf2-a883-d5c2d95f092a.png">
+
+Once everything's booted and connected, then you should be ready to go!
