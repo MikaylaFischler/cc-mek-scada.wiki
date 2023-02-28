@@ -26,6 +26,12 @@ Note that the tag/branch should generally be left alone as `main` would provide 
 
 To reiterate, typically _**you should not be using `devel` as it may not be fully tested**_.
 
+### Space Requirements
+
+The installation manifest file includes size information that allows the installer to verify there is sufficient space for installation. By default, files are downloaded to a temporary directory before copying them in in the case a network error interrupts the process. This would leave the current application intact.
+
+If there is not space and an update is requested, the user has the option to try deleting/replacing files one by one. If this fails in the end, the installation may be corrupt and should not be used until an update is successful. If there isn't space, it's generally best to just delete the log file.
+
 ### Installation
 
 ### Updating
