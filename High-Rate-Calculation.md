@@ -9,16 +9,18 @@ My theory is that at higher rates, at any given tick, less and less cooled coola
 3. A tick of a turbine is similar to the boiler in that it [moves coolant as steam from its gas tank into water in its vent tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/generators/java/mekanism/generators/common/content/turbine/TurbineMultiblockData.java#L117)
 4. From what I can gather about [pipe/tube/etc networks](https://github.com/mekanism/Mekanism/tree/1.19.x/src/main/java/mekanism/common/content/network) my guess is that coolant spends 1 tick a pipe if there is sufficient space at the acceptor end
 
-Since in a sodium cooled reactor the boiler-turbine loop is separate from the reactor-boiler cooling loop, only a boiler OR a turbine needs to be accounted for in server ticks of the reactor cooling.
+Since in a sodium cooled reactor the boiler-turbine loop is separate from the reactor-boiler cooling loop, only a boiler OR a turbine needs to be accounted for in server ticks of the reactor cooling. If this hypothesis is correct then it would take 4 ticks for coolant to return to the cooled coolant tank of the reactor. Tick #1 would be the actual cooling process, then tick #2 to get to the boiler heated tank, tick #3 to cool into the cooled coolant tank of the boiler, and tick #4 back into the cooled coolant tank.
 
-It appears the reactors start losing stability (core temp starts rising with a constant burn rate) after falling below about **27% cooled coolant tank fill**. I was not able to get this to occur with a water cooled reactor, which makes sense given the math below showing the destabilizing threshold for water exceeding the max burn of the reactor (see estimated limit for water in the tables). For higher burn rates it just becomes a problem of water being an insufficiently efficient method of cooling so the core temp rises for that other reason.
+It appears the reactors start losing stability (core temp starts rising with a constant burn rate) after falling below about **27% cooled coolant tank fill**. I was not able to get this to occur with a water cooled reactor, which makes sense given the math below showing the destabilizing threshold for water exceeding the max burn of the reactor (see estimated limit for water in the tables). For higher burn rates it just becomes a problem of water being an insufficiently efficient method of cooling so the core temp rises for that other reason. So, I will only be talking about sodium cooling for this issue, and it is the only type that will light up the startup rate high light on the [reactor annunciator panel](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#main-panel).
 
 ## The 52 mB/t Reactor
 
-This design I tested with both sodium and water cooling. The 
+This design I tested with both sodium and water cooling on the same biome. The 
 
-<img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221888382-f1c4b3d9-ffdd-4c9d-a704-ac4b012027fb.png">
+<img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221909085-d214158f-389b-45b5-8adb-4ae420484632.png">
 
 ## The 250 mB/t Reactor
 
-<img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221888442-341b4f42-d26b-46a5-a861-8fbadb5751fc.png">
+This is one of my main sodium-cooled reactors in my nuclear power facility that was used for development. It is in a different biome type than the two 52 mB/t test reactors. Biomes matter slightly for thermal efficiencies, so some of then differences could be related to that, others due to proportions.
+
+<img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221909165-77e02541-5be3-4523-9025-a5e5e796dfd6.png">
