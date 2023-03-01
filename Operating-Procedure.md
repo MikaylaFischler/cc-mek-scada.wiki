@@ -16,6 +16,6 @@ The RPS is tripped via either manual SCRAM with the SCRAM button or a detected s
 
 ## Alarm Panel
 
-
+<img width="301" alt="image" src="https://user-images.githubusercontent.com/2926271/221391025-4ee79c61-6a32-47c8-bcb9-0b31f7f710b7.png">
 
 ## Automatic Process Control Operation
