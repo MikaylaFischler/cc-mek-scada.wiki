@@ -10,7 +10,7 @@ The auto mode selection defines how you will use the system. "Manual" mode puts 
 
 Any mode besides "Manual" locks out use of the START button and burn rate control.
 
-### Automatic Mode
+### Automatic Mode Control
 
 After "Manual" mode, there are four options that all put the unit under control of the automatic process control system. These four options define what priority group this unit resides in.
 
