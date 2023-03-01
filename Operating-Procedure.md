@@ -81,9 +81,15 @@ To stop the reactor manually, press the SCRAM button. This will trip the RPS, st
 
 <img width="751" alt="image" src="https://user-images.githubusercontent.com/2926271/221395739-1f54eaa4-305e-4356-a85c-4c74033837b9.png">
 
+When using monitored max burn and combined max burn, burn rate setpoints are ramped on reactors with non-zero allocations. Ramping brings the reactor up to the commanded burn rate by increasing the commanded rate by 5.0 mB/s. This same ramping is used at the start of generation rate control mode in order to bring the system up to the estimated target based on calculations using the number of turbine blades (this becomes the [feed-forward of that control loop](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller#generation-rate-pid-w-feed-forward-controller)).
+
 ### Monitored Max Burn
 
+Monitored max burn is the simplest of the four modes. This mainly provides the benefit of applying all the automatic SCRAM safety checks while running the reactors as simple as possible. Ramping is performed to bring the reactors up to their configured limit, then they are left running full at that limit. If a reactor is lost (SCRAMs, disconnects, etc) then is RESET (after reconnecting if applicable), it will perform ramping again to bring it up to its limit.
+
 ### Combined Burn Rate
+
+Combined burn rate distributes a desired aggregate burn rate across the units assigned to auto control, following the rules of priority order. Ramping is performed to bring reactors to the allocated setpoints. If a reactor is lost, other reactors will attempt to be used to meet the set combined burn rate. If higher priority reactors are restored, then the load is relieved from the lower priority reactors and assigned to the restored reactor(s), and applied via ramping.
 
 ### Charge Level
 
