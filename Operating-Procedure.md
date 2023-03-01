@@ -1,6 +1,6 @@
 # System Operation
 
-Most of the operation should be straight-forward, but here you will find the details. 
+Much of the operation is intended to be straight-forward, but this is where you can find the details of how to use the system.
 
 ## Mode Selection
 
