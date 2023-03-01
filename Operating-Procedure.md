@@ -6,7 +6,46 @@ Most of the operation should be straight-forward, but here you will find the det
 
 <img width="142" alt="image" src="https://user-images.githubusercontent.com/2926271/221397090-a5fb3f1d-dd25-4f4f-9e2d-c11bd373daf2.png">
 
-The auto mode selection defines how you will use the system.
+The auto mode selection defines how you will use the system. "Manual" mode puts the reactor into independent, manual operation. This allows use of the START button and allows manual control of the burn rate.
+
+Any mode besides "Manual" locks out use of the START button and burn rate control.
+
+### Automatic Mode
+
+After "Manual" mode, there are four options that all put the unit under control of the automatic process control system. These four options define what priority group this unit resides in.
+
+1. Primary - used first
+2. Secondary - used second
+3. Tertiary - used third
+4. Backup - used last (Quaternary was too long of a word to fit)
+
+The system tries to only use the highest priority reactors, but if those have insufficient available burn rate capacity, then it starts using the next lower priority group. Within one group, burn rates are split evenly among reactors in that same group.
+
+#### Example of Burn Rate Distribution
+
+Here we'll use an example facility with four reactors with the following burn rate limits: #1 = 250, #2 = 150, #3 = 180, #4 = 350
+
+Units #1 and #2 are set to Primary, unit #3 as Secondary, and unit #4 could be either Tertiary or Backup, it won't matter for this example.
+
+If the system wants a burn rate of 150, then units #1 and #2 both get assigned 75. If it wants 300, then units #1 and #2 both get assigned 150. For 350, units #1 and #2 get assigned 200 and 150 respectively.
+
+At 450, then units #1 and #2 are both running at their limits and the remaining 50 gets assigned to unit #3. After that hits its limit at 580, additional allocation would go to unit #4.
+
+#### Automatic Mode Unit Indicators
+
+The Prio. Group shows the acknowledged, current control group that the unit is in. The actual mode selection radio options don't reflect the current state, just which was last pressed by the operator, which is why this text indicator is included.
+
+For automatic mode, there is a Ready indicator indicating if the unit is ready for automatic control. This requires that the RPS is not tripped and that all build and status data has been received from the reactor and all the boilers and turbines that are configured for that unit. No RTUs can be faulted (or the PLC, but that's an RPS trip) and all multiblocks must be formed.
+
+The Standby indicator indicates that the reactor is part of automatic control that is currently running, but the reactor is currently disabled due to not being needed at that moment in time.
+
+## Alarm Panel
+
+<img width="301" alt="image" src="https://user-images.githubusercontent.com/2926271/221391025-4ee79c61-6a32-47c8-bcb9-0b31f7f710b7.png">
+
+This panel displays and allows acknowledging or resetting the reactor unit alarms. For more details, see the [alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms) page.
+
+Both the unit view and facility view have an ACK button that will acknowledge all alarms for the unit or facility respectively. While in manual operation, no actions will be taken automatically based on alarms. While in auto mode, high priority alarms will cause an automatic RPS trip (SCRAM) of that reactor unit.
 
 ## Manual Operation
 
@@ -37,13 +76,5 @@ To stop the reactor manually, press the SCRAM button. This will trip the RPS, st
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/2926271/221396806-41892090-e295-4468-bcaa-cd7aa47721c8.png">
 
 > Reactor has been SCRAM'd
-
-## Alarm Panel
-
-<img width="301" alt="image" src="https://user-images.githubusercontent.com/2926271/221391025-4ee79c61-6a32-47c8-bcb9-0b31f7f710b7.png">
-
-This panel displays and allows acknowledging or resetting the reactor unit alarms. For more details, see the [alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms) page.
-
-Both the unit view and facility view have an ACK button that will acknowledge all alarms for the unit or facility respectively. While in manual operation, no actions will be taken automatically based on alarms. While in auto mode, high priority alarms will cause an automatic RPS trip (SCRAM) of that reactor unit.
 
 ## Automatic Process Control Operation
