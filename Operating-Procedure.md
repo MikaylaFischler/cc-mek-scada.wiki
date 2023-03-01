@@ -79,9 +79,17 @@ To stop the reactor manually, press the SCRAM button. This will trip the RPS, st
 
 ## Automatic Process Control Operation
 
+Automatic process control provides various modes to autonomously control your reactor(s). On top of the utility that provides, safety checks are performed both on a facility level and on a unit level to address higher priority alarms and negative facility conditions (high induction matrix charge, for example).
+
+The first part of this is determining the capabilities of all reactors. By default, all the reactors have a limit of their max burn rate. This can be lowered on a per-reactor basis to a limit of the operator's choosing. These settings (and the other control settings) are saved with the SAVE button or by starting auto control mode.
+
+The control mode, limits, and assignment states of reactor units cannot be changed while automatic control mode is active.
+
 <img width="751" alt="image" src="https://user-images.githubusercontent.com/2926271/221395739-1f54eaa4-305e-4356-a85c-4c74033837b9.png">
 
 When using monitored max burn and combined max burn, burn rate setpoints are ramped on reactors with non-zero allocations. Ramping brings the reactor up to the commanded burn rate by increasing the commanded rate by 5.0 mB/s. This same ramping is used at the start of generation rate control mode in order to bring the system up to the estimated target based on calculations using the number of turbine blades (this becomes the [feed-forward of that control loop](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller#generation-rate-pid-w-feed-forward-controller)).
+
+For details on the different status messages in auto control mode, check out the [list](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Status-Messages#facility-process-control-statuses).
 
 ### Monitored Max Burn
 
@@ -92,5 +100,7 @@ Monitored max burn is the simplest of the four modes. This mainly provides the b
 Combined burn rate distributes a desired aggregate burn rate across the units assigned to auto control, following the rules of priority order. Ramping is performed to bring reactors to the allocated setpoints. If a reactor is lost, other reactors will attempt to be used to meet the set combined burn rate. If higher priority reactors are restored, then the load is relieved from the lower priority reactors and assigned to the restored reactor(s), and applied via ramping.
 
 ### Charge Level
+
+Charge level mode attempts to maintain a level of charge in the induction matrix by varying the combined burn rate of assigned reactors. This utilizes a PD controller, covered in more detail by the page on the [closed loop controllers](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller#charge-level-pd-controller). No explicit ramping is performed in this mode; the slow rate change is instead handled by the gains of the control loop.
 
 ### Generation Rate
