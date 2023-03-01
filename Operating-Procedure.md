@@ -14,10 +14,12 @@ While the reactor auto control mode is set to "Manual", the burn rate can be cha
 
 The RPS is tripped via either manual SCRAM with the SCRAM button or a detected safety issue. Before starting, the RPS needs to be reset using the red RESET button. If the hazard condition is still present, it will trip again. While it is tripped, the START button will be disabled. Once everything is all set and the reactor auto control mode is set to "Manual", then the START button will be enabled, turning blue. Once started, that button will again be disabled.
 
-To stop the reactor manually, press the SCRAM button. This will trip the RPS, stopping reactor operation. The "Manual Operator SCRAM" indicator will light up on the reactor annunciator panel.
+To stop the reactor manually, press the SCRAM button. This will trip the RPS, stopping reactor operation. The "Manual Reactor SCRAM" indicator will light up on the [reactor annunciator panel](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#main-panel).
 
 ## Alarm Panel
 
 <img width="301" alt="image" src="https://user-images.githubusercontent.com/2926271/221391025-4ee79c61-6a32-47c8-bcb9-0b31f7f710b7.png">
+
+This panel displays and allows acknowledging or resetting the reactor unit alarms. For more details, see the [alarms]() page.
 
 ## Automatic Process Control Operation
