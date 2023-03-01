@@ -4,7 +4,7 @@
 
 ### Title Bar
 
-The left of the bar is the trip-time to the supervisor. This should be in the low single or double digit milliseconds unless the server is very overloaded. The right of the bar shows the current server time and date.
+The left of the bar is the trip time to the supervisor. This should be in the low single or double digit milliseconds unless the server is very overloaded. The right of the bar shows the current server time and date.
 
 <img width="107" alt="image" src="https://user-images.githubusercontent.com/2926271/221396369-b6b2cab5-8946-4f98-8bce-de82ed10ba79.png">
 
