@@ -20,6 +20,6 @@ To stop the reactor manually, press the SCRAM button. This will trip the RPS, st
 
 <img width="301" alt="image" src="https://user-images.githubusercontent.com/2926271/221391025-4ee79c61-6a32-47c8-bcb9-0b31f7f710b7.png">
 
-This panel displays and allows acknowledging or resetting the reactor unit alarms. For more details, see the [alarms]() page.
+This panel displays and allows acknowledging or resetting the reactor unit alarms. For more details, see the [alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms) page.
 
 ## Automatic Process Control Operation
