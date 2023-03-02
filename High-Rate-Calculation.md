@@ -39,3 +39,8 @@ This is one of my main sodium-cooled reactors in my nuclear power facility that 
 This design I tested with both sodium and water cooling on the same biome. This found a maximum safe limit of 143.9 mB/t, producing a ratio of 3.659 instead of the expected 4. This is different than the other reactor by a larger factor than I would assume is due to biome related temperature effects which can be seen by the `ABR/ALIM`. From just these two tests, it seems its around 3.6, but gets bigger for larger reactors?
 
 <img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221909165-77e02541-5be3-4523-9025-a5e5e796dfd6.png">
+
+## Attempt #2: Just use a Linear Fit
+
+<img width="674" alt="image" src="https://user-images.githubusercontent.com/2926271/222333551-125efebd-e535-4a14-bbcd-4049146ff5be.png">
+
