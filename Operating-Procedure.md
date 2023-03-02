@@ -47,6 +47,10 @@ This panel displays and allows acknowledging or resetting the reactor unit alarm
 
 Both the unit view and facility view have an ACK button that will acknowledge all alarms for the unit or facility respectively. While in manual operation, no actions will be taken automatically based on alarms. While in auto mode, high priority alarms will cause an automatic RPS trip (SCRAM) of that reactor unit.
 
+## "Hazard" Button Controls
+
+The buttons with "hazard" borders behave in a special way. When disabled, they are grayed out, and when enabled, they have an accent color. Once pressed (while enabled), the text will turn the accent color while the request has been sent but not replied to by the supervisor. Once the reply is received, the text will return to the normal color. If the request times out, it will be on for a bit then blink once then go off. If the request fails, it will blink twice before turning back off.
+
 ## Manual Operation
 
 There are 4 main button controls in addition to the burn rate spinbox control. This allows for basic "on/off" functionality, with the ability to set the burn rate before and during operation. Note that the operator has the ability to provide a rate with 1/10ths of decimal precision, but the automatic control utilizes 1/100ths of decimal precision.
