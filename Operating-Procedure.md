@@ -131,4 +131,4 @@ Each unit that is running in automatic mode (whether in standby or active) perfo
 
 In addition to always opening if the RPS trips on low coolant, in auto mode the emergency coolant will open if coolant level is low (Coolant Level Low on annunciator) AND the reactor over temp alarm is tripped.
 
-As with manual operation, emergency coolant will not be closed until the RPS is reset.
+As with manual operation, emergency coolant will not be closed until the RPS is manually reset.
