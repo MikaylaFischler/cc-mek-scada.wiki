@@ -9,7 +9,7 @@
 2. **Core System Components**
    1. RPS - Reactor Protection System
    1. PPM - Protected Peripherals Manager
-   1. RSIO - Redstone I/O
+   1. [RSIO - Redstone I/O](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RSIO)
    1. Comms & Crypto
 3. **User Manual**
    1. [System Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup)
