@@ -37,7 +37,7 @@ The Prio. Group shows the acknowledged, current control group that the unit is i
 
 For automatic mode, there is a Ready indicator indicating if the unit is ready for automatic control. This requires that the RPS is not tripped and that all build and status data has been received from the reactor and all the boilers and turbines that are configured for that unit. No RTUs can be faulted (or the PLC, but that's an RPS trip) and all multiblocks must be formed.
 
-The Standby indicator indicates that the reactor is part of automatic control that is currently running, but the reactor is currently disabled due to not being needed at that moment in time.
+The Standby indicator indicates that the reactor is part of automatic control that is currently running, but the reactor is currently disabled due to not being needed at that moment in time. While in standby, this indicator will blink 1 second on 1 second off.
 
 ## Alarm Panel
 
