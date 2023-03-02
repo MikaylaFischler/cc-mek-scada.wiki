@@ -1,8 +1,10 @@
 # High Burn Rate Calculation
 
+## Theory #1
+
 At higher burn rates, additional coolant is required to be buffered in coolant pipes between the reactor and the boiler or turbine (if water cooled). Theoretically there should be math to figure this out but no one seems to know it.
 
-My theory is that at higher rates, at any given tick, less and less cooled coolant is present in the reactor. This mathematically becomes a problem for sodium cooling due to the 10x higher heating rate than with water. What can happen is that there is not enough coolant left in the reactor since at any given tick it has to be in one of many places, and if its all been heated out of the cooled coolant tank of the reactor then there is nothing left to dissipate heat from the core. So lets find out what happens in our ticks.
+My 1st theory was that at higher rates, at any given tick, less and less cooled coolant is present in the reactor. This mathematically becomes a problem for sodium cooling due to the 10x higher heating rate than with water. What can happen is that there is not enough coolant left in the reactor since at any given tick it has to be in one of many places, and if its all been heated out of the cooled coolant tank of the reactor then there is nothing left to dissipate heat from the core. So lets find out what happens in our ticks.
 
 1. A tick of the reactor [heats cooled coolant from the cooled coolant tank into the heated coolant tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/generators/java/mekanism/generators/common/content/fission/FissionReactorMultiblockData.java#L343)
 2. A tick of a boiler [moves coolant from its heated coolant tank to its cooled coolant tank](https://github.com/mekanism/Mekanism/blob/1.19.x/src/main/java/mekanism/common/content/boiler/BoilerMultiblockData.java#L127)
@@ -13,7 +15,7 @@ Since in a sodium cooled reactor the boiler-turbine loop is separate from the re
 
 It appears the reactors start losing stability (core temp starts rising with a constant burn rate) after falling below about **27% cooled coolant tank fill**. I was not able to get this to occur with a water cooled reactor, which makes sense given the math below showing the destabilizing threshold for water exceeding the max burn of the reactor (see estimated limit for water in the tables). For higher burn rates it just becomes a problem of water being an insufficiently efficient method of cooling so the core temp rises for that other reason. So, I will only be talking about sodium cooling for this issue, and it is the only type that will light up the startup rate high light on the [reactor annunciator panel](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#main-panel).
 
-## Testing
+### Testing
 
 I performed some tests to test this hypothesis, data for the two reactor sizes are shown below.
 
@@ -26,13 +28,13 @@ Terms:
 
 The sodium/water per mB/t shows what burn rate would be required to instantly heat the entire coolant tank. I then divide that by the 4 ticks I estimated to get what burn rate should leave coolant in all stages of the loop.
 
-### The 52 mB/t Reactor
+#### The 52 mB/t Reactor
 
 This design I tested with both sodium and water cooling on the same biome. This found a maximum safe limit of 47.6 mB/t, producing a ratio of 3.603 instead of the expected 4.
 
 <img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221909085-d214158f-389b-45b5-8adb-4ae420484632.png">
 
-### The 250 mB/t Reactor
+#### The 250 mB/t Reactor
 
 This is one of my main sodium-cooled reactors in my nuclear power facility that was used for development. It is in a different biome type than the two 52 mB/t test reactors. Biomes matter slightly for thermal efficiencies, so some of then differences could be related to that, others due to proportions.
 
@@ -40,7 +42,7 @@ This design I tested with both sodium and water cooling on the same biome. This 
 
 <img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221909165-77e02541-5be3-4523-9025-a5e5e796dfd6.png">
 
-## Attempt #2: Just use a Linear Fit
+## ~~Theory~~ Attempt #2: Just use a Linear Fit
 
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/2926271/222333551-125efebd-e535-4a14-bbcd-4049146ff5be.png">
 
