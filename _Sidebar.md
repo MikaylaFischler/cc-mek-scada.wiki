@@ -1,15 +1,16 @@
 [Homepage](https://github.com/MikaylaFischler/cc-mek-scada/wiki)
 
 1. **Device Feature Lists**
-   1. Reactor PLC
+   1. [Reactor PLC](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC)
    1. RTUs
    1. Supervisory Computer
    1. Coordinator Computer
    1. Pocket
-2. **Core System Components**
-   1. RPS - Reactor Protection System
-   1. PPM - Protected Peripherals Manager
+2. **Notable System Components**
+   1. Project File Layout/Overview
+   1. [PPM - Protected Peripherals Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM)
    1. [RSIO - Redstone I/O](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RSIO)
+   1. Utility Classes
    1. Comms & Crypto
 3. **User Manual**
    1. [System Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup)
