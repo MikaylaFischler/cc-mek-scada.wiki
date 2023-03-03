@@ -6,7 +6,7 @@
 
 The left of the bar is the trip time to the supervisor. This should be in the low single or double digit milliseconds unless the server is very overloaded. The right of the bar shows the current server time and date.
 
-<img width="107" alt="image" src="https://user-images.githubusercontent.com/2926271/221396369-b6b2cab5-8946-4f98-8bce-de82ed10ba79.png">
+<img width="1073" alt="image" src="https://user-images.githubusercontent.com/2926271/222629164-51b9d8b3-63ad-46ca-b086-71390203aabd.png">
 
 ### Unit Overview
 
@@ -17,6 +17,10 @@ The top left block in the unit overview is the reactor status. This include the 
 If boilers are in use, the boiler block connects to the reactor and shows its status tag, internal temperature, and boil rate. Four vertical bars show heated coolant fill, water fill, steam fill, and cooled coolant fill (from left to right).
 
 The final block(s) to the right are for the turbines, which show their status tag, power generation rate, and flow rate. A vertical bar shows the steam fill percentage.
+
+![image](https://user-images.githubusercontent.com/2926271/222629094-4d1efbea-d0b2-4f9a-b0d1-aed529e206b6.png)
+
+Note that for water cooled reactors, the coolant will appear as blue instead of the light blue used for sodium in most examples here.
 
 <img width="748" alt="image" src="https://user-images.githubusercontent.com/2926271/221394890-17429b82-fad5-4b75-9f2f-f36bc13ad24f.png">
 
