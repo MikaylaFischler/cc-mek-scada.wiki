@@ -31,3 +31,11 @@ RPS SCRAM Conditions
 * Automatic SCRAM via Supervisor (if in networked mode)
 * PLC System Failure (reactor not formed)
 * Force Disabled (reactor force disabled by Mekanism itself due to having "melted down" on a server with meltdowns disabled)
+
+Critical/high damage is defined in `scada-common/constants.lua` as 90% damage.
+
+High core temperature is defined in `scada-common/constants.lua` as 1200K.
+
+Low coolant (Coolant Level Low Low on annuncaitor) is defined in `scada-common/constants.lua` as <10% coolant fill.
+
+Excess waste is defined in `scada-common/constants.lua` as > 95% waste fill.
