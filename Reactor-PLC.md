@@ -17,7 +17,7 @@ In standalone mode, the system will also boot successfully (not in a degraded st
 
 The RPS checks for unsafe conditions and then SCRAMs the reactor if those conditions are met. Even if someone tries to re-enable the reactor through the Mekanism interface, it will re-SCRAM the reactor until it is RESET (unless it is in manual mode).
 
-RPS SCRAM Conditions
+### RPS SCRAM Conditions
 
 * Critical/High Reactor Damage
 * High Core Temperature
