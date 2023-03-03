@@ -20,7 +20,7 @@ The final block(s) to the right are for the turbines, which show their status ta
 
 ![image](https://user-images.githubusercontent.com/2926271/222629094-4d1efbea-d0b2-4f9a-b0d1-aed529e206b6.png)
 
-Note that for water cooled reactors, the coolant will appear as blue instead of the light blue used for sodium in most examples here.
+Note that for water cooled reactors, the coolant will appear as blue instead of the light blue used for sodium in most examples here. If heated coolant is present, white will show for steam and orange for superheated sodium.
 
 <img width="748" alt="image" src="https://user-images.githubusercontent.com/2926271/221394890-17429b82-fad5-4b75-9f2f-f36bc13ad24f.png">
 
@@ -119,6 +119,10 @@ For all unit status messages, see the status message page.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/2926271/221396806-41892090-e295-4468-bcaa-cd7aa47721c8.png">
 
 This region includes reactor status information and controls. The four bars to the left are the fuel fill, coolant fill, heated coolant fill, and waste fill percentages (from left to right). The commanded burn rate (set burn rate) and burn rate (actual burn rate, which is 0 if inactive) are shown separately. If an environment detector is connected and assigned to this unit, the radiation level is shown here.
+
+<img width="129" alt="image" src="https://user-images.githubusercontent.com/2926271/222629345-37dca190-cbd9-4ee0-8f72-54b4bfb3eb60.png">
+
+Note that with water cooled reactors, the coolant bar is blue instead of the light blue used for sodium. If heated coolant is present, white will show for steam and orange for superheated sodium.
 
 When set to manual control (in auto control assignment), the burn rate can be set manually by the operator using the spinbox control then pressing SET.
 
