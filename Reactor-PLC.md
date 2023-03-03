@@ -5,7 +5,7 @@ Unlike the RTUs, this device both provides an interface to a peripheral (the rea
 * The Reactor Protection System (RPS)
 * Communications interface with the supervisor for manual and automatic control and reporting of build and status information
 * Burn rate setpoint ramping
-* Crash-resilient "threaded" application
+* [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
 
 ## Standalone vs Networked Mode
 
