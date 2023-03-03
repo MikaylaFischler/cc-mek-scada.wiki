@@ -7,9 +7,15 @@ Unlike the RTUs, this device both provides an interface to a peripheral (the rea
 * Burn rate setpoint ramping
 * Crash-resilient "threaded" application
 
+## Standalone vs Networked Mode
+
+Unlike every other application, the reactor PLC can be valuable by itself. While in standalone (non-networked) mode, the RPS can still function as a safety system without having a full facility set up. To do this, instead of continuously holding the reactor in SCRAM on a safety problem, the RPS SCRAMs the reactor ONCE, then resets the RPS. The user is now able to use the start button in the reactor's GUI (Mekanism) unlike in networked mode where the supervisor has to send the RESET RPS command.
+
+In standalone mode, the system will also boot successfully (not in a degraded state) if the wireless modem is not present.
+
 ## Reactor Protection System
 
-The RPS checks for unsafe conditions and then SCRAMs the reactor if those conditions are met. Even if someone tries to re-enable the reactor through the Mekanism interface, it will re-SCRAM the reactor until it is RESET.
+The RPS checks for unsafe conditions and then SCRAMs the reactor if those conditions are met. Even if someone tries to re-enable the reactor through the Mekanism interface, it will re-SCRAM the reactor until it is RESET (unless it is in manual mode).
 
 RPS SCRAM Conditions
 
