@@ -177,9 +177,15 @@ Reactor has taken critical levels of damage.
 
 Reactor taking damage, will attempt to estimate time to critical damage.
 
-> "RADIATION DETECTED", "radiation levels above normal"
+> "RADIATION DETECTED", "<level_msg>"
 
 Radiation detected by the unit environment detector.
+* "elevated level of radiation": radiation ≥ 10µSv/h
+* "hazardous level of radiation": radiation ≥ 60µSv/h
+* "high level of radiation": radiation ≥ 1mSv/h
+* "very high level of radiation": radiation ≥ 100mSv/h
+* "severely high radiation level": radiation ≥ 8Sv/h
+* "extremely high radiation level": radiation ≥ 100Sv/h
 
 > "CORE OVER TEMP", "reactor core temperature >=1200K"
 
