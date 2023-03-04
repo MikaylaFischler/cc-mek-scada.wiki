@@ -38,7 +38,7 @@
 * **Reactor Temp High**: [red] Reactor temperature is greater than 1000K
 * **Reactor High Delta T**: [yellow] Reactor temperature is rising by more than 50K per second
 * **Fuel Input Rate Low**: [yellow] Reactor fuel level is falling by more than 1 mB/t or is less than or equal to 5% full
-* **Waste Line Occlusion**: [yellow] Reactor waste level is rising by more than 1 mB/t or is greater than or equal to 85% full
+* **Waste Line Occlusion**: [yellow] Reactor waste level is rising by more than 1 mB/t or is greater than or equal to 80% full
 * **Startup Rate High**: [yellow] System computes this burn rate requires that extra coolant is buffered in pipes in order to not overheat (see the page on this for more information)
 
 ### RPS Panel
@@ -47,7 +47,7 @@
 * **RPS Trip**: [red, 4Hz] Reactor Protection System has tripped, see below items for the cause (or Manual/Auto trip on main panel)
 * **Damage Critical**: [red, 4Hz] The core has sustained at least 90% damage
 * **Excess Heated Coolant**: [yellow] The heated coolant level has exceeded 95% full, this is symptomatic of low coolant flow
-* **Excess Waste**: [yellow] The waste level has exceeded 80% full
+* **Excess Waste**: [yellow] The waste level has exceeded 95% full
 * **Core Temperature High**: [red, 4Hz] The core temperature has exceeded 1200K
 * **No Fuel**: [yellow] There is 0% fuel available
 * **Coolant Level Low Low**: [yellow] Cooled coolant (water or sodium) level is below 10%
