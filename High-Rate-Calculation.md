@@ -60,11 +60,13 @@ But finding a trend here is not proving to be very easy, so lets try a different
 
 <img width="692" alt="image" src="https://user-images.githubusercontent.com/2926271/222945782-41c95fe0-7868-45d4-bdfa-a779d1417829.png">
 
-<img width="361" alt="image" src="https://user-images.githubusercontent.com/2926271/222945997-03a6a0ad-5fc0-414d-8172-d9e365713d2d.png">
-
 Working with all this data, I found that a linear equation was the best fit for the data. But that little bump at the end, that's the issue. Two different reactors at different locations with identical builds have different maximum safe burn rates. I also noticed the boilers were running at different temperatures, but they had entirely different boiler builds. I feel like this shouldn't be the reason why this is occurring, but I'll do more investigation. What I do suspect is maybe the biome differences w/ environmental loss account for these slight differences.
 
 <img width="837" alt="image" src="https://user-images.githubusercontent.com/2926271/222945928-3461ddfb-ded5-4eb5-b595-bb69bd70aa08.png">
+
+Reactor #3 on its own had a "perfectly" linear formula, but it differed from the other reactors used.
+
+<img width="361" alt="image" src="https://user-images.githubusercontent.com/2926271/222945997-03a6a0ad-5fc0-414d-8172-d9e365713d2d.png">
 
 Originally before I had tried the 175+ mB/t builds with reactor #3, I guessed that the error might be a parabola, but that did not turn out to be the case.
 
