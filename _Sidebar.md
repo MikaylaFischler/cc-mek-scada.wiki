@@ -2,9 +2,9 @@
 
 1. **Device Feature Lists**
    1. [Reactor PLC](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC)
-   1. RTUs
-   1. Supervisory Computer
-   1. Coordinator Computer
+   1. [RTUs](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU
+   1. [Supervisory Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor)
+   1. [Coordinator Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator)
    1. Pocket
 2. **Notable System Components**
    1. [Threaded PLC & RTU](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
