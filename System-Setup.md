@@ -20,7 +20,7 @@ This project has a whole lot of files, so the typical use of a single `wget` or 
 
 To download the installer from GitHub using wget, use this command: `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
 
-Or, it's on pastebin! Version 1.0 of the installer: https://pastebin.com/iUMjgW0C
+Or, it's on pastebin now! Version 1.0 of the installer can be downloaded using this command: `pastebin get iUMjgW0C`
 
 `ccmsi` or `ccmsi help` or an invalid command will display this following help information. 
 
