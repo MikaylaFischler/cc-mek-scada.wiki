@@ -42,12 +42,32 @@ This design I tested with both sodium and water cooling on the same biome. This 
 
 <img width="790" alt="image" src="https://user-images.githubusercontent.com/2926271/221909165-77e02541-5be3-4523-9025-a5e5e796dfd6.png">
 
+#### The first 60 mB/t Reactor
+
+I built this one as a single row of max height fuel assemblies. This reactor was not able to overheat at any rate, and mathematically by its coolant tank it shouldn't be able to, since the rate was larger than its max.
+
+<img width="789" alt="image" src="https://user-images.githubusercontent.com/2926271/222946075-8e717f8c-de89-4932-87ed-adb4f0523362.png">
+
+#### The second 60 mB/t Reactor
+
+This was a standard cross pattern, and it did end up having a limit.
+
+<img width="789" alt="image" src="https://user-images.githubusercontent.com/2926271/222946092-6367ebc1-e038-4453-b889-c07d95d05dcd.png">
+
+But finding a trend here is not proving to be very easy, so lets try a different approach.
+
 ## ~~Theory~~ Attempt #2: Just use a Linear Fit
 
 <img width="692" alt="image" src="https://user-images.githubusercontent.com/2926271/222945782-41c95fe0-7868-45d4-bdfa-a779d1417829.png">
+
+<img width="361" alt="image" src="https://user-images.githubusercontent.com/2926271/222945997-03a6a0ad-5fc0-414d-8172-d9e365713d2d.png">
 
 Working with all this data, I found that a linear equation was the best fit for the data. But that little bump at the end, that's the issue. Two different reactors at different locations with identical builds have different maximum safe burn rates. I also noticed the boilers were running at different temperatures, but they had entirely different boiler builds. I feel like this shouldn't be the reason why this is occurring, but I'll do more investigation. What I do suspect is maybe the biome differences w/ environmental loss account for these slight differences.
 
 <img width="837" alt="image" src="https://user-images.githubusercontent.com/2926271/222945928-3461ddfb-ded5-4eb5-b595-bb69bd70aa08.png">
 
 Originally before I had tried the 175+ mB/t builds with reactor #3, I guessed that the error might be a parabola, but that did not turn out to be the case.
+
+<img width="406" alt="image" src="https://user-images.githubusercontent.com/2926271/222945979-9c5946e5-71d6-4054-961f-ba08259a94fa.png">
+
+Something is causing this discrepancy between identical reactors, now to find out what it is.
