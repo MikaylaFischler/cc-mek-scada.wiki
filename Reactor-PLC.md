@@ -19,7 +19,7 @@ The RPS checks for unsafe conditions and then SCRAMs the reactor if those condit
 
 ### RPS SCRAM Conditions
 
-* Critical/High Reactor Damage
+* High Reactor Damage
 * High Core Temperature
 * Low Coolant
 * Excess Waste
@@ -32,7 +32,7 @@ The RPS checks for unsafe conditions and then SCRAMs the reactor if those condit
 * PLC System Failure (reactor not formed)
 * Force Disabled (reactor force disabled by Mekanism itself due to having "melted down" on a server with meltdowns disabled)
 
-Critical/high damage is defined in `scada-common/constants.lua` as 90% damage.
+High damage is defined in `scada-common/constants.lua` as 90% damage.
 
 High core temperature is defined in `scada-common/constants.lua` as 1200K.
 
