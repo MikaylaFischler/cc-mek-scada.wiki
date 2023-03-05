@@ -42,10 +42,10 @@
 * **Startup Rate High**: [yellow] System computes this burn rate requires that extra coolant is buffered in pipes in order to not overheat (see the page on this for more information)
 
 ### RPS Panel
-<img width="526" alt="image" src="https://user-images.githubusercontent.com/2926271/221377225-ee922e87-db9c-4195-87d0-7c7d68943273.png">
+<img width="526" alt="image" src="https://user-images.githubusercontent.com/2926271/222939947-46f0b060-a632-4d1a-a429-725552ac1c97.png">
 
 * **RPS Trip**: [red, 4Hz] Reactor Protection System has tripped, see below items for the cause (or Manual/Auto trip on main panel)
-* **Damage Critical**: [red, 4Hz] The core has sustained at least 90% damage
+* **Damage Level High**: [red, 4Hz] The core has sustained at least 90% damage
 * **Excess Heated Coolant**: [yellow] The heated coolant level has exceeded 95% full, this is symptomatic of low coolant flow
 * **Excess Waste**: [yellow] The waste level has exceeded 95% full
 * **Core Temperature High**: [red, 4Hz] The core temperature has exceeded 1200K
