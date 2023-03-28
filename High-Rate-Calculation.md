@@ -73,3 +73,19 @@ Originally before I had tried the 175+ mB/t builds with reactor #3, I guessed th
 <img width="406" alt="image" src="https://user-images.githubusercontent.com/2926271/222945979-9c5946e5-71d6-4054-961f-ba08259a94fa.png">
 
 Something is causing this discrepancy between identical reactors, now to find out what it is.
+
+## Final Attempt (Chosen Implementation, [KISS principle](https://en.wikipedia.org/wiki/KISS_principle))
+
+I suspected biome, since that has some effects, but it doesn't seem environmental loss will help me calculate this, as both 250mB/t test reactors rest at the same environmental loss percentage.
+
+Final screenshot of excel workspace:
+
+<img width="1369" alt="image" src="https://user-images.githubusercontent.com/2926271/228091897-bf430792-ae38-49b9-89a3-513e8edd64b7.png">
+
+Looks like I've hit an impasse, so after reviewing all this data, the safest bet seems to just revert to the known fact: about 27% coolant causes overheating. With that, we can reverse calculate the burn rate that puts us at that level, and call that a high startup rate.
+
+<img width="143" alt="image" src="https://user-images.githubusercontent.com/2926271/228092785-82742a9b-080f-4c1a-9e7c-c337ca968fa2.png">
+
+Where 200,000 is the heating rate for sodium reactors, and Vcool is defined as:
+
+<img width="180" alt="image" src="https://user-images.githubusercontent.com/2926271/228092831-a0ed0827-67d2-4a0d-b353-605d2754f228.png">
