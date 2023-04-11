@@ -7,6 +7,33 @@ Unlike the RTUs, this device both provides an interface to a peripheral (the rea
 * Burn rate setpoint ramping
 * [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
 
+## Front Panel
+
+![image](https://user-images.githubusercontent.com/2926271/231237483-30d9ab7a-ede3-496b-ba85-f27f83c87b03.png)
+
+The front panel of the PLC should provide all the information you need to see what it's up to. This front panel is designed to look industrial, not a beautiful modern display screen. It uses "LEDs" to indicate states, and is color themed to look like an industrial automation device.
+
+### System Status
+- STATUS: green if initialized OK, red otherwise
+- HEARTBEAT: 1 Hz blink, 0.5s on 0.5s off if all timings are accurate (unlikely): indicates the main loop is running OK
+- REACTOR: red if reactor is not connected, yellow if it is not formed, green if it is formed & connected
+- MODEM: green off if disconnected, green on if connected
+- NETWORK: gray for no connection (always gray if networking is disabled), yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor.
+- RT ...: [co]routine thread statuses. green on if running, green off if not (thread stopped)
+
+### Reactor Status
+- RCT ACTIVE: reactor running (green on for on, green off for off)
+- RPS TRIP: RPS trip status, red flashing if tripped, red off for not tripped
+- RPS trip conditions shown on the right, red on if tripped, red off if not
+
+### Controls
+- SCRAM: SCRAM the reactor (manual trip)
+- RESET: reset the RPS
+
+### Versions
+- FW: PLC firmware version
+- NT: [network] communication protocol version
+
 ## Standalone vs Networked Mode
 
 Unlike every other application, the reactor PLC can be valuable by itself. While in standalone (non-networked) mode, the RPS can still function as a safety system without having a full facility set up. To do this, instead of continuously holding the reactor in SCRAM on a safety problem, the RPS SCRAMs the reactor ONCE, then resets the RPS. The user is now able to use the start button in the reactor's GUI (Mekanism) unlike in networked mode where the supervisor has to send the RESET RPS command.
