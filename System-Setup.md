@@ -2,6 +2,8 @@
 
 Here you will find detailed information on how to set up your system. If you want something brief, check out [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart).
 
+- For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html)
+
 ## Device Layout
 
 One common thing with all devices is that they each require one wireless modem to allow connections. The comms code as currently written *requires* the use of a wireless modem (devices will not operate without one, except for the reactor PLC which can run in a standalone mode). The `TRUSTED_RANGE` configuration option offers some of the security that using wired modems for comms would offer without the headache of dealing with CC: Tweaked network cables.
