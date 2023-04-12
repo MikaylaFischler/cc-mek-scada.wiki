@@ -66,3 +66,10 @@ High core temperature is defined in `scada-common/constants.lua` as 1200K.
 Low coolant (Coolant Level Low Low on annuncaitor) is defined in `scada-common/constants.lua` as <10% coolant fill.
 
 Excess waste is defined in `scada-common/constants.lua` as > 95% waste fill.
+
+## Emergency Coolant Control
+
+The reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. This feature is only enabled if a valid emergency coolant configuration is found in the config, which looks like the following:
+
+```lua
+```
