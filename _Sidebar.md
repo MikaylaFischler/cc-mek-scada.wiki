@@ -2,7 +2,7 @@
 
 1. **Device Feature Lists**
    1. [Reactor PLC](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC)
-   1. [RTUs](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU)
+   1. [RTU Gateways](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU)
    1. [Supervisory Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor)
    1. [Coordinator Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator)
    1. Pocket
