@@ -4,8 +4,8 @@ RTU gateways provide an interface to redstone and non-reactor peripherals for th
 
 ## Front Panel
 
-<img width="473" alt="image" src="https://user-images.githubusercontent.com/2926271/233794167-e625b338-3685-4ded-a48d-8ed2ca938296.png">
-<img width="475" alt="image" src="https://user-images.githubusercontent.com/2926271/233794172-925d4e44-75b1-409b-af8e-b7d4ef6b412f.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/2926271/233794167-e625b338-3685-4ded-a48d-8ed2ca938296.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/2926271/233794172-925d4e44-75b1-409b-af8e-b7d4ef6b412f.png">
 
 ### System Status
 
@@ -20,3 +20,7 @@ RTU gateways provide an interface to redstone and non-reactor peripherals for th
 - ##: RTU unit number (start of the line)
 - RT: RTU unit [co]routine thread status. green on if running, green off if not (thread stopped). green off always if it's a redstone RTU since those run on the main thread
 - DEVICE_TYPE: The second RTU status LED is labeled with the device type (detected) and its index (from the config file). at the end of the line is what the RTU is for (UNIT w/ ID or FACIL for facility)
+  - red: disconnected
+  - yellow: unformed
+  - orange: faulted
+  - green: OK
