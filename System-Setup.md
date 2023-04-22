@@ -61,13 +61,13 @@ These are intended to be self-documenting by the comments, but here are the exam
 These fields (except for `COMMS_TIMEOUT`) are used for all devices in their configurations.
 
 * `TRUSTED_RANGE` this should be an integer ≥ 1 if you want to use range limiting. This prevents devices from accepting messages from devices outside of this distance (in blocks).
-* `COMMS_TIMEOUT` this is the time before an existing connection is closed due to no messages being received.
+* `COMMS_TIMEOUT` this is the time before an existing connection is closed due to no messages being received. Sometimes it will use a different name depending on if a device has more than one connection type.
 * `LOG_PATH` the path to the log file to use. This file will be created if not present, and will be 'recycled' if it runs out of disk space (cleared and started fresh).
 * `LOG_MODE` determines of log files should be `1` cleared on application start or `0` appended to.
 
 ### Reactor PLC Configuration
 
-The reactor ID is the unit ID and should increment one per reactor. `SERVER_PORT` should be the device listening channel on the supervisor, and `LISTEN_PORT` can be any unique modem channel.
+The reactor ID is the unit ID and should increment one per reactor. `SERVER_PORT` should be the device listening channel on the supervisor, and `LISTEN_PORT` can be any unique modem channel. `EMERGENCY_COOL` can be enabled and set to control a Mekanism tube to allow/prevent emergency coolant flow when reactor coolant is low.
 
 ```lua
 local config = {}
@@ -76,6 +76,10 @@ local config = {}
 config.NETWORKED = true
 -- unique reactor ID
 config.REACTOR_ID = 1
+
+-- for offline mode, this redstone interface will turn off (open a valve)
+-- when emergency coolant is needed due to low coolant
+-- config.EMERGENCY_COOL = { side = "right", color = nil }
 
 -- port to send packets TO server
 config.SERVER_PORT = 16000
@@ -207,7 +211,7 @@ config.RTU_REDSTONE = {
 
 ### Supervisor Configuration
 
-Unlike with the client devices (PLC/RTU/Coordinator), the ports here should not be unique. `SCADA_DEV_LISTEN` is the channel that was used as `SERVER_PORT` for the RTUs and reactor PLCs. `SCADA_SV_LISTEN` is the listening channel for supervisor access by the coordinator. This device has three `COMMS_TIMEOUT`-like fields, one per each device type that can connect.
+Unlike with the client devices (PLC/RTU/Coordinator), the ports here should not be unique. `SCADA_DEV_LISTEN` is the channel that was used as `SERVER_PORT` for the RTUs and reactor PLCs. `SCADA_SV_CTL_LISTEN` is the listening channel for supervisor access by the coordinator or pocket computers. This device has three `COMMS_TIMEOUT`-like fields, one per each device type that can connect.
 
 Here you must define the number of reactors (4 in the below example) and their cooling configurations. This system supports a maximum of 2 boilers and 3 turbines per unit, because as per the Mekanism documentation, this is what is required to operate a max size reactor. If you have more than this...then...well, that isn't supported as of now. Try downsizing :)
 
@@ -218,14 +222,15 @@ local config = {}
 
 -- scada network listen for PLC's and RTU's
 config.SCADA_DEV_LISTEN = 16000
--- listen port for SCADA supervisor access by coordinators
-config.SCADA_SV_LISTEN = 16100
+-- listen port for SCADA supervisor access
+config.SCADA_SV_CTL_LISTEN = 16100
 -- max trusted modem message distance (0 to disable check)
 config.TRUSTED_RANGE = 0
 -- time in seconds (>= 2) before assuming a remote device is no longer active
 config.PLC_TIMEOUT = 5
 config.RTU_TIMEOUT = 5
 config.CRD_TIMEOUT = 5
+config.PKT_TIMEOUT = 5
 
 -- expected number of reactors
 config.NUM_REACTORS = 4
@@ -249,7 +254,7 @@ return config
 
 ### Coordinator Configuration
 
-This config has a whole exciting 3 ports. `SCADA_SV_PORT` is the `SCADA_SV_LISTEN` port for the supervisor. `SCADA_SV_LISTEN` is the channel that the coordinator has for supervisor replies, so this should be unique. `SCADA_API_LISTEN` will be the listening channel for pocket connection once that is implemented.
+This config has a whole exciting 3 ports. `SCADA_SV_PORT` is the `SCADA_SV_CTL_LISTEN` port for the supervisor. `SCADA_SV_CTL_LISTEN` is the channel that the coordinator has for supervisor replies, so this should be unique. `SCADA_API_LISTEN` will be the listening channel for pocket connection once that is implemented.
 
 `NUM_UNITS` here is used to validate the number of displays before a supervisor connection has been established, which provides the final ruling on how many units there actually are. `SOUNDER_VOLUME` is used for `speaker.play()` for the alarm sounder, this defaults to `1.0`. If you want things to be extra loud or quite, feel free to change it here. `TIME_24_HOUR` allows you to selected 24-hour or 12-hour time for the coordinator's main clock display. Do note, there [is a bug](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues#user-experience) with 12-hour time formatting on older versions of CC: Tweaked.
 
@@ -259,13 +264,14 @@ local config = {}
 -- port of the SCADA supervisor
 config.SCADA_SV_PORT = 16100
 -- port to listen to incoming packets from supervisor
-config.SCADA_SV_LISTEN = 16101
+config.SCADA_SV_CTL_LISTEN = 16101
 -- listen port for SCADA coordinator API access
 config.SCADA_API_LISTEN = 16200
 -- max trusted modem message distance (0 to disable check)
 config.TRUSTED_RANGE = 0
 -- time in seconds (>= 2) before assuming a remote device is no longer active
-config.COMMS_TIMEOUT = 5
+config.SV_TIMEOUT = 5
+config.API_TIMEOUT = 5
 
 -- expected number of reactor units, used only to require that number of unit monitors
 config.NUM_UNITS = 4
