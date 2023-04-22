@@ -69,7 +69,11 @@ Excess waste is defined in `scada-common/constants.lua` as > 95% waste fill.
 
 ## Emergency Coolant Control
 
-The reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. This feature is only enabled if a valid emergency coolant configuration is found in the config, which looks like the following:
+<img width="475" alt="image" src="https://user-images.githubusercontent.com/2926271/233794101-66ec3efe-207b-4931-856e-e9f5d86653ba.png">
+
+The reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. When configured, a new LED will appear on the front panel below the reactor active indicator. Yellow off indicates emergency coolant is not opened, yellow on indicates emergency coolant has been opened.
+
+This feature is only enabled if a valid emergency coolant configuration is found in the config, which looks like the following:
 
 ```lua
 -- for offline mode, this redstone interface will turn off (open a valve)
