@@ -56,8 +56,12 @@
 * **System Failure**: [orange, 2Hz] The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
 
 ### RCS Panel
-<img width="395" alt="image" src="https://user-images.githubusercontent.com/2926271/221389596-1292e870-90fa-410b-8c88-e21b60013330.png">
-<img width="395" alt="image" src="https://user-images.githubusercontent.com/2926271/221389579-00d5a7d8-2fb3-410c-93f6-0bb9ccad1d71.png">
+
+The RCS panel spaces indicators out differently depending on the number of boilers and turbines for that given reactor, as shown below.
+
+<img width="395" alt="image" src="https://user-images.githubusercontent.com/2926271/233796475-607d6418-8a96-4265-bc20-4eba6a0a2665.png">
+<img width="395" alt="image" src="https://user-images.githubusercontent.com/2926271/233796455-b84ec1f5-ef63-44e5-b0cc-42781f069580.png">
+<img width="395" alt="image" src="https://user-images.githubusercontent.com/2926271/233796470-0ab9b322-7b01-4672-9311-f635c6b5d837.png">
 
 * **RCS Hardware Fault**: [yellow] A boiler/turbine RTU has faulted
 * **Emergency Coolant**: [white, green] Off if no emergency coolant redstone output is available, white if valve is closed, green if valve is opened (coolant is allowed to flow)
@@ -65,7 +69,6 @@
 * **Boil Rate Mismatch**: [yellow] The total heating rate of the reactor is more than 4% off from the steam input rate of the turbines OR for sodium setups, the boiler boil rates are more than 4% off from the steam input rate of the turbines
 * **Steam Feed Mismatch**: [yellow] There is an above tolerance (default 10mB/t) difference between turbine flow and steam input rates or boilers/the reactor are gaining steam or losing water
 * **Max Water Return Feed**: [yellow] The turbines are condensing the max rate of water that they can per the build
-* **Turbine Trip**: [red, 4Hz] Turbine has stopped moving during operation, cannot cool heated coolant reactor
 
 #### Machine-Specific Checks
 These are "tagged" by IDs to their right, such as B1 being Boiler #1, T2 being Turbine #2 (as configured on the RTU, not arbitrary)
@@ -73,4 +76,5 @@ These are "tagged" by IDs to their right, such as B1 being Boiler #1, T2 being T
 * **Heating Rate Low**: [yellow] Boiler heating rate insufficient to reach boiling temperatures
 * **Steam Relief Valve Open**: [yellow, red] Turbine dumping mode set to dumping excess (yellow) or dumping (red)
 * **Turbine Over Speed**: [red] Turbine at max speed but still accumulating steam
+* **Generator Trip**: [yellow, 4Hz] Turbine still spinning but power is building up inside the turbine instead of flowing out
 * **Turbine Trip**: [red, 4Hz] Turbine stalled but steam is still flowing in
