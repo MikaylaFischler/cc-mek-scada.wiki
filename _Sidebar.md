@@ -8,7 +8,7 @@
    1. Pocket
 2. **Notable System Components**
    1. [Threaded PLC & RTU](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
-   1. Project File Layout/Overview
+   1. [Project File Layout/Overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Project-Files)
    1. [PPM - Protected Peripherals Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM)
    1. [RSIO - Redstone I/O](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RSIO)
    1. Utility Classes
