@@ -8,7 +8,7 @@ The specific error message from the failed function call can be checked. Automat
 
 The PPM provides a `should_terminate()` function that will report if any device had an exception caused by the computer receiving a Terminate instruction (`ctrl + T` in the computer console usually).
 
-Code for this system can be found under `/scada-common/ppm.lua`.
+Code for this system can be found within the file `/scada-common/ppm.lua`.
 
 ### Virtual Devices
 
