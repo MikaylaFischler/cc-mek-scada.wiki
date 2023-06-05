@@ -12,7 +12,7 @@ RTU gateways provide an interface to redstone and non-reactor peripherals for th
 - POWER: decorative, always should be on
 - HEARTBEAT: 0.5 Hz blink, 1s on 1s off if all timings are accurate (unlikely): indicates the main loop is running OK
 - MODEM: green off if disconnected, green on if connected
-- NETWORK: gray for no connection (always gray if networking is disabled), yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor
+- NETWORK: gray for no connection acknowledged yet, red if supervisor connection denied generically, orange for version mismatch, green for successful link with supervisor.
 - RT ...: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
 ### RTU Statuses
