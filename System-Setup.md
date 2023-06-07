@@ -4,6 +4,8 @@ Here you will find detailed information on how to set up your system. If you wan
 
 - For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html)
 
+### **You will need to select 5 channels for use with the wireless modems for the system, please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.**
+
 ## Device Layout
 
 One common thing with all devices is that they each require one wireless modem to allow connections. The comms code as currently written *requires* the use of a wireless modem (devices will not operate without one, except for the reactor PLC which can run in a standalone mode). The `TRUSTED_RANGE` configuration option offers some of the security that using wired modems for comms would offer without the headache of dealing with CC: Tweaked network cables.
@@ -65,9 +67,19 @@ These fields (except for `COMMS_TIMEOUT`) are used for all devices in their conf
 * `LOG_PATH` the path to the log file to use. This file will be created if not present, and will be 'recycled' if it runs out of disk space (cleared and started fresh).
 * `LOG_MODE` determines of log files should be `1` cleared on application start or `0` appended to.
 
+### Network Channels
+
+As you set up your system, keep in mind (or write down) the [network channels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) you will be using. The defaults are listed below, and anywhere where their names are used in config files, the same number must be used.
+
+* `SVR_CHANNEL` : default 16240, channel for supervisor communication (listened on by the supervisor)
+* `PLC_CHANNEL` : default 16241, channel for PLC communication (listened on by all PLCs)
+* `RTU_CHANNEL` : default 16242, channel for RTU communication (listened on by all RTUs)
+* `CRD_CHANNEL` : default 16243, channel for coordinator communication (listened on by the coordinator)
+* `PKT_CHANNEL` : default 16244, channel for pocket computer communication (listened on by all pocket computers)
+
 ### Reactor PLC Configuration
 
-The reactor ID is the unit ID and should increment one per reactor. `SERVER_PORT` should be the device listening channel on the supervisor, and `LISTEN_PORT` can be any unique modem channel. `EMERGENCY_COOL` can be enabled and set to control a Mekanism tube to allow/prevent emergency coolant flow when reactor coolant is low.
+The reactor ID is the unit ID and should increment one per reactor. `EMERGENCY_COOL` can be enabled and set to control a Mekanism pressurized tube via redstone sensitivity to allow/prevent emergency coolant flow when reactor coolant is low.
 
 ```lua
 local config = {}
@@ -81,10 +93,10 @@ config.REACTOR_ID = 1
 -- when emergency coolant is needed due to low coolant
 -- config.EMERGENCY_COOL = { side = "right", color = nil }
 
--- port to send packets TO server
-config.SERVER_PORT = 16000
--- port to listen to incoming packets FROM server
-config.LISTEN_PORT = 14001
+-- supervisor comms channel
+config.SVR_CHANNEL = 16240
+-- PLC comms channel
+config.PLC_CHANNEL = 16241
 -- max trusted modem message distance (0 to disable check)
 config.TRUSTED_RANGE = 0
 -- time in seconds (>= 2) before assuming a remote device is no longer active
@@ -96,23 +108,25 @@ config.LOG_PATH = "/log.txt"
 --  0 = APPEND (adds to existing file on start)
 --  1 = NEW (replaces existing file on start)
 config.LOG_MODE = 0
+-- true to log verbose debug messages
+config.LOG_DEBUG = false
 
 return config
 ```
 
 ### RTU Configuration
 
-These are the most complicated configuration files. `SERVER_PORT` and `LISTEN_PORT` rules are the same as for the PLC (to clarify, NOT the same listening ports!). 
+These are the most complicated configuration files. 
 
 ```lua
 local rsio = require("scada-common.rsio")
 
 local config = {}
 
--- port to send packets TO server
-config.SERVER_PORT = 16000
--- port to listen to incoming packets FROM server
-config.LISTEN_PORT = 15001
+-- supervisor comms channel
+config.SVR_CHANNEL = 16240
+-- RTU/MODBUS comms channel
+config.RTU_CHANNEL = 16242
 -- max trusted modem message distance (0 to disable check)
 config.TRUSTED_RANGE = 0
 -- time in seconds (>= 2) before assuming a remote device is no longer active
@@ -124,6 +138,8 @@ config.LOG_PATH = "/log.txt"
 --  0 = APPEND (adds to existing file on start)
 --  1 = NEW (replaces existing file on start)
 config.LOG_MODE = 0
+-- true to log verbose debug messages
+config.LOG_DEBUG = false
 
 -- RTU peripheral devices (named: side/network device name)
 config.RTU_DEVICES = {
@@ -211,7 +227,7 @@ config.RTU_REDSTONE = {
 
 ### Supervisor Configuration
 
-Unlike with the client devices (PLC/RTU/Coordinator), the ports here should not be unique. `SCADA_DEV_LISTEN` is the channel that was used as `SERVER_PORT` for the RTUs and reactor PLCs. `SCADA_SV_CTL_LISTEN` is the listening channel for supervisor access by the coordinator or pocket computers. This device has three `COMMS_TIMEOUT`-like fields, one per each device type that can connect.
+This config file includes all 5 networking channels as the supervisor is the center of all the action. It therefor has four `COMMS_TIMEOUT`-like fields, one per each device type that can connect.
 
 Here you must define the number of reactors (4 in the below example) and their cooling configurations. This system supports a maximum of 2 boilers and 3 turbines per unit, because as per the Mekanism documentation, this is what is required to operate a max size reactor. If you have more than this...then...well, that isn't supported as of now. Try downsizing :)
 
@@ -220,10 +236,16 @@ This example is for four units, so with two for example you would only have two 
 ```lua
 local config = {}
 
--- scada network listen for PLC's and RTU's
-config.SCADA_DEV_LISTEN = 16000
--- listen port for SCADA supervisor access
-config.SCADA_SV_CTL_LISTEN = 16100
+-- supervisor comms channel
+config.SVR_CHANNEL = 16240
+-- PLC comms channel
+config.PLC_CHANNEL = 16241
+-- RTU/MODBUS comms channel
+config.RTU_CHANNEL = 16242
+-- coordinator comms channel
+config.CRD_CHANNEL = 16243
+-- pocket comms channel
+config.PKT_CHANNEL = 16244
 -- max trusted modem message distance (0 to disable check)
 config.TRUSTED_RANGE = 0
 -- time in seconds (>= 2) before assuming a remote device is no longer active
@@ -248,25 +270,25 @@ config.LOG_PATH = "/log.txt"
 --  0 = APPEND (adds to existing file on start)
 --  1 = NEW (replaces existing file on start)
 config.LOG_MODE = 0
+-- true to log verbose debug messages
+config.LOG_DEBUG = false
 
 return config
 ```
 
 ### Coordinator Configuration
 
-This config has a whole exciting 3 ports. `SCADA_SV_PORT` is the `SCADA_SV_CTL_LISTEN` port for the supervisor. `SCADA_SV_CTL_LISTEN` is the channel that the coordinator has for supervisor replies, so this should be unique. `SCADA_API_LISTEN` will be the listening channel for pocket connection once that is implemented.
-
 `NUM_UNITS` here is used to validate the number of displays before a supervisor connection has been established, which provides the final ruling on how many units there actually are. `SOUNDER_VOLUME` is used for `speaker.play()` for the alarm sounder, this defaults to `1.0`. If you want things to be extra loud or quite, feel free to change it here. `TIME_24_HOUR` allows you to selected 24-hour or 12-hour time for the coordinator's main clock display. Do note, there [is a bug](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues#user-experience) with 12-hour time formatting on older versions of CC: Tweaked.
 
 ```lua
 local config = {}
 
--- port of the SCADA supervisor
-config.SCADA_SV_PORT = 16100
--- port to listen to incoming packets from supervisor
-config.SCADA_SV_CTL_LISTEN = 16101
--- listen port for SCADA coordinator API access
-config.SCADA_API_LISTEN = 16200
+-- supervisor comms channel
+config.SVR_CHANNEL = 16240
+-- coordinator comms channel
+config.CRD_CHANNEL = 16243
+-- pocket comms channel
+config.PKT_CHANNEL = 16244
 -- max trusted modem message distance (0 to disable check)
 config.TRUSTED_RANGE = 0
 -- time in seconds (>= 2) before assuming a remote device is no longer active
@@ -289,6 +311,8 @@ config.LOG_PATH = "/log.txt"
 --  0 = APPEND (adds to existing file on start)
 --  1 = NEW (replaces existing file on start)
 config.LOG_MODE = 0
+-- true to log verbose debug messages
+config.LOG_DEBUG = false
 
 return config
 ```
