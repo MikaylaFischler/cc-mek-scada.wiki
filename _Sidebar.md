@@ -12,7 +12,7 @@
    1. [PPM - Protected Peripherals Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM)
    1. [RSIO - Redstone I/O](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RSIO)
    1. Utility Classes
-   1. Comms & Crypto
+   1. [Networking](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking)
 3. **User Manual**
    1. [System Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup)
    1. [Redstone Waste Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup)
