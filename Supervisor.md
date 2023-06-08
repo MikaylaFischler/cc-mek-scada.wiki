@@ -47,7 +47,7 @@ This lists all currently connected RTUs, utilizing a scroll box to go through th
 
 ![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/dc0fea10-debb-4e39-94d7-9e46c56a71c1)
 
-* @ ___: RTU computer ID
+* @ C ___: RTU computer ID
 * UNITS: number of (non-virtual, aka successfully initialized) RTU units on the connected RTU gateway
 * FW: RTU's firmware version
 * RTT: round trip time between the supervisor and the RTU
@@ -68,6 +68,6 @@ This lists all currently connected pocket computers, utilizing a scroll box to g
 
 ![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0fbc335e-7dc4-42aa-8d56-1f77e465523b)
 
-* @ ___: pocket computer ID
+* @ C ___: pocket computer ID
 * FW: pocket computer's firmware version
 * RTT: round trip time between the supervisor and the pocket computer
