@@ -30,11 +30,11 @@ Or, it's on pastebin now! Version 1.2 of the installer can be downloaded using t
 
 <img width="479" alt="image" src="https://user-images.githubusercontent.com/2926271/221738559-77a7527d-bf77-4212-bd68-0c6532b83986.png">
 
-Note that the tag/branch should generally be left alone as `main` would provide the most up-to-date released code. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Here is an example of using the check command with/without a branch before this program has been released. Since main has no `install_manifest.json` when I ran this pre-release, it gives an error. Specifying `devel` gives me the development branch manifest.
+Note that the tag/branch should generally be left alone as `main` would provide the most up-to-date released code. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. `latest` is another likely use of this option, which will (sometimes, depending on when it's updated) provide newer code, usually with lest rigorous testing completed. Below, to the right, is an example of using the check command with/without a branch before this program has been released. Since main had no `install_manifest.json` when I ran this earlier pre-release, it gives an error. Specifying `devel` gives me the development branch manifest.
+
+<img width="479" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/57ed52e6-5f22-453f-b4fa-4cb95f332d0b.png">
 
 <img width="479" alt="image" src="https://user-images.githubusercontent.com/2926271/221739186-03816780-c8d8-4fec-a9bd-23b3e6518d09.png">
-
-To reiterate, typically _**you should not be using `devel` as it may not be fully tested**_.
 
 ### Space Requirements
 
@@ -319,14 +319,15 @@ return config
 
 ## Initial Startup
 
-For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTUs perform extensive validation of the config tables, so any errors there will be listed. Please be sure not to duplicate indexes on RTUs or reactor unit IDs on PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal and log file). The successful RTU and PLC terminal outputs are shown below.
+For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTUs perform extensive validation of the config tables, so any errors there will be listed. Please be sure not to duplicate indexes on RTUs or reactor unit IDs on PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal and log file). The successful RTU and PLC front panels are shown below.
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221735250-be6c96c0-7341-4a19-99fa-85425e7166b1.png">
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221735269-ae462986-f733-4047-9220-5f9e759960c5.png">
+![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6a0d395e-c6ec-4eae-8bdc-43050283e35a)
+![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4635d47f-e385-4c8d-8dc3-481718d132b5)
 
-The supervisor will list out all the connections as they are established (and will list disconnections as well). The type, version, and remote channels are shown for each connection, so the `[:14001]` for reactor PLC unit #1 indicates the PLC is on channel 14001.
+The supervisor will list out all the connections in scroll boxes or static lists, depending on device type. Tabs and lists allow viewing all the connected types. Computer IDs are included for all devices, which are prefaced with an `@` sign wherever listed (except the coordinator that spells out "COMPUTER".
 
-<img width="536" alt="image" src="https://user-images.githubusercontent.com/2926271/221735479-727a942b-22ae-4e98-8ec6-af2ec110bd3c.png">
+<img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/ba20f330-9d04-4e86-b67c-1defd45b4de7.png">
+<img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/01626b74-a4e1-44d0-bbed-4979a2bf9274.png">
 
 The coordinator gives a nice fancy output on its main monitor (including a nice little spinny line as it attempts to connect to the supervisor).
 
