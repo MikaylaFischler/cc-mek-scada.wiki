@@ -17,7 +17,7 @@ The front panel of the PLC should provide all the information you need to see wh
 - STATUS: green if initialized OK, red otherwise
 - HEARTBEAT: 1 Hz blink, 0.5s on 0.5s off if all timings are accurate (unlikely): indicates the main loop is running OK
 - REACTOR: red if reactor is not connected, yellow if it is not formed, green if it is formed & connected
-- MODEM: green off if disconnected, green on if connected (in gray font, the computer ID is shown next to this indicator)
+- MODEM: green off if disconnected, green on if connected (in gray, the computer ID is shown next to this indicator)
 - NETWORK: gray for no connection (always gray if networking is disabled), red if supervisor connection denied generically, yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor.
 - RT ...: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
