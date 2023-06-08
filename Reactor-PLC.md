@@ -9,7 +9,7 @@ Unlike the RTUs, this device both provides an interface to a peripheral (the rea
 
 ## Front Panel
 
-![image](https://user-images.githubusercontent.com/2926271/231237483-30d9ab7a-ede3-496b-ba85-f27f83c87b03.png)
+![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0bfc6e13-a059-4497-956e-fc93d7b3c3bf)
 
 The front panel of the PLC should provide all the information you need to see what it's up to. This front panel is designed to look industrial, not a beautiful modern display screen. It uses "LEDs" to indicate states, and is color themed to look like an industrial automation device.
 
@@ -17,7 +17,7 @@ The front panel of the PLC should provide all the information you need to see wh
 - STATUS: green if initialized OK, red otherwise
 - HEARTBEAT: 1 Hz blink, 0.5s on 0.5s off if all timings are accurate (unlikely): indicates the main loop is running OK
 - REACTOR: red if reactor is not connected, yellow if it is not formed, green if it is formed & connected
-- MODEM: green off if disconnected, green on if connected
+- MODEM: green off if disconnected, green on if connected (in gray font, the computer ID is shown next to this indicator)
 - NETWORK: gray for no connection (always gray if networking is disabled), red if supervisor connection denied generically, yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor.
 - RT ...: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
@@ -69,7 +69,7 @@ Excess waste is defined in `scada-common/constants.lua` as > 95% waste fill.
 
 ## Emergency Coolant Control
 
-<img width="475" alt="image" src="https://user-images.githubusercontent.com/2926271/233794101-66ec3efe-207b-4931-856e-e9f5d86653ba.png">
+![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/dfb5ca88-eb04-4133-8cc7-3e0030f25e52)
 
 The reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. When configured, a new LED will appear on the front panel below the reactor active indicator. Yellow off indicates emergency coolant is not opened, yellow on indicates emergency coolant has been opened.
 
