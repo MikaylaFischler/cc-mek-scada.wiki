@@ -4,14 +4,14 @@ RTU gateways provide an interface to redstone and non-reactor peripherals for th
 
 ## Front Panel
 
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/2926271/233794167-e625b338-3685-4ded-a48d-8ed2ca938296.png">
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/2926271/233794172-925d4e44-75b1-409b-af8e-b7d4ef6b412f.png">
+![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8b7c97de-1f7f-440a-8abe-a5b3384a3ddf)
+![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f5bd7635-9539-43a8-bde7-a4c7cc9e7968)
 
 ### System Status
 
 - POWER: decorative, always should be on
 - HEARTBEAT: 0.5 Hz blink, 1s on 1s off if all timings are accurate (unlikely): indicates the main loop is running OK
-- MODEM: green off if disconnected, green on if connected
+- MODEM: green off if disconnected, green on if connected (in gray, the computer ID is shown next to this indicator)
 - NETWORK: gray for no connection acknowledged yet, red if supervisor connection denied generically, orange for version mismatch, green for successful link with supervisor.
 - RT ...: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
