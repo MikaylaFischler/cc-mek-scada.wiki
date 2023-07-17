@@ -1,4 +1,4 @@
-<img width="1103" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/987763e5-f62e-4d93-ad9c-325ca4880fbf">
+<img width="1139" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/185401bf-849a-4103-a5be-81bef688f97e">
 
 ## Network Architecture
 
