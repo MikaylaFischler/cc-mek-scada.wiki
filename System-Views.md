@@ -91,10 +91,11 @@ This interface controls all the units set to automatic waste mode. 3 waste produ
 
 #### Indicators
 
-* **Fallback Active**: [white] Plutonium fallback is active, production has been switched temporarily to plutonium.
-* Plutonium Rate: Plutonium production rate, which is always the burn rate of units assigned to plutonium divided by 10.
-* Polonium Rate: Polonium production rate, which is always the burn rate of units assigned to polonium or antimatter divided by 10.
-* Antimatter Rate: Reported production rate from the SPS, converted to microbuckets per tick.
+* **Fallback Active**: [white] Plutonium fallback is active, production has been switched temporarily to plutonium
+* Plutonium Rate: Plutonium production rate, which is always the burn rate of units assigned to plutonium divided by 10
+* Polonium Rate: Polonium production rate, which is always the burn rate of units assigned to polonium or antimatter divided by 10
+* Antimatter Rate: Reported production rate from the SPS, converted to microbuckets per tick
+* Linked SNAs: Total number of solar neutron activators connected to the system
 
 ### Induction Matrix
 
