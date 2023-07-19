@@ -1,11 +1,12 @@
 # Control Room Annunciator Panels
 
 ## Facility Annunciator Panel
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/2926271/221378549-4fcc9a01-2b00-4d6e-b437-7d3864c78683.png">
+<img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e2091f54-4a71-4fc9-84fa-c8a20a16fc76">
 
 * **Unit Systems Online**: [green] All unit systems (reactors, boilers, and turbines) are connected
-* **Induction Matrix**: [green] The induction matrix is connected
 * **Radiation Monitor**: [green] The facility radiation monitor is connected
+* **Induction Matrix**: [green] The induction matrix is connected
+* **SPS Connected**: [green] The supercritical phase shifter is connected
 * **Configured Units Ready**: [green] All units configured for auto control are ready for auto control
 * **Process Active**: [green] Automatic process control is active
 * **Process Ramping**: [white, 4Hz] Automatic process control is performing an initial ramp-up of the reactors for later PID control (generation and charge mode)
