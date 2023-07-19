@@ -59,11 +59,11 @@ This display dynamically scales based on the number of boilers and turbines. The
 
 ### Facility and Process Control
 
-<img width="265" alt="image" src="https://user-images.githubusercontent.com/2926271/221395747-80206d35-4adf-41a7-8451-77f5b1e9db17.png">
+<img width="324" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6e6ca58a-90ed-4659-850c-eb5f4daf33db">
 
 Facility level SCRAM and alarm ACK (ack all alarms for all units) are to the left of the process controls, above the [facility annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#facility-annunciator-panel). Facility radiation is displayed below, and the count of all connected RTUs is displayed next to that.
 
-<img width="751" alt="image" src="https://user-images.githubusercontent.com/2926271/221395739-1f54eaa4-305e-4356-a85c-4c74033837b9.png">
+<img width="938" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/60a1f53b-0890-49e8-b08d-671e89f28aaf">
 
 The three control target controls are at the top left of the process control. The burn target is a target burn rate that will be split amongst all the assigned units. The total burn rate of all assigned units is shown in the indicator in brown. The charge target is the induction matrix charge level in MFE to attempt to maintain with process control. The current charge of the induction matrix is shown in the indicator in brown. The generation target is the total induction matrix input rate to attempt to maintain. The current induction matrix input is shown in the indicator in brown. The selector for which mode is next to the burn target control.
 
@@ -73,6 +73,8 @@ The three control target controls are at the top left of the process control. Th
 * Generation Rate: Use all assigned units to attempt to maintain the Generation Target.
 
 All unit limits are below the mode selector. The current burn rates of the units is shown in brown. Unit status indicators are shown to the right, including the ready state (all unit devices are online, OK, not tripped, have builds, have statuses, etc) and the degraded state (unit devices faulted, disconnected, etc).
+
+Above the unit statuses are the waste modes for each unit. "Auto" lights up white if the unit is set to auto waste mode, and is off otherwise. To the right of that is the waste mode: Pu for plutonium, Po for polonium, and AM for anti-matter.
 
 ### Induction Matrix
 
