@@ -76,6 +76,26 @@ All unit limits are below the mode selector. The current burn rates of the units
 
 Above the unit statuses are the waste modes for each unit. "Auto" lights up white if the unit is set to auto waste mode, and is off otherwise. To the right of that is the waste mode: Pu for plutonium, Po for polonium, and AM for anti-matter.
 
+### Facility Waste Production
+
+<img width="417" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/578c0896-3db7-4ba2-b1b5-ced8a6fad80a">
+<img width="417" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d0e7f752-0386-43f4-a664-b54427ffddff">
+
+This interface controls all the units set to automatic waste mode. 3 waste products are available for production, in addition to enabling the option of "Pu Fallback". When set to Polonium or Antimatter with this option enabled, if the combined production rate of the connected SNAs for any given unit is insufficient to process the waste output of that unit, the system will switch to Plutonium production. This likely will only occur at night, but depending on your setup and conditions, storms may also cause the system to fallback to Plutonium. The main use case for this is to avoid waste buildup in pipes, but it's also a way to balance different waste product production with the day/night cycle.
+
+#### Waste Status Tags
+
+* PLUTONIUM (green) → plutonium production active
+* POLONIUM (cyan) → polonium production active
+* ANTI MATTER (purple) → anti-matter production active
+
+#### Indicators
+
+* **Fallback Active**: [white] Plutonium fallback is active, production has been switched temporarily to plutonium.
+* Plutonium Rate: Plutonium production rate, which is always the burn rate of units assigned to plutonium divided by 10.
+* Polonium Rate: Polonium production rate, which is always the burn rate of units assigned to polonium or antimatter divided by 10.
+* Antimatter Rate: Reported production rate from the SPS, converted to microbuckets per tick.
+
 ### Induction Matrix
 
 <img width="333" alt="image" src="https://user-images.githubusercontent.com/2926271/221395840-fae5485a-21a5-48ce-8cf1-aede4b44c375.png">
@@ -145,7 +165,7 @@ This panel is used to assign a unit to auto control groups. "Manual" allows for 
 
 Depending on redstone connections, this allows routing reactor waste to different production systems.
 
-* Auto: NOT IMPLEMENTED YET
+* Auto: Control production through the facility waste control interface
 * Pu: Plutonium pellet production
 * Po: Polonium pellet production
 * AM: Antimatter production
