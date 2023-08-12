@@ -6,6 +6,8 @@ Here you will find detailed information on how to set up your system. If you wan
 
 ### **You will need to select 5 channels for use with the wireless modems for the system, please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.**
 
+1. [Device Layout](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup/#Device-Layout)
+
 ## Device Layout
 
 One common thing with all devices is that they each require one wireless modem to allow connections. The comms code as currently written *requires* the use of a wireless modem (devices will not operate without one, except for the reactor PLC which can run in a standalone mode). The `TRUSTED_RANGE` configuration option offers some of the security that using wired modems for comms would offer without the headache of dealing with CC: Tweaked network cables.
