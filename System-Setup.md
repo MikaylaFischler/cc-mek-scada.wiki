@@ -16,6 +16,14 @@ Here you will find detailed information on how to set up your system. If you wan
    1. [Updating](#updating)
    1. [Uninstalling](#uninstalling)
 1. [Config Files](#config-files)
+   1. [Common Configuration](#common-configuration)
+   1. [Network Channels](#network-channels)
+   1. [Reactor PLC Configuration](#reactor-plc-configuration)
+   1. [RTU Configuration](#rtu-configuration)
+      1. [Facility Devices](#facility-devices)
+   1. [Supervisor Configuration](#supervisor-configuration)
+   1. [Coordinator Configuration](#coordinator-configuration)
+1. [Initial Startup](#inital-startup)
 
 ## Device Layout
 
