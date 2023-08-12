@@ -7,6 +7,8 @@ Here you will find detailed information on how to set up your system. If you wan
 ### **You will need to select 5 channels for use with the wireless modems for the system, please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.**
 
 1. [Device Layout](#device-layout)
+   1. [Coordinator Displays](#coordinator-displays)
+1. [Application Installation](#application-installation)
 
 ## Device Layout
 
