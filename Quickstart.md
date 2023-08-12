@@ -8,7 +8,9 @@ The config files are intended to be self-documenting, so you can likely figure t
 
 Remember you can only have one coordinator and one supervisor in any given facility system, with a maximum of 4 reactor units (each with no more than 2 boilers and no more than 3 turbines).
 
-I've made a basic setup/usage guide video for the beta software, which can be found [here](https://youtu.be/TaxsKxPHBao).
+I've made a basic setup/usage guide video for the beta software, which can be found here:
+
+[![Beta Setup Guide](https://img.youtube.com/vi/TaxsKxPHBao/0.jpg)](https://www.youtube.com/watch?v=TaxsKxPHBao)
 
 Most errors in configs and setup will be reported on their respective devices, but not all. If you're having issues, check out the full setup guide and jump to the areas you think might help, ask for help on the GitHub discussions, or ask on the Discord.
 
