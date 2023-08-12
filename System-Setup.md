@@ -23,7 +23,7 @@ Here you will find detailed information on how to set up your system. If you wan
       1. [Facility Devices](#facility-devices)
    1. [Supervisor Configuration](#supervisor-configuration)
    1. [Coordinator Configuration](#coordinator-configuration)
-1. [Initial Startup](#inital-startup)
+1. [Initial Startup](#initial-startup)
 
 ## Device Layout
 
