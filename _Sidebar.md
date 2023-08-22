@@ -23,7 +23,7 @@
          1. [Updating](#updating)
          1. [Uninstalling](#uninstalling)
       1. [Config Files](#config-files)
-               1. [Common Configuration](#common-configuration)
+         1. [Common Configuration](#common-configuration)
          1. [Network Channels](#network-channels)
          1. [Reactor PLC Configuration](#reactor-plc-configuration)
          1. [RTU Configuration](#rtu-configuration)
