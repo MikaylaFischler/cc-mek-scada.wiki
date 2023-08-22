@@ -4,7 +4,7 @@ Here you will find detailed information on how to set up your system. If you wan
 
 - For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html)
 
-### **You will need to select 5 channels for use with the wireless modems for the system, please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.**
+### **You will need to select 5 channels for use with the wireless modems in the system, please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.**
 
 ## Table of Contents
 
