@@ -309,6 +309,48 @@ config.LOG_DEBUG = false
 return config
 ```
 
+#### Advanced Facility Dynamic Tank Configuration
+
+```lua
+-- advanced facility dynamic tank configuration
+-- (see wiki for details)
+-- by default, dynamic tanks are for each unit
+config.FAC_TANK_MODE = 0
+config.FAC_TANK_DEFS = { 0, 0, 0, 0 }
+```
+
+These two options allow assigning dynamic tanks as facility devices, then indicating which units they are connected to. There are a total of 8 facility tank modes, not including mode `0`, which is just unit-only tanks. Each mode defines both how many dynamic tanks are expected, and which units are connected to which. There are limits to how the modes work, since devices need to be in order to allow them to be rendered properly, so you may have to re-index your units if you have creative cooling layouts.
+
+> Example layout: A A B C
+
+That defines that there are 3 total facility tanks (A, B, C) and facility tank 1 (A) is connected to units 1 & 2. Tank 2 (B) is connected to unit 3, then tank 3 is connected to unit 4.
+
+The tank modes are as follows ('Mode' is the value to use for `FAC_TANK_MODE`):
+
+| Mode | Total Facility Tanks | Layout |
+| --- | --- | --- |
+| `1` | 1 | `A A A A` |
+| `2` | 2 | `A A A B` |
+| `3` | 2 | `A A B B` |
+| `4` | 2 | `A B B B` |
+| `5` | 3 | `A A B C` |
+| `6` | 3 | `A B B C` |
+| `7` | 3 | `A B C C` |
+| `8` | 4 | `A B C D` |
+
+For the `FAC_TANK_DEFS`, it must be a table with the same length as the number of units. Each entry defines how that unit should be connected, so in conjunction with the mode, the system is then able to determine your layout.
+
+- A `0` means that unit has no connection to any dynamic tank. 
+- A `1` means that unit is connected to its own tank. This can be done for any unit in any facility mode.
+- A `2` means that unit is connect to a facility dynamic tank.
+
+For example, if Unit 1 in mode 2 is set to `1` and the rest are set to `2`, the system would interpret that as one dynamic tank for reactor 1, then two dynamic tanks for the facility. Facility tank 1 would connect to units 2 and 3, and tank 2 would connect to unit 4. That would look like:
+
+```lua
+config.FAC_TANK_MODE = 2
+config.FAC_TANK_DEFS = { 1, 2, 2, 2 }
+```
+
 ### Coordinator Configuration
 
 `NUM_UNITS` here is used to validate the number of displays before a supervisor connection has been established, which provides the final ruling on how many units there actually are. `SOUNDER_VOLUME` is used for `speaker.play()` for the alarm sounder, this defaults to `1.0`. If you want things to be extra loud or quite, feel free to change it here. `TIME_24_HOUR` allows you to selected 24-hour or 12-hour time for the coordinator's main clock display. Do note, there [is a bug](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues#user-experience) with 12-hour time formatting on older versions of CC: Tweaked.
