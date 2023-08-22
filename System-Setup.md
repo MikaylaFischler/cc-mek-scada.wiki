@@ -22,6 +22,7 @@ Here you will find detailed information on how to set up your system. If you wan
    1. [RTU Configuration](#rtu-configuration)
       1. [Facility Devices](#facility-devices)
    1. [Supervisor Configuration](#supervisor-configuration)
+      1. [Advanced Facility Dynamic Tank Configuration](#advanced-facility-dynamic-tank-configuration)
    1. [Coordinator Configuration](#coordinator-configuration)
 1. [Initial Startup](#initial-startup)
 
@@ -310,6 +311,8 @@ return config
 ```
 
 #### Advanced Facility Dynamic Tank Configuration
+
+> Note: this is not released yet.
 
 ```lua
 -- advanced facility dynamic tank configuration
