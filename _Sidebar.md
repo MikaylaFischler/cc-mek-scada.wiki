@@ -43,7 +43,7 @@
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
 4. **Notes**
    1. [Known Issues](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues)
-   1. [Coordinator Config File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
+   1. [Coordinator Settings File](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File)
    1. [Process Closed Loop Controller](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller)
    1. [Project Files and Layout](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Project-Files)
    1. [CC: Tweaked Character Set](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Characters)
