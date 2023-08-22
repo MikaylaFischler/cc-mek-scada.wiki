@@ -33,19 +33,20 @@ A typical setup would have a reactor PLC per reactor, one or more RTUs connected
 
 ### Coordinator Displays
 
-There must always be one main system display, which will need to be the maximum monitor width of 8 monitor blocks. The height depends on the number of units configured, ranging from 4 to 6 blocks. Each unit will additionally require its own unit monitor, which is always a square 4 blocks by 4 blocks.
+1. There is one main system display, which will need to be the maximum monitor width of 8 monitor blocks. The height depends on the number of units configured, ranging from 4 to 6 blocks. 
+2. The flow monitor display that also must be 8 blocks wide. Height also depends on the number of units configured. In the beta, this can be disabled in the config to support legacy setups.
+3. Each unit will additionally require its own unit monitor, which is always a square 4 blocks by 4 blocks.
 
-If one or more displays are not assigned to a unit or main display, an interactive prompt will appear in the terminal to assign the displays. You will only be able to assign displays not already assigned to other units/the main monitor. If you wish to change or unassign these, you can edit the `/coord.settings` [file](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File).
+If one or more displays are not assigned to a unit, main, or flow display, an interactive prompt will appear in the terminal to assign the displays. You will only be able to assign displays not already assigned to other units/the main monitor. If you wish to change or unassign these, you can edit the `/coord.settings` [file](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File).
 
 ## Application Installation
 
 This project has a whole lot of files, so the typical use of a single `wget` or pastbin download is not recommended. Therefor, a single file installation program is available titled `ccmsi.lua` (cc-mek-scada installer). The installation process pulls down a file called `install_manifest.json`. Do not delete this as it is required for updating or uninstalling an already installed application.
 
-To download the installer from GitHub using wget, use this command: `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
+- To download the installer from GitHub using wget, use this command: `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
+- Version 1.7d of the installer can be downloaded from pastebin using this command: `pastebin get RGasyTM4 ccmsi.lua`
 
-Or, it's on pastebin now! Version 1.5a of the installer can be downloaded using this command: `pastebin get tUVtJFxX ccmsi.lua`
-
-`ccmsi` or `ccmsi help` or an invalid command will display this following help information. 
+`ccmsi` or `ccmsi help` (or an invalid command) will display this following help information. 
 
 <img width="479" alt="image" src="https://user-images.githubusercontent.com/2926271/221738559-77a7527d-bf77-4212-bd68-0c6532b83986.png">
 
