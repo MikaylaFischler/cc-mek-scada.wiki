@@ -6,7 +6,7 @@ Logging of reported faults is rate limited by error so that numerous calls don't
 
 The specific error message from the failed function call can be checked. Automatic fault clearing will clear fault information after a successful function call, or this can be disabled to keep fault occurrence information available until the fault is manually cleared.
 
-The PPM provides a `should_terminate()` function that will report if any device had an exception caused by the computer receiving a Terminate instruction (`ctrl + T` in the computer console usually).
+The PPM provides a `should_terminate()` function that will report if any device had an exception caused by the computer receiving a Terminate interrupt (`ctrl + T` in the computer console usually).
 
 Code for this system can be found within the file `/scada-common/ppm.lua`.
 
