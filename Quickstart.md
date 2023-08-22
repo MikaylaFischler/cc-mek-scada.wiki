@@ -2,7 +2,7 @@
 
 Was the setup too long and you didn't want to read it?
 
-The installer can be downloaded using `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua` from GitHub or download from pastebin with `pastebin get tUVtJFxX ccmsi.lua`. The installer help `ccmsi help` should give you the information you need to install the applications.
+The installer can be downloaded using `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua` from GitHub or download from pastebin with `pastebin get sqUN6VUb ccmsi.lua`. The installer help `ccmsi help` should give you the information you need to install the applications.
 
 The config files are intended to be self-documenting, so you can likely figure them out. You still should probably check out the section on the [RTU config](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#rtu-configuration) though.
 
