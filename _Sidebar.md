@@ -20,6 +20,8 @@
    1. [Annunciator Panels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
    1. [Alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
    1. [System Views](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views)
+      1. [Main View Screen](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views#main-view)
+      1. [Unit View Screens](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views#unit-views)
    1. [Operating Procedure](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Operating-Procedure)
    1. [Status Messages](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Status-Messages)
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
