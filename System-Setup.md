@@ -259,7 +259,7 @@ config.RTU_REDSTONE = {
 
 This config file includes all 5 networking channels as the supervisor is the center of all the action. It therefor has four `COMMS_TIMEOUT`-like fields, one per each device type that can connect.
 
-Here you must define the number of reactors (4 in the below example) and their cooling configurations. This system supports a maximum of 2 boilers and 3 turbines per unit, because as per the Mekanism documentation, this is what is required to operate a max size reactor. If you have more than this...then...well, that isn't supported as of now. Try downsizing :)
+Here you must define the number of reactors (4 in the below example) and their cooling configurations. This system supports a maximum of 2 boilers and 3 turbines per unit, because as per the Mekanism documentation, this is what is required to operate a max size reactor. If you have more than this, that isn't supported as of now. Additionally, you may specify if this unit has a dynamic tank used for emergency cooling. If your tanks aren't per unit, see the advanced facility dynamic tank configuration below.
 
 This example is for four units, so with two for example you would only have two rows in `REACTOR_COOLING`. This configuration is sent to the coordinator on connection establish so that the coordinator knows how many units there are and how they are cooled, so it knows what to render.
 
@@ -276,27 +276,39 @@ config.RTU_CHANNEL = 16242
 config.CRD_CHANNEL = 16243
 -- pocket comms channel
 config.PKT_CHANNEL = 16244
--- max trusted modem message distance (0 to disable check)
+-- max trusted modem message distance 
+-- (0 to disable check)
 config.TRUSTED_RANGE = 0
--- time in seconds (>= 2) before assuming a remote device is no longer active
+-- time in seconds (>= 2) before assuming a remote
+-- device is no longer active
 config.PLC_TIMEOUT = 5
 config.RTU_TIMEOUT = 5
 config.CRD_TIMEOUT = 5
 config.PKT_TIMEOUT = 5
--- facility authentication key (do NOT use one of your passwords)
+-- facility authentication key 
+-- (do NOT use one of your passwords)
 -- this enables verifying that messages are authentic
--- all devices on the same network must use the same key
+-- all devices on this network must use this key
 -- config.AUTH_KEY = "SCADAfacility123"
 
 -- expected number of reactors
 config.NUM_REACTORS = 4
--- expected number of boilers/turbines for each reactor
+-- expected number of devices for each unit
 config.REACTOR_COOLING = {
-    { BOILERS = 1, TURBINES = 1 },  -- reactor unit 1
-    { BOILERS = 1, TURBINES = 1 },  -- reactor unit 2
-    { BOILERS = 1, TURBINES = 1 },  -- reactor unit 3
-    { BOILERS = 1, TURBINES = 1 }   -- reactor unit 4
+-- reactor unit 1
+{ BOILERS = 1, TURBINES = 1, TANK = false },
+-- reactor unit 2
+{ BOILERS = 1, TURBINES = 1, TANK = false },
+-- reactor unit 3
+{ BOILERS = 1, TURBINES = 1, TANK = false },
+-- reactor unit 4
+{ BOILERS = 1, TURBINES = 1, TANK = false }
 }
+-- advanced facility dynamic tank configuration
+-- (see wiki for details)
+-- by default, dynamic tanks are for each unit
+config.FAC_TANK_MODE = 0
+config.FAC_TANK_DEFS = { 0, 0, 0, 0 }
 
 -- log path
 config.LOG_PATH = "/log.txt"
