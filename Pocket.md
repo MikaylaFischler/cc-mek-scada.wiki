@@ -6,4 +6,29 @@
 
 ## Debug/Testing Applications
 
+In order to use any debug/testing application __controls__ (generally, indicators will still update without authentication), HMAC message authentication must be enabled on your system. This is intended to protect your system from the meddling of outsiders with pocket computers.
+
 ### Alarm Testing Tool
+
+This tool provides the ability to simulate audio alarms. Indicators on the coordinator displays will not show these simulated alarms, and no actions will be taken as a result of them. Specific tones can be played, or specific alarms can be played. Layering alarms will still be subject to the [preemption](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#preemption) rules of alarm tones, though layering tones manually will not (careful what you wish for, be ready to press the stop button).
+
+In order to set tones or alarms using this interface, the system must be in a safe idle state. This means all units must have their reactor PLCs connected, they reactors have to be stopped, the RPS cannot be tripped, and all of the unit alarms must be inactive.
+
+```lua
+-- check if the reactor is connected, is stopped, the RPS is not tripped, and no alarms are active
+---@nodiscard
+function public.is_safe_idle()
+    -- can't be disconnected
+    if self.plc_i == nil then return false end
+
+    -- reactor must be stopped and RPS can't be tripped
+    if self.plc_i.get_status().status or self.plc_i.get_db().rps_tripped then return false end
+
+    -- alarms must be inactive and not tripping
+    for _, alarm in pairs(self.alarms) do
+        if not (alarm.state == AISTATE.INACTIVE or alarm.state == AISTATE.RING_BACK) then return false end
+    end
+
+    return true
+end
+``` 
