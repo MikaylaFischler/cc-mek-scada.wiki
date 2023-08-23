@@ -370,6 +370,8 @@ config.FAC_TANK_DEFS = { 1, 2, 2, 2 }
 
 `NUM_UNITS` here is used to validate the number of displays before a supervisor connection has been established, which provides the final ruling on how many units there actually are. `SOUNDER_VOLUME` is used for `speaker.play()` for the alarm sounder, this defaults to `1.0`. If you want things to be extra loud or quite, feel free to change it here. `TIME_24_HOUR` allows you to selected 24-hour or 12-hour time for the coordinator's main clock display. Do note, there [is a bug](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues#user-experience) with 12-hour time formatting on older versions of CC: Tweaked.
 
+There is an optional field to disable the flow view monitor for legacy setups that do not have space for a new monitor. Setting `DISABLE_FLOW_VIEW` to true will disable this view and the requirement for having that additional monitor.
+
 ```lua
 local config = {}
 
@@ -398,6 +400,9 @@ config.SOUNDER_VOLUME = 1.0
 
 -- true for 24 hour time on main view screen
 config.TIME_24_HOUR = true
+
+-- disable flow view (for legacy layouts)
+config.DISABLE_FLOW_VIEW = false
 
 -- log path
 config.LOG_PATH = "/log.txt"
