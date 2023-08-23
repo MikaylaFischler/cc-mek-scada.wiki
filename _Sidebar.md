@@ -5,7 +5,7 @@
    1. [RTU Gateways](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU)
    1. [Supervisory Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor)
    1. [Coordinator Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator)
-   1. Pocket
+   1. [Pocket](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Pocket)
 2. **Notable System Components**
    1. [Threaded PLC & RTU](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
    1. [Project File Layout/Overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Project-Files)
