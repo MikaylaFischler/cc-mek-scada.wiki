@@ -31,4 +31,6 @@ function public.is_safe_idle()
 
     return true
 end
-``` 
+```
+
+#### Alarm Testing Interface
