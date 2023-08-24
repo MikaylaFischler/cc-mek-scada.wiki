@@ -10,6 +10,9 @@ Here you will find detailed information on how to set up your system. If you wan
 
 1. [Device Layout](#device-layout)
    1. [Coordinator Displays](#coordinator-displays)
+   1. [Monitor Sizing](#monitor-sizing)
+      1. [Main Monitor](#main-monitor)
+      1. [Flow Monitor](#flow-monitor)
 1. [Application Installation](#application-installation)
    1. [Space Requirements](#space-requirements)
    1. [Installation](#installation)
