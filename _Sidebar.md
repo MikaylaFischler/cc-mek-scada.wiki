@@ -29,6 +29,7 @@
          1. [RTU Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#rtu-configuration)
             1. [Facility Devices](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#facility-devices)
          1. [Supervisor Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#supervisor-configuration)
+            1. [Facility Dynamic Tanks](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#advanced-facility-dynamic-tank-configuration)
          1. [Coordinator Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#coordinator-configuration)
       1. [Initial Startup](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#initial-startup)
    1. [Redstone Waste Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup)
