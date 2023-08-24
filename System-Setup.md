@@ -34,11 +34,38 @@ A typical setup would have a reactor PLC per reactor, one or more RTUs connected
 
 ### Coordinator Displays
 
-1. There is one main system display, which will need to be the maximum monitor width of 8 monitor blocks. The height depends on the number of units configured, ranging from 4 to 6 blocks. 
-2. The flow monitor display that also must be 8 blocks wide. Height also depends on the number of units configured. In the beta, this can be disabled in the config to support legacy setups.
+1. There is one main system display, which will need to be the maximum monitor width of 8 monitor blocks. The height depends on the number of units configured, ranging from 4 to 6 blocks (see below table).
+2. The flow monitor display that also must be 8 blocks wide. Height also depends on the number of units configured, ranging from 3 to 6 blocks  (see below table). In the beta, this can be disabled in the config to support legacy setups.
 3. Each unit will additionally require its own unit monitor, which is always a square 4 blocks by 4 blocks.
 
 If one or more displays are not assigned to a unit, main, or flow display, an interactive prompt will appear in the terminal to assign the displays. You will only be able to assign displays not already assigned to other units/the main monitor. If you wish to change or unassign these, you can edit the `/coord.settings` [file](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File).
+
+#### Monitor Sizing
+
+The below tables can assist you in determining the heights of your main and flow monitors. These monitors are always 8 blocks wide, but the height varies.
+
+##### Main Monitor
+
+Terminology:
+- row: units #1 and #2 make up the top row, units #3 and #4 make up the bottom row
+- distribution: even if the top row and bottom row have the same limitations, biased otherwise
+
+| Height | Total Units | Distribution | Supported Coolant Configurations |
+| --- | --- | --- | --- |
+| 4 | 1 - 2 | N/A | no more than 1 boiler per unit, no more than 1 turbine per unit |
+| 5 | 1 - 2 | N/A | normal support (max 2 boilers, max 3 turbines) for all units |
+| 5 | 3 - 4 | Even | any units can have up to 1 boiler and up to 2 turbines
+| 5 | 3 - 4 | Biased | two units in the same row can have up to 2 boilers and 3 turbines, but the other row must have no boilers and max 1 turbine per unit |
+| 6 | 1 - 4 | N/A | normal support (max 2 boilers, max 3 turbines) for all units |
+
+##### Flow Monitor
+
+| Height | Total Units |
+| --- | --- |
+| 3 | 1 unit supported |
+| 4 | 1 - 2 units supported |
+| 5 | 1 - 3 units supported |
+| 6 | 1 - 4 units supported |
 
 ## Application Installation
 
