@@ -31,7 +31,7 @@ _**< insert zoomed-in picture of valve(s) >**_
 
 Valves on this display are shown with a `><` icon. This is meant to match the standard symbols used on PI&D's (process/piping & instrumentation diagram). All valves except the turbine relief valves have the valve name/identifier next to a green light to indicate the connection, then a white on/off light to indicate the OPEN state of the valve (white/on = open).
 
-The steam relief valves that the turbines have have a hashed icon to the right of the valve, as I could not with much accuracy re-create actual pressure relief valve symbols with the limited character set used in ComputerCraft. These do not have a connection light due to space constraints to fit up to three of them, but the connection is implied by the turbine being connected. These lights are tri-state, and match the turbine 
+The steam relief valves that the turbines have have a hashed icon to the right of the valve, as I could not with much accuracy re-create actual pressure relief valve symbols with the limited character set used in ComputerCraft. These do not have a connection light due to space constraints to fit up to three of them, but the connection is implied by the turbine being connected. These lights are tri-state, and match the turbine -------
 
 ## Coolant System
 
