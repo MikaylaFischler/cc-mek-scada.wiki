@@ -2,7 +2,7 @@
 
 The unit detail views show the majority of reactor unit information. For details on the annunciator panel sections, see the [unit annunciator panel page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#unit-annunciator-panels). For details on the alarms panel, see the [alarms page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#alarm-panel).
 
-### Core Map
+## Core Map
 
 <img width="172" alt="image" src="https://user-images.githubusercontent.com/2926271/221396484-314f6701-f7ea-4fdc-b785-f0d9676c1db7.png">
 
@@ -15,13 +15,13 @@ The reactor core map is mostly there because it looks cool (well, because actual
 * < 1300K = RED
 * ≥ 1300K = PINK
 
-### Unit Status Messages
+## Unit Status Messages
 
 <img width="285" alt="image" src="https://user-images.githubusercontent.com/2926271/221396706-43e42f7e-dc87-4887-a3ec-86b3aff772ee.png">
 
 For all unit status messages, see the status message page.
 
-### Details and Control Panel
+## Details and Control Panel
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/2926271/221396741-38091b0b-38a5-4546-85d0-52157581e1ce.png">
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/2926271/221396806-41892090-e295-4468-bcaa-cd7aa47721c8.png">
@@ -38,13 +38,13 @@ When set to manual control (in auto control assignment), the burn rate can be se
 
 The START and RESET buttons enable/disable depending on state. For example, if the reactor is running or in auto control, the start button is disabled (cannot be pressed, turns gray). If the RPS is tripped, the RESET button is enabled (can be pressed). The SCRAM and ACK buttons can always be pressed. SCRAM will trigger a manual RPS trip. ACK will acknowledge (mute) all [alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms) for just this unit.
 
-### Auto Control Assignment
+## Auto Control Assignment
 
 <img width="142" alt="image" src="https://user-images.githubusercontent.com/2926271/221397090-a5fb3f1d-dd25-4f4f-9e2d-c11bd373daf2.png">
 
 This panel is used to assign a unit to auto control groups. "Manual" allows for manual control of start/stop and the burn rate. All other modes lock out that operation and allow for auto process control of this unit. Press SET to change this mode, but this cannot be done if the reactor is actively running in auto mode. "Prio. Group" shows the acknowledged state of the control, which means it shows what the supervisor thinks its assignment is. "Ready" indicates if all unit devices are ready for auto control (not tripped, online, not faulted, has builds, has statuses, etc). "Standby" blinks white if the reactor is not active at the moment but it is part of a running process control loop.
 
-### Waste Processing Routing
+## Waste Processing Routing
 
 <img width="333" alt="image" src="https://user-images.githubusercontent.com/2926271/221397212-c12267d7-6df5-4dd7-9e10-d91599e8b19c.png">
 
