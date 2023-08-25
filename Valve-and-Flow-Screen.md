@@ -78,7 +78,21 @@ The dynamic tanks on the screen begin with a status tag, similar to other blocks
 
 ### Waste Routing Valves and Flow
 
+_**< insert zoomed-in picture of initial unprocessed waste >**_
+
 The waste route begins at the reactor, where unprocessed waste is indicated with the brown pipe, labeled with the waste production rate (current actual reactor burn rate). This is followed by a split through two valves. The plutonium valve (unit 1: `PV01-PU`, unit 2: `PV06-PU`, unit 3: `PV11-PU`, unit 4: `PV16-PU`) controls routing waste through your centrifuge(s). The polonium valve (unit 1: `PV02-PO`, unit 2: `PV07-PO`, unit 3: `PV12-PO`, unit 4: `PV17-PO`) controls routing waste through your SNA(s).
+
+_**< insert zoomed-in picture of plutonium waste >**_
+
+The plutonium waste route then shows the unprocessed waste traveling through the centrifuge(s), at which point the pipe is then colored green, indicating plutonium. Then, it routes into the pressurized reaction chamber(s), and out as spent waste. The rate of plutonium flow used for pellet production is labeled below the green pipe near the PRC for plutonium.
+
+_**< insert zoomed-in picture of polonium waste >**_
+
+The polonium waste route shows the unprocessed waste it traveling through the SNA(s), at which the pipe is then colored cyan, indicating polonium. The output from the SNA(s) has the flow rate of polonium right below the pipe to the right of the SNA(s). Then, it splits off using two other valves. The polonium pellets valve (unit 1: `PV03-PL`, unit 2: `PV08-PL`, unit 3: `PV13-PL`, unit 4: `PV18-PL`) controls routing waste through to polonium pellet production via the pressurized reaction chamber(s), and out as spent waste. The rate of that polonium flow used for pellet production is labeled below the cyan pipe right by the PRC block. The polonium to antimatter valve (unit 1: `PV04-AM`, unit 2: `PV09-AM`, unit 3: `PV14-AM`, unit 4: `PV19-AM`) controls routing waste through to the SPS for antimatter production. The flow rate of polonium to the SPS is labeled below the cyan pipe after that valve.
+
+_**< insert zoomed-in picture of spent waste >**_
+
+Spent waste flow is labeled by the black lines before the "SPENT WASTE" block.
 
 ### Solar Neutron Activators
 
