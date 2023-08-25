@@ -15,4 +15,12 @@
 
 ## Waste Processing
 
-### SPS
+### Supercritical Phase Shifter
+
+#### SPS Tank Status Tags
+
+* OFF-LINE (yellow) → SPS disconnected
+* NOT FORMED (orange) → SPS not formed
+* RTU FAULT (orange) → PPM fault
+* IDLE (green) → process rate is 0
+* ACTIVE (green) → process rate is greater than 0
