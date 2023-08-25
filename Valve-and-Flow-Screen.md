@@ -3,10 +3,22 @@
 
 # Coolant and Waste Valve and Flow Screen
 
-1. [Coolant System](#coolant-system)
+1. [Valve Brief](#valve-brief)
+2. [Coolant System](#coolant-system)
    1. [Cooling Loop](#cooling-loop)
-      1. [Water / Steam Loop](#water-steam-loop)
-2. [Waste Processing](#waste-processing)
+      1. [Water / Steam Loop](#water--steam-loop)
+      1. [Sodium Cooling Loop](#sodium-cooling-loop)
+   2. [Dynamic Tanks](#dynamic-tanks)
+      1. [Dynamic Tank Status Tags](#dynamic-tank-status-tags)
+   3. [Emergency Coolant Valves](#emergency-coolant-valves)
+3. [Waste Processing](#waste-processing)
+   1. [Waste Routing Valves and Flow](#waste-routing-valves-and-flow)
+   2. [Solar Neutron Activators](#solar-neutron-activators)
+   3. [SPS](#supercritical-phase-shifter)
+      1. [SPS Status Tags](#sps-status-tags)
+   4. [Waste Processing Sums](#waste-processing-sums)
+
+## Valve Brief
 
 ## Coolant System
 
@@ -57,7 +69,23 @@ The dynamic tanks on the screen begin with a status tag, similar to other blocks
 
 ## Waste Processing
 
+### Waste Routing Valves and Flow
+
+### Solar Neutron Activators
+
+An overview of all solar neutron activators (SNAs) assigned to a unit are displayed in a block for that unit's waste processing.
+
+- `ACTIVE` (green): on while the sum production rate of all SNAs for that unit is greater than 0
+- `CNT`: indicates the total count of SNAs for that unit
+- `PEAK`: peak sum production possible for the assigned SNAs in optimal conditions (daylight, clear weather). This is the output rate, the peak input rate is this number times 10.
+- `MAX`: current max sum production possible for the assigned SNAs. This is the output rate, the max input rate is this number times 10.
+- `IN`: current input rate from reactor waste output if input valve is open
+
 ### Supercritical Phase Shifter
+
+_**< insert zoomed-in pictured of SPS here >**_
+
+The SPS block is used to indicate the status of the supercritical phase shifter. This begins with a status tag, listed in the next section, then is followed by an input rate and production rate. The input rate is the polonium production rate of all units assigned to antimatter production, and the production rate is the process rate reported by the SPS. This is displayed in microbuckets and may or may not match the input rate. This is due to the SPS rate sometimes rapidly flipping ±1 microbuckets (you can see this by looking at the UI of your SPS), whereas the input in millibuckets is much larger proportionally, so it has more displayed precision. The SPS does not report fractional microbuckets of process rate.
 
 #### SPS Status Tags
 
@@ -66,3 +94,9 @@ The dynamic tanks on the screen begin with a status tag, similar to other blocks
 * RTU FAULT (orange) → PPM fault
 * IDLE (green) → process rate is 0
 * ACTIVE (green) → process rate is greater than 0
+
+### Waste Processing Sums
+
+"Proc. Waste" displays the sum totals of all units waste production. Pu is the total plutonium, Po is the total polonium (including when routed to the SPS), and PoPl is the total polonium being routed to pellet production, NOT the SPS.
+
+"Spent Waste" displays the sum total of spent waste produced by all units. Spent waste is generated when producing plutonium or polonium pellets.
