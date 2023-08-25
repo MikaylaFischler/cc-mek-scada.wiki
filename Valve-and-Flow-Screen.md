@@ -1,6 +1,6 @@
 > Page is a work in progress
 
-# Coolant and Waste Valve and Flow Screen
+# Valve and Flow Screen for Coolant and Waste 
 
 1. [Valve Brief](#valve-brief)
 2. [Coolant System](#coolant-system)
