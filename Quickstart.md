@@ -1,5 +1,3 @@
-# Quick Setup Guide (Setup TL;DR)
-
 Was the setup too long and you didn't want to read it?
 
 1. The installer can be downloaded using `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua` from GitHub or download from pastebin with `pastebin get sqUN6VUb ccmsi.lua`. The installer help `ccmsi help` should give you the information you need to install the applications.
