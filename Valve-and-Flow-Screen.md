@@ -71,14 +71,16 @@ The dynamic tanks on the screen begin with a status tag, similar to other blocks
 
 ### Waste Routing Valves and Flow
 
+The waste route begins at the reactor, where unprocessed waste is indicated with the brown pipe, labeled with the waste production rate (current actual reactor burn rate). This is followed by a split through two valves. The plutonium valve (unit 1: `PV01-PU`, unit 2: `PV06-PU`, unit 3: `PV11-PU`, unit 4: `PV16-PU`) controls routing waste through your centrifuge(s). The polonium valve (unit 1: `PV02-PO`, unit 2: `PV07-PO`, unit 3: `PV12-PO`, unit 4: `PV17-PO`) controls routing waste through your SNA(s).
+
 ### Solar Neutron Activators
 
 An overview of all solar neutron activators (SNAs) assigned to a unit are displayed in a block for that unit's waste processing.
 
 - `ACTIVE` (green): on while the sum production rate of all SNAs for that unit is greater than 0
 - `CNT`: indicates the total count of SNAs for that unit
-- `PEAK`: peak sum production possible for the assigned SNAs in optimal conditions (daylight, clear weather). This is the output rate, the peak input rate is this number times 10.
-- `MAX`: current max sum production possible for the assigned SNAs. This is the output rate, the max input rate is this number times 10.
+- `PEAK`: peak sum production possible for the assigned SNAs in optimal conditions (daylight, clear weather). This is the output rate, the peak input rate is this number times 10
+- `MAX`: current max sum production possible for the assigned SNAs. This is the output rate, the max input rate is this number times 10
 - `IN`: current input rate from reactor waste output if input valve is open
 
 ### Supercritical Phase Shifter
