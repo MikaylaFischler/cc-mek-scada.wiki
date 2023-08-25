@@ -1,4 +1,5 @@
 <img width="1124" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3e982515-6162-492b-bcac-b6e6e23a6157">
+<img width="842" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1a97ad9a-a010-45d5-a9c1-966c8d1e7da8">
 
 ## Coolant System
 
