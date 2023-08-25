@@ -4,7 +4,23 @@
 
 ### CRD Tab
 
+This provides overview information of the status of the coordinator computer.
+
 <img width="475" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f862ea45-2ea0-45ee-b35d-08f90a9d2de6">
+
+#### Status
+
+* STATUS: green, currently nothing can turn it red
+* HEARTBEAT: 0.5s on 0.5s off if all timings are exact (unlikely): indicates the main loop is running OK
+* MODEM: green off if disconnected, green on if connected (in gray, the computer ID is shown next to this indicator)
+* NETWORK: gray for no connection (always gray if networking is disabled), red if supervisor connection denied generically, yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor
+
+#### Additional Peripherals
+
+* SPEAKER: green off if the speaker is disconnected, green on if it is connected
+* MAIN MONITOR: green off if main monitor is disconnected, green on if it is connected
+* FLOW MONITOR: green off if flow monitor is disconnected, green on if it is connected
+* UNIT X MONITOR: green off if unit #X monitor is disconnected, green on if it is connected
 
 ### PKT Tab
 
