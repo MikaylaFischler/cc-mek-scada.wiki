@@ -21,7 +21,7 @@
 
 ### Supercritical Phase Shifter
 
-#### SPS Tank Status Tags
+#### SPS Status Tags
 
 * OFF-LINE (yellow) → SPS disconnected
 * NOT FORMED (orange) → SPS not formed
