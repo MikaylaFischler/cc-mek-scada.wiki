@@ -13,9 +13,9 @@
 * LOW FILL (yellow) → fill percent < 20%
 * FULL (green) → fill percent >= 99%
 
-## Coolant Valves
+### Coolant Valves
 
-## Coolant Pipes
+### Coolant Pipes
 
 ## Waste Processing
 
