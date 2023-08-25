@@ -75,17 +75,16 @@ Terminology:
 This project has a whole lot of files, so the typical use of a single `wget` or pastbin download is not recommended. Therefor, a single file installation program is available titled `ccmsi.lua` (cc-mek-scada installer). The installation process pulls down a file called `install_manifest.json`. Do not delete this as it is required for updating or uninstalling an already installed application.
 
 - To download the installer from GitHub using wget, use this command: `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
-- Version 1.9 of the installer can be downloaded from pastebin using this command: `pastebin get sqUN6VUb ccmsi.lua`
+- Version 1.9a of the installer can be downloaded from pastebin using this command: `pastebin get sqUN6VUb ccmsi.lua`
 
 `ccmsi` or `ccmsi help` (or an invalid command) will display this following help information. 
 
-<img width="479" alt="image" src="https://user-images.githubusercontent.com/2926271/221738559-77a7527d-bf77-4212-bd68-0c6532b83986.png">
+<img width="476" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f5eb23b2-78e0-4d73-9e19-0f65b48cf1f6">
 
-Note that the tag/branch should generally be left alone as `main` would provide the most up-to-date released code. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. `latest` is another likely use of this option, which will (sometimes, depending on when it's updated) provide newer code, usually with lest rigorous testing completed. Below, to the right, is an example of using the check command with/without a branch before this program has been released. Since main had no `install_manifest.json` when I ran this earlier pre-release, it gives an error. Specifying `devel` gives me the development branch manifest.
+Note that the tag/branch should generally be left alone as `main` would provide the most up-to-date released code. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. `latest` is another likely use of this option, which will (sometimes, depending on when it's updated) provide newer code, usually with lest rigorous testing completed.
 
-<img width="479" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/57ed52e6-5f22-453f-b4fa-4cb95f332d0b.png">
-
-<img width="479" alt="image" src="https://user-images.githubusercontent.com/2926271/221739186-03816780-c8d8-4fec-a9bd-23b3e6518d09.png">
+<img width="476" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d24e166a-698f-438b-8cc3-67a7756c6ac4">
+<img width="479" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d32fdf4a-c0da-4f4a-a3d2-839fc1b59163">
 
 ### Space Requirements
 
@@ -100,6 +99,8 @@ Following the help info shown above, a command like `ccmsi install reactor-plc` 
 ### Updating
 
 Following the help info shown above, a command like `ccmsi update reactor-plc` would update the reactor PLC application. Updating does not touch the existing config file or the log file. If configuration options have changed in terms of the architecture, then there should be a warning about the config missing a field on startup. Also note that `update` will only update application components that are found to have newer versions.
+
+Additionally, the installer itself can be updating using `ccmsi update installer`. This is the only operation that 'installer' is a valid parameter to.
 
 ### Uninstalling
 
