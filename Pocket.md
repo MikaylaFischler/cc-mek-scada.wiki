@@ -10,8 +10,6 @@ In order to use any debug/testing application __controls__ (generally, indicator
 
 ### Alarm Testing Tool
 
-<img width="252" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fc3819e2-6a10-4244-889f-cff432f52b49">
-
 This tool provides the ability to simulate audio alarms. Indicators on the coordinator displays will not show these simulated alarms, and no actions will be taken as a result of them. Specific tones can be played, or specific alarms can be played. Layering alarms will still be subject to the [preemption](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#preemption) rules of alarm tones, though layering tones manually will not (careful what you wish for, be ready to press the stop button).
 
 In order to set tones or alarms using this interface, the system must be in a safe idle state. This means all units must have their reactor PLCs connected, they reactors have to be stopped, the RPS cannot be tripped, and all of the unit alarms must be inactive.
@@ -36,3 +34,9 @@ end
 ```
 
 #### Alarm Testing Interface
+
+<img width="252" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fc3819e2-6a10-4244-889f-cff432f52b49">
+
+Each of the 8 tones can manually be enabled in the "Tones" list via the `TEST 1` through `TEST 8` buttons, then stopped with the `STOP` button (or the test button can be un-pressed). "States" indicates the state of each of the 8 tones.
+
+"Alarms" allows enabling particular alarms, which is described more in the above section. They can be stopped with the `STOP !!` button.
