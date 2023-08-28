@@ -1,6 +1,6 @@
 # Pocket Computer
 
-> The pocket application is currently in an alpha state, so its documentation is sparse. No setup information for it is currently available on the setup page, but the config file is pretty simple and self-documenting.
+> The pocket application is currently in an alpha state, so its documentation is sparse. No setup information for it is currently available on the setup page, but the config file is relatively simple and self-documenting.
 
 ## Main Applications
 
