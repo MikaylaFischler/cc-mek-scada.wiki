@@ -2,6 +2,8 @@ ComputerCraft provides characters beyond standard letters and numbers that this 
 
 <img width="408" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/271fc799-d91f-4e6d-88bd-6008ae7bc65f">
 
+#### Example Source
+
 I generated this with the following Lua code:
 
 ```lua
