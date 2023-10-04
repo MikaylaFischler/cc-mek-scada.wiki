@@ -75,7 +75,7 @@ Terminology:
 This project has a whole lot of files, so the typical use of a single `wget` or pastbin download is not recommended. Therefor, a single file installation program is available titled `ccmsi.lua` (cc-mek-scada installer). The installation process pulls down a file called `install_manifest.json`. Do not delete this as it is required for updating or uninstalling an already installed application.
 
 - To download the installer from GitHub using wget, use this command: `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
-- Version 1.9a of the installer can be downloaded from pastebin using this command: `pastebin get sqUN6VUb ccmsi.lua`
+- To download the installer from pastebin, use this command: `pastebin get sqUN6VUb ccmsi.lua`
 
 `ccmsi` or `ccmsi help` (or an invalid command) will display this following help information. 
 
