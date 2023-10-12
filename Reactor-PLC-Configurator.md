@@ -35,7 +35,7 @@ Afterwards you will see this prompt.
 
 ### Configure System
 
-This option will walk you through configuring the reactor PLC. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown instead.
+This option will walk you through configuring the reactor PLC. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
 
 #### PLC Configuration Options
 
