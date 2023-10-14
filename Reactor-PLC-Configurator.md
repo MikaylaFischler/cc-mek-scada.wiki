@@ -11,11 +11,18 @@ General Tips:
 
 ### Menu
 
-Below is an example of the main menu. If the configurator is started by the reactor PLC app itself due to a lack of configuration, the red warning text in this example will be present. If a configuration is present, the view option will be enabled (unlike in the example). 
+Below are two examples of the main menu. If the configurator is started by the reactor PLC app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option will be enabled (unlike in the first example).
 
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
-<img width="478" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9dc4eced-8010-4df6-987a-8fc55698a5e5">
+<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1ee3055e-05aa-4579-a1e6-7016d39771c5">
+<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0093b51f-fa10-4a8f-bc82-c1035af4df1a">
+
+### Change Log
+
+There is an embedded configuration file change log that will show what fields have been changed, added, or removed. This will help you figure out why a previously valid configuration may no longer be valid.
+
+<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/077fec49-b1e6-44a1-8a3a-d6e653663673">
 
 ### View Configuration
 
