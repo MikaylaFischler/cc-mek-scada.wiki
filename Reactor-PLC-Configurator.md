@@ -67,7 +67,7 @@ For networked reactor PLCs, you will need to provide channel information next. T
 
 Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the supervisor is no longer available (resulting in a SCRAM if the reactor was running). If your server is very laggy, you may need to increase this, but be wary of the RTTs that the supervisor shows on its front panel screens.
 
-Second, for a very basic level of security/utility there is the connection range, which prevents the PLC from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so this does not apply to them. 
+Second, for a very basic level of security/utility there is the connection range, which prevents the PLC from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
 
 > This may be changed in the future to block packets with nil distance if a max range is configured.
 
