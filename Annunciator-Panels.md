@@ -79,3 +79,14 @@ These are "tagged" by IDs to their right, such as B1 being Boiler #1, T2 being T
 * **Turbine Over Speed**: [red] Turbine at max speed but still accumulating steam
 * **Generator Trip**: [yellow, 4Hz] Turbine still spinning but power is building up inside the turbine instead of flowing out
 * **Turbine Trip**: [red, 4Hz] Turbine stalled but steam is still flowing in
+
+##### Generator Trip
+A generator trip is when a generator suddenly and unexpectedly loses it's external load, which occurs when a power plant is disconnected from the grid. In our case, this is when the turbine is disconnected, or what it's connected to becomes fully charged. This is identified by detecting if:
+* the internal power storage of the turbine is increasing AND
+* there is at least 5% energy fill (preventing false trips with periodic power extraction from other mods) this would then mean there is no external load and there will be a turbine trip soon if this is not resolved
+
+##### Turbine Trip
+A turbine trip is when the turbine stops, which means we are no longer receiving water and lose the ability to cool. This can be identified by these conditions:
+* the current flow rate is 0 mB/t and it should not be
+  * can initially catch this by detecting a 0 flow rate with a non-zero input rate, but eventually the steam will fill up
+  * can later identified by presence of steam in tank with a 0 mB/t flow rate
