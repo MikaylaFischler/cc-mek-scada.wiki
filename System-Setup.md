@@ -357,8 +357,6 @@ return config
 
 #### Advanced Facility Dynamic Tank Configuration
 
-> Note: this is not released yet.
-
 ```lua
 -- advanced facility dynamic tank configuration
 -- (see wiki for details)
