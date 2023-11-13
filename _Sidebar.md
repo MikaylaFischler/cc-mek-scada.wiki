@@ -1,8 +1,8 @@
 [Homepage](https://github.com/MikaylaFischler/cc-mek-scada/wiki)
 
-1. **Device Feature Lists**
+1. **Computer Applications**
    1. [Reactor PLC](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC)
-   1. [RTU Gateways](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU)
+   1. [RTU Gateway](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU)
    1. [Supervisory Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor)
    1. [Coordinator Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator)
    1. [Pocket](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Pocket)
@@ -22,7 +22,7 @@
          1. [Installation](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#installation)
          1. [Updating](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#updating)
          1. [Uninstalling](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#uninstalling)
-      1. [Config Files](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#config-files)
+      1. [Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#config-files)
          1. [Common Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#common-configuration)
          1. [Network Channels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#network-channels)
          1. [Reactor PLC Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#reactor-plc-configuration)
@@ -52,3 +52,5 @@
    1. [Startup Rate High](https://github.com/MikaylaFischler/cc-mek-scada/wiki/High-Rate-Calculation)
    1. [Design & Regulatory References](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Design-and-Regulatory-References)
    1. [Mekanism API Notes](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Mekanism-API-Notes)
+5. **Legacy**
+   1. [Reactor PLC `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Legacy-Config)
