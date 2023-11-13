@@ -1,5 +1,7 @@
 > The reactor PLC no longer uses a `config.lua` file. Please see the page on the [Reactor PLC Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator).
 
+For details on common fields, see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Config). Reactor PLC specific fields are identified below.
+
 The reactor ID is the unit ID and should increment one per reactor. `EMERGENCY_COOL` can be enabled and set to control a Mekanism pressurized tube via redstone sensitivity to allow/prevent emergency coolant flow when reactor coolant is low.
 
 ```lua
