@@ -53,4 +53,5 @@
    1. [Design & Regulatory References](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Design-and-Regulatory-References)
    1. [Mekanism API Notes](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Mekanism-API-Notes)
 5. **Legacy**
-   1. [Reactor PLC `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Legacy-Config)
+   1. [`config.lua` Files](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Config)
+      1. [Reactor PLC `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Legacy-Config)
