@@ -27,7 +27,6 @@
          1. [Network Channels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#network-channels)
          1. [Reactor PLC Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator)
          1. [RTU Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator)
-            1. [Facility Devices](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#facility-devices)
          1. [Supervisor Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#supervisor-configuration)
             1. [Facility Dynamic Tanks](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#advanced-facility-dynamic-tank-configuration)
          1. [Coordinator Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#coordinator-configuration)
