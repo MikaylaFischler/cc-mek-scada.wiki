@@ -1,3 +1,6 @@
+> The RTU gatway no longer uses a `config.lua` file. Please see the page on the [RTU Gateway Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator).
+
+For details on common fields, see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Config). RTU gateway specific fields are identified below.
 
 These are the most complicated configuration files. 
 
