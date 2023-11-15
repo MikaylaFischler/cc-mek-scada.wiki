@@ -25,3 +25,4 @@ As you set up your system, keep in mind (or write down) the [network channels](h
 ### Device `config.lua` Files
 
 * [Reactor PLC `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Legacy-Config)
+* [RTU Gateway `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Legacy-Config)
