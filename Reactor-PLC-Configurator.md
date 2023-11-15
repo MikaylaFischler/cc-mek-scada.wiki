@@ -1,6 +1,6 @@
 # Reactor PLC Configurator Tool
 
-The reactor PLC tool can be brought up any time from the terminal by running `configure` on a reactor PLC. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
+The reactor PLC configurator tool can be brought up any time from the terminal by running `configure` on a reactor PLC. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
 - You can paste values into number/text fields
