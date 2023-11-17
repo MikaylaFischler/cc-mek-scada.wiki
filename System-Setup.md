@@ -135,7 +135,7 @@ The reactor PLC uses the [new GUI configurator interface](https://github.com/Mik
 
 ### RTU Gateway Configuration
 
-The RTU gateway now uses the new GUI configurator interface. This can be accessed by running `configure` on the RTU gateway.
+The RTU gateway now uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator). This can be accessed by running `configure` on the RTU gateway.
 
 ### Supervisor Configuration
 
