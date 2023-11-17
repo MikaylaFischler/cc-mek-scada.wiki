@@ -1,5 +1,7 @@
 # RTU Gateway Configurator Tool
 
+> This page is a work in progress.
+
 The RTU gateway configurator tool can be brought up any time from the terminal by running `configure` on an RTU gateway. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
