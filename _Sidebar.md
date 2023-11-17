@@ -33,6 +33,7 @@
       1. [Initial Startup](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#initial-startup)
    1. Configurator Tools
       1. [Reactor PLC Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator)
+      1. [RTU Gateway Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator)
    1. [Redstone Waste Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup)
    1. [TL;DR Quickstart](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart)
    1. [Annunciator Panels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
