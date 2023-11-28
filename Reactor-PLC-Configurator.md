@@ -40,6 +40,10 @@ Afterwards you will see this prompt.
 
 <img width="475" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0a7672a8-c06e-4a84-bebe-2f584e56d688">
 
+Or this one if there was somehow a problem saving the settings.
+
+<img width="477" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/53176752-daa3-4eb4-b505-3e746238b6f1">
+
 ### Configure System
 
 This option will walk you through configuring the reactor PLC. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
