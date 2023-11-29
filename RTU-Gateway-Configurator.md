@@ -55,7 +55,7 @@ If some are disconnected or existing configurations are invalid, you will see th
 
 Next you will import the redstone configurations. This will show the input/output direction with an arrow, the redstone port name, the side and color, and the assignment (unit 1, facility, etc).
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/ed62e767-7bc8-4259-bd51-5380b7b726ad">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/203028cc-7b24-4205-a275-6ba39f4a25d5">
 
 If that all looks good, you should press apply and then you will see this screen.
 
