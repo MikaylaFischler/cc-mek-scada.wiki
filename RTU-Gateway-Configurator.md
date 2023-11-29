@@ -132,3 +132,10 @@ If settings save successfully, you will see this first screen. If it fails, you 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8925f2e6-6d56-42bc-a0e6-6272674e200e">
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/50dfd3a9-950e-481b-8aaf-678972288968">
 
+Back to talking about that main menu. From there, you can add new peripherals. If peripherals are connected, supported, and not already configured, you will see them listed.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7be11822-2baf-4338-b551-feef79b9362a">
+
+If you don't see your device, you can click `I don't see my device!` and you will see the below screen.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a261cd87-1544-4147-a33f-ecf7168fd45f">
