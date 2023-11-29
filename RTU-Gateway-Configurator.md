@@ -11,7 +11,7 @@ General Tips:
 - When configuring the system, fields will be pre-filled with any valid existing configuration data
 - You will be shown a summary of settings before any are saved
 
-### Menu
+## Menu
 
 Below are two examples of the main menu. If the configurator is started by the RTU gateway app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option will be enabled (unlike in the first example).
 
@@ -21,19 +21,19 @@ If a legacy config.lua file is present, the import option will be shown as seen 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/68277eb2-869e-4989-9049-0d9ca27f67df">
 
-### Change Log
+## Change Log
 
 There is an embedded configuration file change log that will show what fields have been changed, added, or removed. This will help you figure out why a previously valid configuration may no longer be valid.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8e24882e-c15b-41bd-9129-b3b33a6a41ad">
 
-### View Gateway Configuration
+## View Gateway Configuration
 
 Here you can view the current configuration of the RTU gateway itself. This does not include configurations of the peripherals connected.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b23a5193-a1ec-46e5-bb73-bdc7bd05d6c1">
 
-### Import Legacy `config.lua`
+## Import Legacy `config.lua`
 
 This option is only available if rtu/config.lua is found. Those settings will be attempted to be imported and then a summary will be shown before the settings are saved.
 
@@ -65,17 +65,17 @@ Or this one if there was somehow a problem saving the settings.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9320443c-ad23-477b-b9a4-7f85dc77d37c">
 
-### Configure System
+## Configure System
 
 This option will walk you through configuring the RTU gateway. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
 
-#### RTU Gateway Configuration Options
+### RTU Gateway Configuration Options
 
 The first and only gateway specific setting is the volume to use with the connected speakers. It is recommended to leave this at 1.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/c7333faf-5dd0-494b-8da1-1df0ad2b248f">
 
-#### Network Configuration
+### Network Configuration
 
 You will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
@@ -95,7 +95,7 @@ Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintex
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8f8c5db3-9724-43a7-a19b-479c98a9b4bc">
 
-#### Logging Configuration
+### Logging Configuration
 
 Before reaching the summary page, you will configure logging. This is likely to be unmodified, unless you want to store log files on a separate disk in-game for storage size reasons. That would allow for larger log files.
 
@@ -105,7 +105,7 @@ Before reaching the summary page, you will configure logging. This is likely to 
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/819d755c-e4a4-41ba-9901-921e28fc5660">
 
-#### Apply the Configuration
+### Apply the Configuration
 
 Lastly, you will see an overview of all the configurations that are going to be applied. Auth keys are hidden in this view until you use the unhide button (this does not affect how they are stored).
 
@@ -132,10 +132,28 @@ If settings save successfully, you will see this first screen. If it fails, you 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8925f2e6-6d56-42bc-a0e6-6272674e200e">
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/50dfd3a9-950e-481b-8aaf-678972288968">
 
-Back to talking about that main menu. From there, you can add new peripherals. If peripherals are connected, supported, and not already configured, you will see them listed.
+Back to talking about that main menu. From there, you can add new peripherals with `Add +`. If peripherals are connected, supported, and not already configured, you will see them listed.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7be11822-2baf-4338-b551-feef79b9362a">
 
 If you don't see your device, you can click `I don't see my device!` and you will see the below screen.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a261cd87-1544-4147-a33f-ecf7168fd45f">
+
+If you know your device identifier and its type, you can manually add it with `Manual +`. If you think it is connected but it isn't showing up, then you should re-check the connection instead of using this option. This is intended if you are going to hook up a device later but already know its ID.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/12bd04db-7247-4b5a-987c-73dc100e1290">
+
+After adding a device either from the connected device list or manually, you will see the associated form for that device type. All of these are listed below. For devices that need a reactor unit, you will be prompted for that (prefixed by `unit #`). For devices that need an index, you will be prompted for that as well (prefixed with the `#` symbol at the start of a configuration line). If a device can be either for the facility or for a unit, you will be able to select one or the other.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/542b1f5d-f617-4569-a576-c09038778a5d)">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f9c729b5-f31a-4225-ba8a-76382d0c0089)">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5560cfb7-a657-4896-851c-874f95737ed8)">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b8266030-59a1-48c2-9424-f80e8c4fa167)">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8a75107f-5181-4ed4-8876-1f4633485fb8)">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1c98ac22-c61d-4fde-aa6c-768a63cc9c28)">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b7db3320-4d48-44c7-b6da-473391a34468)">
+
+You can then confirm the input and will be sent back to the main peripheral configuration page.
+
+## Redstone Connections
