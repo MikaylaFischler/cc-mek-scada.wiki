@@ -17,21 +17,21 @@ Below are two examples of the main menu. If the configurator is started by the R
 
 If a legacy config.lua file is present, the import option will be shown as seen below.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/31672d9c-cb0b-4caf-9d14-ce48422b11b0)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a9296638-ab5a-414c-9e89-a31a7de680bb">
 
-![Screenshot_2023-11-14_220623](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bc146b84-4a2b-42d1-8b18-83b2c481ba9f)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/68277eb2-869e-4989-9049-0d9ca27f67df">
 
 ### Change Log
 
 There is an embedded configuration file change log that will show what fields have been changed, added, or removed. This will help you figure out why a previously valid configuration may no longer be valid.
 
-<img width="609" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8e24882e-c15b-41bd-9129-b3b33a6a41ad">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8e24882e-c15b-41bd-9129-b3b33a6a41ad">
 
 ### View Gateway Configuration
 
 Here you can view the current configuration of the RTU gateway itself. This does not include configurations of the peripherals connected.
 
-<img width="609" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b23a5193-a1ec-46e5-bb73-bdc7bd05d6c1">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b23a5193-a1ec-46e5-bb73-bdc7bd05d6c1">
 
 ### Import Legacy `config.lua`
 
@@ -39,31 +39,31 @@ This option is only available if rtu/config.lua is found. Those settings will be
 
 It is strongly encouraged to only do this while all your peripherals are connected. Otherwise, you will see the below warning.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0365edf7-db05-445a-aa41-73bd9c0a321d)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/50f5ef4c-34ab-4087-a04a-5e98b440df37">
 
 If you choose to continue or you have all your devices connected, you will next see this screen summarizing the basic RTU gateway configurations.
 
-<img width="609" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4dec4469-83df-4e4c-9461-fde10e227edf">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4dec4469-83df-4e4c-9461-fde10e227edf">
 
 Next is the import of peripheral configurations. If all devices are connected and existing configurations were valid, you should see a list of all your devices with the message 'validated':
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4c8e99ae-97b6-449d-a1c5-96d58b027c23)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4c8e99ae-97b6-449d-a1c5-96d58b027c23">
 
 If some are disconnected or existing configurations are invalid, you will see these messages:
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5959b7e2-d15e-447a-9a87-f287c0d5d968)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5959b7e2-d15e-447a-9a87-f287c0d5d968">
 
 Next you will import the redstone configurations. This will show the input/output direction with an arrow, the redstone port name, the side and color, and the assignment (unit 1, facility, etc).
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/ed62e767-7bc8-4259-bd51-5380b7b726ad)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/ed62e767-7bc8-4259-bd51-5380b7b726ad">
 
 If that all looks good, you should press apply and then you will see this screen.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/43c7f08f-0930-4f80-8a04-f41e275a86a5)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/43c7f08f-0930-4f80-8a04-f41e275a86a5">
 
 Or this one if there was somehow a problem saving the settings.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9320443c-ad23-477b-b9a4-7f85dc77d37c)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9320443c-ad23-477b-b9a4-7f85dc77d37c">
 
 ### Configure System
 
@@ -73,13 +73,13 @@ This option will walk you through configuring the RTU gateway. Fields will be pr
 
 The first and only gateway specific setting is the volume to use with the connected speakers. It is recommended to leave this at 1.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/c7333faf-5dd0-494b-8da1-1df0ad2b248f)
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/c7333faf-5dd0-494b-8da1-1df0ad2b248f">
 
 #### Network Configuration
 
 You will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
-<img width="475" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5a96a194-0b7d-4b87-acab-9ddc83048e3f">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5a96a194-0b7d-4b87-acab-9ddc83048e3f">
 
 Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the supervisor is no longer available. If your server is very laggy, you may need to increase this, but be wary of the RTTs that the supervisor shows on its front panel screens.
 
@@ -87,13 +87,13 @@ Second, for a very basic level of security/utility there is the connection range
 
 > This may be changed in the future to block packets with nil distance if a max range is configured.
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/68a3eed4-e546-4ea4-ab8b-dfb621c05cfe">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/68a3eed4-e546-4ea4-ab8b-dfb621c05cfe">
 
 Finally for network configuration is a more solid security feature (solid enough for a block game). You can provide a passkey as a facility key (same for every device on your network) that will be used to perform an HMAC-MD5 message authentication hash on each packet. This verifies packets received are authentic and from one of your devices. It does NOT encrypt your data (that takes far too long), but there should be no need for it to do so. This feature prevents others from connecting to or even controlling your system.
 
 Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintext (human readable), so anyone who has access to that computer or the server's filesystem (like admins) can see it.
 
-<img width="478" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8f8c5db3-9724-43a7-a19b-479c98a9b4bc">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8f8c5db3-9724-43a7-a19b-479c98a9b4bc">
 
 #### Logging Configuration
 
@@ -103,18 +103,25 @@ Before reaching the summary page, you will configure logging. This is likely to 
 - Log path should be a valid path to somewhere that a file can be created, otherwise the system will error on start
 - Debug messages are only really valuable for finding bugs of course, so if you have a problem and can send more detailed logs by reproducing the problem with debug messages enabled, that's ideal. If you are out to break the program, you might as well enable debug messages before you attempt to do so so the logs are already there. Do be aware this results in significantly larger log files, which may cause them to be recycled (cleared and restarted) more often if there are space problems.
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/819d755c-e4a4-41ba-9901-921e28fc5660">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/819d755c-e4a4-41ba-9901-921e28fc5660">
 
 #### Apply the Configuration
 
 Lastly, you will see an overview of all the configurations that are going to be applied. Auth keys are hidden in this view until you use the unhide button (this does not affect how they are stored).
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bf5f8a05-e9bb-4d37-8812-e4082202176d">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bf5f8a05-e9bb-4d37-8812-e4082202176d">
 
 Once you apply, you will see this screen.
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cb8c1b25-746a-49ba-b001-0cd6a7c78a63">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cb8c1b25-746a-49ba-b001-0cd6a7c78a63">
 
 Or this one if there was somehow a problem saving the settings.
 
-<img width="477" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9320443c-ad23-477b-b9a4-7f85dc77d37c">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9320443c-ad23-477b-b9a4-7f85dc77d37c">
+
+## Peripheral Connections
+
+Here you can configure all the RTU peripherals you have. First, you will see a list of your currently configured devices.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/04d9d8b2-3382-4456-a370-58ab08b455de">
+
