@@ -121,7 +121,14 @@ Or this one if there was somehow a problem saving the settings.
 
 ## Peripheral Connections
 
-Here you can configure all the RTU peripherals you have. First, you will see a list of your currently configured devices.
+Here you can configure all the RTU peripherals you have. First, you will see a list of your currently configured devices. From here, you can edit an entry or delete an entry. Editing will bring up the same prompt as was used to initially create the peripheral entry.
 
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/04d9d8b2-3382-4456-a370-58ab08b455de">
+Changes, BEFORE being applied, can be reverted with the `Revert Changes` button to the last peripherals configuration that was applied. Changes can be applied by using the `Apply` button.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a2bd073d-20b4-4246-8350-92ee6b7d3e0b">
+
+If settings save successfully, you will see this first screen. If it fails, you will see this second screen.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8925f2e6-6d56-42bc-a0e6-6272674e200e">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/50dfd3a9-950e-481b-8aaf-678972288968">
 
