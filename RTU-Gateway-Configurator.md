@@ -146,14 +146,40 @@ If you know your device identifier and its type, you can manually add it with `M
 
 After adding a device either from the connected device list or manually, you will see the associated form for that device type. All of these are listed below. For devices that need a reactor unit, you will be prompted for that (prefixed by `unit #`). For devices that need an index, you will be prompted for that as well (prefixed with the `#` symbol at the start of a configuration line). If a device can be either for the facility or for a unit, you will be able to select one or the other.
 
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/542b1f5d-f617-4569-a576-c09038778a5d)">
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f9c729b5-f31a-4225-ba8a-76382d0c0089)">
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5560cfb7-a657-4896-851c-874f95737ed8)">
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b8266030-59a1-48c2-9424-f80e8c4fa167)">
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8a75107f-5181-4ed4-8876-1f4633485fb8)">
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1c98ac22-c61d-4fde-aa6c-768a63cc9c28)">
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b7db3320-4d48-44c7-b6da-473391a34468)">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/542b1f5d-f617-4569-a576-c09038778a5d">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f9c729b5-f31a-4225-ba8a-76382d0c0089">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5560cfb7-a657-4896-851c-874f95737ed8">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b8266030-59a1-48c2-9424-f80e8c4fa167">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8a75107f-5181-4ed4-8876-1f4633485fb8">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1c98ac22-c61d-4fde-aa6c-768a63cc9c28">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b7db3320-4d48-44c7-b6da-473391a34468">
 
 You can then confirm the input and will be sent back to the main peripheral configuration page.
 
 ## Redstone Connections
+
+Here you can configure all the RTU redstone connections you have. First, you will see a list of your currently configured inputs and outputs (I/O). From here, you can edit an entry or delete an entry. Editing will bring up the same prompt as was used to initially create the I/O entry.
+
+Changes, BEFORE being applied, can be reverted with the `Revert Changes` button to the last redstone configuration that was applied. Changes can be applied by using the `Apply` button.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/17ca0e2d-0983-4499-8d64-26bc2d925cd1">
+
+If settings save successfully, you will see this first screen. If it fails, you will see this second screen.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2adf3df1-b240-4096-927c-2c2140406ca1">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0d4c5a3a-8a47-4704-8e69-98e38c575de7">
+
+Back to talking about that main menu. From there, you can add new redstone entries with `New +`. On the creation page shown below, you can select the shortcut (in green) ALL_WASTE to create 4 new entries for each waste control output, one of the inputs denoted by `[in]` and colored yellow, or one of the outputs denoted by `[out]` and colored blue.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e1ddbd6f-6867-4925-bc6f-c23fcdb300f2">
+
+If you choose to use the `ALL_WASTE` shortcut, you will see the following screen. It indicates what action will be taken on creation, but I'll repeat that here. You can pick a side and select bundled, which will add 4 entries for that side under the colors red, orange, yellow, and lime. You can modify these later with `EDIT` on the main redstone configuration page shown previously. If you instead do not want to or cannot use bundled redstone, your side selection will be ignored and 4 entries with default sides left, back, right, and front.
+
+Additionally, you need to set which reactor unit ID this waste processing is for.
+
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/647fc604-7ac6-488c-a5b3-b96bf5480c2b">
+
+Below is an example of an input, `F_SCRAM`, being configured as a bundled input from the top with the color magenta. Since this is a facility input, the Unit ID field is not present. If it was a unit input, then a Unit ID field would be present. This is shown in the second example below, `R_ACTIVE`, configured as an output to the bottom side.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e9997284-c8c3-4917-858e-f84b85d5f465">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5757fbaa-575d-434e-bdab-b0d12299938e">
