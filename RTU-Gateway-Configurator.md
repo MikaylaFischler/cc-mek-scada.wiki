@@ -12,7 +12,7 @@ General Tips:
 
 ## Table of Contents
 
-1. [Main Menu](#menu)
+1. [Main Menu](#main-menu)
 1. [Change Log](#change-log)
 1. [View Gateway Configuration](#view-gateway-configuration)
 1. [Import Legacy `config.lua`](#import-legacy-configlua)
@@ -24,7 +24,7 @@ General Tips:
 1. [Peripheral Connections](#peripheral-connections)
 1. [Redstone Connections](#redstone-connections)
 
-## Menu
+## Main Menu
 
 Below are two examples of the main menu. If the configurator is started by the RTU gateway app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option will be enabled (unlike in the first example).
 
