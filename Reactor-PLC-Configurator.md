@@ -9,65 +9,65 @@ General Tips:
 - When configuring the system, fields will be pre-filled with any valid existing configuration data
 - You will be shown a summary of settings before any are saved
 
-### Menu
+## Menu
 
 Below are two examples of the main menu. If the configurator is started by the reactor PLC app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option will be enabled (unlike in the first example).
 
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
-<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1ee3055e-05aa-4579-a1e6-7016d39771c5">
-<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0093b51f-fa10-4a8f-bc82-c1035af4df1a">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1ee3055e-05aa-4579-a1e6-7016d39771c5">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0093b51f-fa10-4a8f-bc82-c1035af4df1a">
 
-### Change Log
+## Change Log
 
 There is an embedded configuration file change log that will show what fields have been changed, added, or removed. This will help you figure out why a previously valid configuration may no longer be valid.
 
-<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/077fec49-b1e6-44a1-8a3a-d6e653663673">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/077fec49-b1e6-44a1-8a3a-d6e653663673">
 
-### View Configuration
+## View Configuration
 
 This option shows the currently active configuration of the device. Facility authentication keys will be censored via asterisks, but can be shown via the unhide button.
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e1e9bac3-26d5-48d6-ab89-9d8a3646670e">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e1e9bac3-26d5-48d6-ab89-9d8a3646670e">
 
-### Import Legacy `config.lua`
+## Import Legacy `config.lua`
 
 This option is only available if `reactor-plc/config.lua` is found. Those settings will be attempted to be imported and then a summary will be shown before the settings are saved.
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9bb9f545-73bb-4e35-b311-34ac82c58ae7">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9bb9f545-73bb-4e35-b311-34ac82c58ae7">
 
 Afterwards you will see this prompt.
 
-<img width="475" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0a7672a8-c06e-4a84-bebe-2f584e56d688">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0a7672a8-c06e-4a84-bebe-2f584e56d688">
 
 Or this one if there was somehow a problem saving the settings.
 
-<img width="477" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/53176752-daa3-4eb4-b505-3e746238b6f1">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/53176752-daa3-4eb4-b505-3e746238b6f1">
 
-### Configure System
+## Configure System
 
 This option will walk you through configuring the reactor PLC. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
 
-#### PLC Configuration Options
+### PLC Configuration Options
 
 The first option is if this device should be configured as networked. In most cases you want to do this, but if you don't want to have a whole system, you can set it as not networked. When not networked, it will run as a standalone safety system that will provide all the safety checks a redstone setup could, and more! (plus emergency coolant control if configured later)
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b9f26111-cdc0-42c3-b09e-80029f281d83">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b9f26111-cdc0-42c3-b09e-80029f281d83">
 
 Next you will set the Unit ID. If you have a networked reactor, you are currently limited to unit ID's 1 through 4. If not networked, this is more just for show or organization, so it supports 1 to 999.
 
-<img width="478" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3e1fe21a-0cfa-46e2-aa75-16ecab2ab95b">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3e1fe21a-0cfa-46e2-aa75-16ecab2ab95b">
 
 Next you have the option to configure emergency coolant control. This is distinct from the supervisor's emergency coolant control that operates through RTUs. This is recommended for non-networked PLCs, but you can also set it up with networked ones to. Just make sure that emergency coolant pipes allow flow with either this signal or a signal from the RTU, not both in sequence (since that would require both to be active, not providing any safety redundancy). For example, one water pipe could be controlled by the PLC and a separate pipe could be controlled by an RTU.
 
-<img width="479" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cb219b06-7d49-459f-bf32-ba115a9c4444">
-<img width="475" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cc7d2518-778a-4ec7-b669-b1b78a821500">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cb219b06-7d49-459f-bf32-ba115a9c4444">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cc7d2518-778a-4ec7-b669-b1b78a821500">
 
-#### Network Configuration
+### Network Configuration
 
 For networked reactor PLCs, you will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
-<img width="475" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d42d62cc-e32c-4a91-92ce-759aea0f30de">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d42d62cc-e32c-4a91-92ce-759aea0f30de">
 
 Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the supervisor is no longer available (resulting in a SCRAM if the reactor was running). If your server is very laggy, you may need to increase this, but be wary of the RTTs that the supervisor shows on its front panel screens.
 
@@ -75,15 +75,15 @@ Second, for a very basic level of security/utility there is the connection range
 
 > This may be changed in the future to block packets with nil distance if a max range is configured.
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/95d406dd-5e0b-4e12-9ed5-86a39be79ac6">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/95d406dd-5e0b-4e12-9ed5-86a39be79ac6">
 
 Finally for network configuration is a more solid security feature (solid enough for a block game). You can provide a passkey as a facility key (same for every device on your network) that will be used to perform an HMAC-MD5 message authentication hash on each packet. This verifies packets received are authentic and from one of your devices. It does NOT encrypt your data (that takes far too long), but there should be no need for it to do so. This feature prevents others from connecting to or even controlling your system.
 
 Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintext (human readable), so anyone who has access to that computer or the server's filesystem (like admins) can see it.
 
-<img width="478" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/67f746b9-daa0-4d8e-8ee5-77fa2bd0786f">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/67f746b9-daa0-4d8e-8ee5-77fa2bd0786f">
 
-#### Logging Configuration
+### Logging Configuration
 
 Before reaching the summary page, you will configure logging. This is likely to be unmodified, unless you want to store log files on a separate disk in-game for storage size reasons. That would allow for larger log files.
 
@@ -91,18 +91,18 @@ Before reaching the summary page, you will configure logging. This is likely to 
 - Log path should be a valid path to somewhere that a file can be created, otherwise the system will error on start
 - Debug messages are only really valuable for finding bugs of course, so if you have a problem and can send more detailed logs by reproducing the problem with debug messages enabled, that's ideal. If you are out to break the program, you might as well enable debug messages before you attempt to do so so the logs are already there. Do be aware this results in significantly larger log files, which may cause them to be recycled (cleared and restarted) more often if there are space problems.
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5332f450-2ccc-4e9b-880f-3bf267d8b28a">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5332f450-2ccc-4e9b-880f-3bf267d8b28a">
 
-#### Apply the Configuration
+### Apply the Configuration
 
 Lastly, you will see an overview of all the configurations that are going to be applied. Auth keys are hidden in this view until you use the unhide button (this does not affect how they are stored).
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8aa7aa94-16c4-4021-a007-3d0f2b05cfbc">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8aa7aa94-16c4-4021-a007-3d0f2b05cfbc">
 
 Once you apply, you will see this screen.
 
-<img width="476" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6feb754b-728d-45e6-b5c9-355263365b9a">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6feb754b-728d-45e6-b5c9-355263365b9a">
 
 Or this one if there was somehow a problem saving the settings.
 
-<img width="477" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/53176752-daa3-4eb4-b505-3e746238b6f1">
+<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/53176752-daa3-4eb4-b505-3e746238b6f1">
