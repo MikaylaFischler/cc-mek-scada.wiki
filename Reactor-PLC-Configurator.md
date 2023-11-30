@@ -14,11 +14,12 @@ General Tips:
 1. [Main Menu](#menu)
 1. [Change Log](#change-log)
 1. [View Configuration](#view-configuration)
-1. [Import Legacy `config.lua`](#import-legacy-config.lua)
-   1. [Coordinator Displays](#coordinator-displays)
-      1. [Monitor Sizing](#monitor-sizing)
-         1. [Main Monitor](#main-monitor)
-         1. [Flow Monitor](#flow-monitor)
+1. [Import Legacy `config.lua`](#import-legacy-configlua)
+1. [Configure System](#configure-system)
+   1. [PLC Configuration Options](#plc-configuration-options)
+   1. [Network Configuration](#network-configuration)
+   1. [Logging Configuration](#logging-configuration)
+   1. [Apply the Configuration](#apply-the-configuration)
 
 ## Menu
 
