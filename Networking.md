@@ -16,6 +16,8 @@ Version 2 of the network architecture identifies devices using their unique comp
 
 Message authentication is a user-configurable feature that's enabled if an authentication key is provided. Please *DO NOT USE A PASSWORD THAT YOU ACTUALLY USE FOR ANYTHING ELSE!* Facility authentication keys are not securely stored, so anyone with access to the server's file system or the computer can view them. Note, computing hashes and serializing the messages takes some additional processing time, though it appears to be worst case in the 10s of milliseconds. Coordinator status packets are the largest, so those take the longest, giving those 10-20ms hash/verify times.
 
+This is authentication, not encryption. Data is still sent in plain text, but it has a message authentication key sent with it that is used to verify that the message contents were not modified and packets are from a trusted device part of the same system.
+
 From Wikipedia: https://en.wikipedia.org/wiki/HMAC
 
 > In [cryptography](https://en.wikipedia.org/wiki/Cryptography), an HMAC (sometimes expanded as either keyed-hash message authentication code or hash-based message authentication code) is a specific type of [message authentication code](https://en.wikipedia.org/wiki/Message_authentication_code) (MAC) involving a [cryptographic hash function](https://en.wikipedia.org/wiki/Cryptographic_hash_function) and a secret cryptographic key. As with any MAC, it may be used to simultaneously verify both the data integrity and authenticity of a message.<br>
