@@ -107,7 +107,7 @@ Applications can be uninstalled with `ccmsi uninstall <app>` where app is the ap
 
 ## Config Files
 
-These are intended to be self-documenting by the comments, but here are the example ones and I'll attempt to explain details. These files are imported into the lua code and are not parsed. If there is invalid lua code in here the system won't start. Validation of field types/data is performed when possible. The `config.lua` file can be found in the program directory (such as `/rtu/` or `/reactor-plc/` or `/coordinator/`).
+These are intended to be self-documenting by the comments, but here are the example ones and I'll attempt to explain details. These files are imported into the lua code and are not parsed. If there is invalid lua code in here the system won't start. Validation of field types/data is performed when possible. The `config.lua` file can be found in the program directory (such as `/coordinator/`).
 
 ### Common Configuration
 
@@ -131,11 +131,11 @@ As you set up your system, keep in mind (or write down) the [network channels](h
 
 ### Reactor PLC Configuration
 
-The reactor PLC uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on the reactor PLC.
+The reactor PLC uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on the reactor PLC. It no longer uses `reactor-plc/config.lua`, but the configurator supports importing one.
 
 ### RTU Gateway Configuration
 
-The RTU gateway uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator). This can be accessed by running `configure` on the RTU gateway.
+The RTU gateway uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator). This can be accessed by running `configure` on the RTU gateway. It no longer uses a `rtu/config.lua`, but the configurator supports importing one.
 
 ### Supervisor Configuration
 
