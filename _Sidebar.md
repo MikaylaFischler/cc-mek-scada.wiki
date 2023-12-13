@@ -2,7 +2,7 @@
 
 1. **Computer Applications**
    1. [Reactor PLC](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC)
-   1. [RTU Gateway](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU)
+   1. [RTU Gateway](RTU-Gateway)
    1. [Supervisory Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor)
    1. [Coordinator Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator)
    1. [Pocket](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Pocket)
