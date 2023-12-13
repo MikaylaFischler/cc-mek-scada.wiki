@@ -103,7 +103,7 @@ Additionally, the installer itself can be updating using `ccmsi update installer
 
 ### Uninstalling
 
-Two types of uninstalls can be performed; `remove` and `purge` (`ccmsi remove reactor-plc` for example). Remove deletes the application but leaves the config file and log file intact. Purge deletes all application files include the config and log files.
+Applications can be uninstalled with `ccmsi uninstall <app>` where app is the application name. This deletes all application files, including the config and log files.
 
 ## Config Files
 
