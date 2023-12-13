@@ -4,7 +4,7 @@ RTU gateways provide an interface to redstone and non-reactor peripherals for th
 
 The current list of supported peripherals is below. All peripherals are from Mekanism unless otherwise noted.
 
-> Quantities of a particular peripheral are per facility, NOT per RTU. RTU's are technically capable of displaying up to 16 peripherals (including redstone), but heavily loaded RTUs on moderately to heavily loaded multiplayer servers may start to get behind on responding to supervisor polls and commands. This would be indicated by spiking RTT values per the supervisor's front panel.
+> Quantities of a particular peripheral are per facility, NOT per RTU gateway. RTU gateways are technically capable of displaying up to 16 RTU entries (peripherals and redstone), but heavily loaded RTU gateways on moderately to heavily loaded multiplayer servers may start to get behind on responding to supervisor polls and commands. This would be indicated by spiking RTT values per the supervisor's front panel.
 
 - Up to 2 **Thermoelectric Boilers** per reactor (referred to as 'boilers')
 - Up to 3 **Industrial Turbines** per reactor (referred to as 'turbines')
