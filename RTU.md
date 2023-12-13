@@ -1,6 +1,6 @@
 # Remote Terminal Unit Gateways
 
-RTU gateways provide an interface to redstone and non-reactor peripherals for the SCADA system. Configurations are more complex for these devices, and the details can be found in the [setup guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup).
+RTU gateways provide an interface to redstone and non-reactor peripherals for the SCADA system. Configurations are more complex for these devices, and the details can be found in the documentation for the GUI-based [RTU Gateway Configurator](wiki/RTU-Gateway-Configurator) tool.
 
 ## Table of Contents
 
