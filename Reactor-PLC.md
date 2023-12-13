@@ -7,6 +7,19 @@ Unlike the RTUs, this device both provides an interface to a peripheral (the rea
 * Burn rate setpoint ramping
 * [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
 
+
+## Table of Contents
+
+1. [Front Panel](#front-panel)
+   1. [System Status](#system-status)
+   1. [Reactor Status](#reactor-status)
+   1. [Controls](#controls)
+   1. [Versions](#versions)
+1. [Standalone vs Networked Mode](#standalone-vs-networked-mode)
+1. [Reactor Protection System](#reactor-protection-system)
+   1. [RPS SCRAM Conditions](#rps-scram-conditions)
+1. [Emergency Coolant Control](#emergency-coolant-control)
+
 ## Front Panel
 
 ![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0bfc6e13-a059-4497-956e-fc93d7b3c3bf)
