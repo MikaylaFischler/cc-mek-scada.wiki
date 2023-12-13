@@ -7,6 +7,8 @@ Unlike the RTUs, this device both provides an interface to a peripheral (the rea
 * Burn rate setpoint ramping
 * [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
 
+Documentation for the setup/configurator of Reactor PLC's can be found on the page for the GUI-based [Reactor PLC Configurator](Reactor-PLC-Configurator) tool.
+
 ## Table of Contents
 
 1. [Front Panel](#front-panel)
