@@ -1,5 +1,9 @@
 # Coordinator Computer
 
+The coordinator computer provides the main GUIs to coordinate control of the fission reactor facility.
+
+## Table of Contents
+
 1. [Front Panel](#front-panel)
    1. [CRD Tab](#crd-tab)
       1. [Status](#status)
