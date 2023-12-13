@@ -2,6 +2,12 @@
 
 RTU gateways provide an interface to redstone and non-reactor peripherals for the SCADA system. Configurations are more complex for these devices, and the details can be found in the [setup guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup).
 
+## Table of Contents
+
+1. [Front Panel](#front-panel)
+   1. [System Status](#system-status)
+   1. [RTU Statuses](#rtu-statuses)
+
 ## Front Panel
 
 ![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8b7c97de-1f7f-440a-8abe-a5b3384a3ddf)
