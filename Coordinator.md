@@ -1,5 +1,11 @@
 # Coordinator Computer
 
+1. [Front Panel](#front-panel)
+   1. [CRD Tab](#crd-tab)
+      1. [Status](#status)
+      1. [Additional Peripherals](#additional-peripherals)
+   1. [PKT Tab](#pkt-tab)
+
 ## Front Panel
 
 > Note on RTTs below: The largest delay here is the 500ms loop timing of the coordinator that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 500ms or less. On loaded multiplayer servers, it can be more. ≤1000ms is green, ≤1500ms is yellow, and greater than that is red.
