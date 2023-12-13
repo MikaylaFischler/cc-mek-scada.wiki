@@ -7,7 +7,7 @@
    1. [Coordinator Computer](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator)
    1. [Pocket](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Pocket)
 2. **Notable System Components**
-   1. [Threaded PLC & RTU](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
+   1. [Threaded Reactor PLC & RTU Gateway](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
    1. [Project File Layout/Overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Project-Files)
    1. [PPM - Protected Peripherals Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM)
    1. [RSIO - Redstone I/O](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RSIO)
