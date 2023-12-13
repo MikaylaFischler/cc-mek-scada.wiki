@@ -7,7 +7,6 @@ Unlike the RTUs, this device both provides an interface to a peripheral (the rea
 * Burn rate setpoint ramping
 * [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
 
-
 ## Table of Contents
 
 1. [Front Panel](#front-panel)
