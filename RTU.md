@@ -2,6 +2,16 @@
 
 RTU gateways provide an interface to redstone and non-reactor peripherals for the SCADA system. Configurations are more complex for these devices, and the details can be found in the documentation for the GUI-based [RTU Gateway Configurator](RTU-Gateway-Configurator) tool.
 
+The current list of supported peripherals is below. All peripherals are from Mekanism unless otherwise noted.
+
+- Up to 2 **Thermoelectric Boilers** per reactor (referred to as 'boilers')
+- Up to 3 **Industrial Turbines** per reactor (referred to as 'turbines')
+- Up to 4 Dynamic Tanks (referred to as a 'tank' or 'dynamic tank')
+- Up to 1 Induction Matrix (referred to as a 'matrix' or 'imatrix')
+- Up to 1 Super-critical Phase Shifter (referred to as an 'SPS')
+- Any number of Solar Neutron Activators (referred to as 'SNA's)
+- Any number of Environment Detectors (from the Advanced Peripherals mod) (referred to as 'radiation monitors')
+
 ## Table of Contents
 
 1. [Front Panel](#front-panel)
