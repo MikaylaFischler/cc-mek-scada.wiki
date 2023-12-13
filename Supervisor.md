@@ -13,6 +13,15 @@
 * Extensive annunciator panels reflecting data from the reactors, turbines, boilers and more
 * Radiation monitoring with environment detectors
 
+## Table of Contents
+
+1. [Front Panel](#front-panel)
+   1. [SVR Tab](#svr-tab)
+   1. [PLC Tab](#plc-tab)
+   1. [RTU Tab](#rtu-tab)
+   1. [CRD Tab](#crd-tab)
+   1. [PKT Tab](#pkt-tab)
+
 ## Front Panel
 
 The supervisor front panel utilizes a tabbed display due to the large amount of devices that connect to the supervisor.
