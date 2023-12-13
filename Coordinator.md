@@ -2,6 +2,14 @@
 
 The coordinator computer provides the main GUIs to coordinate control of the fission reactor facility. It utilizes a multitude of monitors, the setup of which are described in the [coordinator displays](System-Setup#coordinator-displays) section of the setup guide.
 
+## Main Features
+
+* View status of all connected reactors and other supported machines
+* Provide a diagram of coolant and waste flows in addition to production rates
+* Provide a centralized interface to command the supervisor's operations for either manual system control or automatic system control
+* Play alarm audio tones and provide an interface to acknowledge (silence) alarms
+* Show an extensive set of status indicators to quickly identify transients in the system, color coded for severity
+
 ## Table of Contents
 
 1. [Front Panel](#front-panel)
