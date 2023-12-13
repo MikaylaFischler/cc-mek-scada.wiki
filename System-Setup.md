@@ -124,8 +124,8 @@ These fields (except for `COMMS_TIMEOUT`) are used for all devices in their conf
 As you set up your system, keep in mind (or write down) the [network channels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) you will be using. The defaults are listed below, and anywhere where their names are used in config files, the same number must be used.
 
 * `SVR_CHANNEL` : default 16240, channel for supervisor communication (listened on by the supervisor)
-* `PLC_CHANNEL` : default 16241, channel for PLC communication (listened on by all PLCs)
-* `RTU_CHANNEL` : default 16242, channel for RTU communication (listened on by all RTUs)
+* `PLC_CHANNEL` : default 16241, channel for reactor PLC communication (listened on by all reactor PLCs)
+* `RTU_CHANNEL` : default 16242, channel for RTU gateway communication (listened on by all RTU gateways)
 * `CRD_CHANNEL` : default 16243, channel for coordinator communication (listened on by the coordinator)
 * `PKT_CHANNEL` : default 16244, channel for pocket computer communication (listened on by all pocket computers)
 
