@@ -1,6 +1,6 @@
 # Coordinator Computer
 
-The coordinator computer provides the main GUIs to coordinate control of the fission reactor facility.
+The coordinator computer provides the main GUIs to coordinate control of the fission reactor facility. It utilizes a multitude of monitors, the setup of which are described in the [coordinator displays](System-Setup#coordinator-displays) section of the setup guide.
 
 ## Table of Contents
 
