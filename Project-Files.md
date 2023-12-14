@@ -169,6 +169,8 @@ cc-mek-scada/
 
 # Project Directory Layout and File Overviews
 
+> this is currently out-of-date
+
 ```
 cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 ├── coordinator/                     = coordinator application
