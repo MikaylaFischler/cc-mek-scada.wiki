@@ -54,6 +54,7 @@
    1. [Startup Rate High](High-Rate-Calculation)
    1. [Design & Regulatory References](Design-and-Regulatory-References)
    1. [Mekanism API Notes](Mekanism-API-Notes)
+   1. [Copying Installations via Disks](Copying-Installations-via-Disks)
 5. **Legacy**
    1. [`config.lua` Files](Legacy-Config)
       1. [Reactor PLC `config.lua`](Reactor-PLC-Legacy-Config)
