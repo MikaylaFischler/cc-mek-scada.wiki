@@ -23,6 +23,7 @@ General Tips:
    1. [Apply the Configuration](#apply-the-configuration)
 1. [Peripheral Connections](#peripheral-connections)
 1. [Redstone Connections](#redstone-connections)
+1. [Generated Settings File](#generated-settings-file)
 
 ## Main Menu
 
@@ -196,3 +197,5 @@ Below is an example of an input, `F_SCRAM`, being configured as a bundled input 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e9997284-c8c3-4917-858e-f84b85d5f465">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5757fbaa-575d-434e-bdab-b0d12299938e">
+
+## Generated Settings File
