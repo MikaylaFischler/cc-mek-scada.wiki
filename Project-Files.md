@@ -8,15 +8,20 @@ cc-mek-scada/
       components/
         boiler.lua
         imatrix.lua
+        pkt_entry.lua
         processctl.lua
         reactor.lua
         turbine.lua
         unit_detail.lua
+        unit_flow.lua
         unit_overview.lua
       layout/
+        flow_view.lua
+        front_panel.lua
         main_view.lua
         unit_view.lua
       dialog.lua
+      pgi.lua
       style.lua
     config.lua
     coordinator.lua
@@ -30,14 +35,20 @@ cc-mek-scada/
       animations/
         waiting.lua
       controls/
+        app.lua
+        checkbox.lua
         hazard_button.lua
         multi_button.lua
         push_button.lua
+        radio_2d.lua
         radio_button.lua
         sidebar.lua
         spinbox_numeric.lua
         switch_button.lua
         tabbar.lua
+      form/
+        number_field.lua
+        text_field.lua
       indicators/
         alight.lua
         coremap.lua
@@ -80,7 +91,7 @@ cc-mek-scada/
       main.lua
       style.lua
     config.lua
-    coreio.lua
+    iocontrol.lua
     pocket.lua
     renderer.lua
     startup.lua
@@ -88,7 +99,7 @@ cc-mek-scada/
     panel/
       front_panel.lua
       style.lua
-    config.lua
+    configure.lua
     databus.lua
     plc.lua
     renderer.lua
@@ -97,6 +108,7 @@ cc-mek-scada/
   rtu/
     dev/
       boilerv_rtu.lua
+      dynamicv_rtu.lua
       envd_rtu.lua
       imatrix_rtu.lua
       redstone_rtu.lua
@@ -106,7 +118,7 @@ cc-mek-scada/
     panel/
       front_panel.lua
       style.lua
-    config.lua
+    configure.lua
     databus.lua
     modbus.lua
     renderer.lua
@@ -114,12 +126,13 @@ cc-mek-scada/
     startup.lua
     threads.lua
   scada-common/
+    audio.lua
     comms.lua
     constants.lua
     crash.lua
-    crypto.lua
     log.lua
     mqueue.lua
+    network.lua
     ppm.lua
     psil.lua
     rsio.lua
@@ -137,6 +150,7 @@ cc-mek-scada/
     session/
       rtu/
         boilerv.lua
+        dynamicv.lua
         envd.lua
         imatrix.lua
         qtypes.lua
@@ -162,14 +176,15 @@ cc-mek-scada/
     unit.lua
     unitlogic.lua
   ccmsi.lua
+  configure.lua
   initenv.lua
   startup.lua
 ```-->
-<!--https://tree.nathanfriend.io/?s=(%27opti9s!(%27fancy!true~fullPath!false~trailTgSlash!true~rootDot!false)~source!(%27source!%27cc-mek-scada%2FJG2EOapiEs8L*uiAM3R3processctl3V3IHdetailHoverview8layoutO0maT_viewHview8dialog5G*ioc9trol*process6sounder*F4graphics2ejmUsOanimati9sO0waitTg8c9trolsO0hazardBmultiBpushBradioBsidebar3spTbox_numeric3switchBtabbar8TdicatorsO0aYcoQmap3data3hbar3ic93jd3jdpair3jdrgb3Ypower3rad3state3triYvbar8colormap8displaybox8div8listbox8multipane8pipenet8Qctangj8textbox8tilTg*coQ*ejmU*evUs*flasher4lockbox%2FJL2uiAc9n_waitTg8KsJ000M_K3home_K3V_K3I_KHK8maT5coQio*L6F4V-plc2COW5Nplc6F*thQads472devOMvXenvdXRXQdst9eXsnaXspsXIv_7*COW5Nmodbus67*F*thQads4scada-comm92comms*c9stants*crash*crypto*log*mqueue*ppm*psil*rsio*tcd*types*util4Z2CApdg_Ury37_Ury8W8pgi8styj*EO7O0Mv3envd3R3qtypes3Qdst9e3sna3sps3Iv3txnctrlHE8G8plc8L8rsctl878svqtypes8svEs*c9fig*Nfacility6F*Z*unit*unitlogic4ccmsi4Titenv4F.lua%27)~versi9!%271%27)*400%20%202%2FJ03804.luaJ58styj*c9fig*6*QndeQr*7rtu8*09onAOcomp9UsO0B_butt93CpanelEsessi9Fsta7pGcoordTatorH3unit_IturbTeJ%5Cn0KpageLpocketMboijrNdatabus*O20QreRimatrixTinUentVQactorWfr9t_CX_78Ylight3Zsupervisorjle%01jZYXWVUTRQONMLKJIHGFECBA987654320*-->
+<!--https://tree.nathanfriend.io/?s=(%27optiAs!(%27fancy!Tue~fullPath!false~TailWgSlash!Tue~rootDot!false)~source!(%27source!%27cc-mek-scada%2FKI3GRapiGs6N*uiCO4j4pkt_YTy4processctl4QactX4JEdetailEflowEoverview6layoutR0flow_view4B4maW_viewEview6dialog6pgi9*I*iocATol*process8sounder*H5graphics3elemYtsRanimatiAsR0waitWg6cATolsR0app4checkZ4hazardFmultiFpushFradio_2d4radioFsidebar4spWZ_numeric4switchFtabbar6fXmR0number_field4text_field6WdicatXsR0alight4coQmap4data4hbar4icA4led4ledpair4ledrgb4light4power4rad4state4Tilight4vbar6colXmap6displayZ6div6listZ6multiU6pipYet6Qctangle6textZ6tilWg*coQ*elemYt*evYts*flasher5lockZ%2FKN3uiCcAn_waitWg6MsK000O_M4home_M4QactX_M4J_MEM6maW9*iocATol*N8H5QactX-plc3UlRB9uQLplc8H*thQads573devROvVdynamicvVYvdVjVQdstAeVsnaVspsVJv_7*UlRB9uQLmodbus87*H*thQads5scada-commA3audio*comms*cAstants*crash*log*mqueue*netwXk*ppm*psil*rsio*tcd*types*util5supervisX3UlCpdg_YTy47_YTy6B6pgi6style*GR7R0Ov4dynamicv4Yvd4j4qtypes4QdstAe4sna4sps4Jv4txncTlEG6I6plc6N6rsctl676svqtypes6svGs*cAfigLfacility8H*supervisX*unit*unitlogic5ccmsi5cAfiguQ5WitYv5H.lua%27)~versiA!%271%27)*500%20%203%2FK04605.luaK6*07rtu8*QndeQr*96style*cAfigAonBfrAt_UlCRcompAYtsR0E4unit_F_buttA4GsessiAHsta7pIcoXdWatXJturbWeK%5Cn0L*databus*MpageNpocketOboilerQreR30TtrUpaneV_76WinXorYenZboxjimaTix%01jZYXWVUTRQONMLKJIHGFECBA98765430*-->
 
 # Project Directory Layout and File Overviews
 
-> this is currently out-of-date
+### Last Updated for v1.8.5-beta
 
 ```
 cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
@@ -181,15 +196,20 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 │   │   ├── components/              = coordinator UI componenets
 │   │   │   ├── boiler.lua           - boiler display for overview
 │   │   │   ├── imatrix.lua          - induction matrix display on main screen
+│   │   │   ├── pkt_entry.lua        - pocket computer entry on front panel connections list
 │   │   │   ├── processctl.lua       - process control interface on main screen
 │   │   │   ├── reactor.lua          - reactor display for overview
 │   │   │   ├── turbine.lua          - turbine display for overview
 │   │   │   ├── unit_detail.lua      - unit detail display on unit monitors
+│   │   │   ├── unit_flow.lua        - unit display on flow monitor
 │   │   │   └── unit_overview.lua    - unit overview on primary monitor
 │   │   ├── layout/                  = monitor UI layout files
+│   │   │   ├── flow_view.lua        - flow monitor display
+│   │   │   ├── front_panel.lua      - coordinator front panel UI
 │   │   │   ├── main_view.lua        - main screen on primary monitor
 │   │   │   └── unit_view.lua        - unit screens on unit monitors
 │   │   ├── dialog.lua               - functions for terminal dialogs
+│   │   ├── pgi.lua                  - protected graphics interface for managing list elements
 │   │   └── style.lua                - styling constants for coordinator UI
 │   ├── config.lua                   - coordinator configuration file
 │   ├── coordinator.lua              - coordinator core functions: comms, monitor configuration, dmesg helpers
@@ -203,14 +223,20 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 │   │   ├── animations/              = animated elements
 │   │   │   └── waiting.lua          - loading spinning animation
 │   │   ├── controls/                = control elements
+│   │   │   ├── app.lua              - app icon button
+│   │   │   ├── checkbox.lua         - basic checkbox/selectbox
 │   │   │   ├── hazard_button.lua    - button with hazard pattern around it
 │   │   │   ├── multi_button.lua     - multi-choice button
 │   │   │   ├── push_button.lua      - push button, single press then releases
-│   │   │   ├── radio_button.lua     - multi-choice vertical radio button
+│   │   │   ├── radio_2d.lua         - multi-choice matrix layout radio button
+│   │   │   ├── radio_button.lua     - multi-choice vertical layout radio button
 │   │   │   ├── sidebar.lua          - sidebar vertical tab selector
 │   │   │   ├── spinbox_numeric.lua  - fixed-point number spinbox input
 │   │   │   ├── switch_button.lua    - switch button, single press toggles state
 │   │   │   └── tabbar.lua           - horizontal tab selector
+│   │   ├── form/                    = user input form fields
+│   │   │   ├── number_field.lua     - numeric form field input
+│   │   │   └── text_field.lua       - text form field input
 │   │   ├── indicators/              = indicator elements
 │   │   │   ├── alight.lua           - alarm light indicator (quad-state)
 │   │   │   ├── coremap.lua          - reactor core map
@@ -239,7 +265,7 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 │   ├── element.lua                  - base "class" of all graphics elements
 │   ├── events.lua                   - mouse/keyboard event handling
 │   └── flasher.lua                  - handler for flashing indicators
-├── lockbox/                         - select lua-lockbox files
+├── lockbox/                         = select lua-lockbox files
 ├── pocket/                          = pocket computer application
 │   ├── ui/                          = pocket UI definitions
 │   │   ├── components/              = pocket UI componenets
@@ -253,46 +279,48 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 │   │   ├── main.lua                 - main UI display
 │   │   └── style.lua                - styling constants for pocket UI
 │   ├── config.lua                   - pocket configuration file
-│   ├── coreio.lua                   - core pocket I/O (PSIL and data)
+│   ├── iocontrol.lua                - pocket I/O (PSIL and data)
 │   ├── pocket.lua                   - pocket core functions: comms
 │   ├── renderer.lua                 - GUI renderer control
 │   └── startup.lua                  - main pocket application
 ├── reactor-plc/                     = reactor PLC application
-│   ├── panel/                       = PLC front panel
-│   │   ├── front_panel.lua          - PLC front panel UI
+│   ├── panel/                       = reactor PLC front panel
+│   │   ├── front_panel.lua          - reactor PLC front panel UI
 │   │   └── style.lua                - styling constants for PLC UI
-│   ├── config.lua                   - PLC configuration file
+│   ├── configure.lua                - reactor PLC configurator function
 │   ├── databus.lua                  - front panel PSIL
-│   ├── plc.lua                      - PLC core functions: RPS and comms
+│   ├── plc.lua                      - reactor PLC core functions: RPS and comms
 │   ├── renderer.lua                 - GUI renderer control
-│   ├── startup.lua                  - PLC startup application
-│   └── threads.lua                  - PLC runtime "threads" (co-routines, main app)
+│   ├── startup.lua                  - reactor PLC startup application
+│   └── threads.lua                  - reactor PLC runtime "threads" (co-routines, main app)
 ├── rtu/                             = RTU gateway application
 │   ├── dev/                         = RTU interfaces
 │   │   ├── boilerv_rtu.lua          - boiler [valve] RTU interface
+│   │   ├── dynamicv_rtu.lua         - dynamic tank [valve] RTU interface
 │   │   ├── envd_rtu.lua             - environment detector RTU interface
 │   │   ├── imatrix_rtu.lua          - induction matrix RTU interface
 │   │   ├── redstone_rtu.lua         - redstone RTU interface
 │   │   ├── sna_rtu.lua              - solar neutron activator RTU interface
 │   │   ├── sps_rtu.lua              - supercritical phase shifter RTU interface
 │   │   └── turbinev_rtu.lua         - turbine [valve] RTU interface
-│   ├── panel/                       = RTU front panel
-│   │   ├── front_panel.lua          - RTU front panel UI
-│   │   └── style.lua                - styling constants for RTU UI
-│   ├── config.lua                   - RTU configuration file
+│   ├── panel/                       = RTU gateway front panel
+│   │   ├── front_panel.lua          - RTU gateway front panel UI
+│   │   └── style.lua                - styling constants for RTU gateway UI
+│   ├── configure.lua                - RTU gateway configurator function
 │   ├── databus.lua                  - front panel PSIL
 │   ├── modbus.lua                   - MODBUS comms protocol and I/O control handling
 │   ├── renderer.lua                 - GUI renderer control
-│   ├── rtu.lua                      - RTU core functions: comms and RTU unit init
-│   ├── startup.lua                  - RTU startup application
-│   └── threads.lua                  - RTU runtime "threads" (co-routines, main app)
+│   ├── rtu.lua                      - RTU gateway core functions: comms and RTU unit init
+│   ├── startup.lua                  - RTU gateway startup application
+│   └── threads.lua                  - RTU gateway runtime "threads" (co-routines, main app)
 ├── scada-common/                    = common and system files
+│   ├── audio.lua                    - alarm audio signals and control code
 │   ├── comms.lua                    - system communications protocol and packet constructors
 │   ├── constants.lua                - system-wide constants, safety thresholds, and conversion factors
 │   ├── crash.lua                    - crash message handling
-│   ├── crypto.lua                   - cryptographic engine
 │   ├── log.lua                      - system logging
 │   ├── mqueue.lua                   - message queue object
+│   ├── network.lua                  - network interface abstraction and cryptography
 │   ├── ppm.lua                      - PPM - protected peripheral manager
 │   ├── psil.lua                     - PSIL - publisher-subscriber interface layer
 │   ├── rsio.lua                     - redstone I/O mappings and helper functions
@@ -310,9 +338,10 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 │   ├── session/                     = supervisor device sessions
 │   │   ├── rtu/                     = RTU session individual unit handlers
 │   │   │   ├── boilerv.lua          - boiler [valve] unit handler
+│   │   │   ├── dynamicv.lua         - dynamic tank [valve] unit handler
 │   │   │   ├── envd.lua             - environement detector unit handler
 │   │   │   ├── imatrix.lua          - induction matrix unit handler
-│   │   │   ├── qtypes.lua           - RTU queue data types
+│   │   │   ├── qtypes.lua           - RTU gateway queue data types
 │   │   │   ├── redstone.lua         - redstone unit handler
 │   │   │   ├── sna.lua              - solar neutron activator unit handler
 │   │   │   ├── sps.lua              - supercritical phase shifter unit handler
@@ -335,6 +364,7 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 │   ├── unit.lua                     - SCADA core reactor unit management
 │   └── unitlogic.lua                - reactor unit management functions (unit.lua would otherwise exceed 1000 lines)
 ├── ccmsi.lua                        - cc-mek-scada installer
+├── configure.lua                    - configurator loader program (bootstrap program to open app configurator)
 ├── initenv.lua                      - application environment initialization (for subdirectories)
 └── startup.lua                      - core startup program ("bootloader")
 ```
