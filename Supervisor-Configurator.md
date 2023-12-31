@@ -19,6 +19,8 @@ General Tips:
 1. [Import Legacy `config.lua`](#import-legacy-configlua)
 1. [Configure System](#configure-system)
    1. [Facility Configuration](#facility-configuration)
+      1. [Facility Tanks](#facility-tanks)
+         1. [All Tank Modes](#all-tank-modes)
    1. [Network Configuration](#network-configuration)
    1. [Logging Configuration](#logging-configuration)
    1. [Apply the Configuration](#apply-the-configuration)
@@ -66,7 +68,29 @@ This option will walk you through configuring the supervisor. Fields will be pre
 
 ### Facility Configuration
 
-TBD
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d35e917e-bbbc-4898-9966-aad3ab4af869">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bd321040-b633-4cd5-a751-b36890976e61">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/64dedc7d-e77f-4030-a917-419118a5b899">
+
+#### Facility Tanks
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/630fc8c2-6096-4396-b486-9a60a206e60d">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e3f0b3ee-3a61-48aa-9c0f-1e0d40ecf6d6">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bf2629a1-40bc-458c-8c88-f51d5dce3316">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7c9c258e-734b-4fe7-a13c-60e805aa7dad">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/60387e02-c2b9-4e72-af63-e6cbea5c76ef">
+
+##### All Tank Modes
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/554b9526-6a22-4399-9f4e-78cf808d4459">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7c7b703c-790e-44fc-9cdd-063049502de7">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1b42b50b-3e86-4f4a-adfa-5bb3894536b5">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/91d9b9d4-2bf7-4722-b65c-fbf5971bccb8">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0b1d4650-8866-45e3-851c-d559c2224564">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8f195c52-de4c-4b91-916b-76353e729663">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f0d37f4d-28de-4a3a-a2d5-69eb6e5f575c">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b4a7fe48-9bad-4efa-90da-d5382d95d963">
+
 
 ### Network Configuration
 
