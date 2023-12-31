@@ -1,5 +1,7 @@
 # Supervisor Configurator Tool
 
+> This page is a work-in-progress. It currently contains screenshots from the reactor PLC.
+
 The supervisor configurator tool can be brought up any time from the terminal by running `configure` on a supervisor. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
