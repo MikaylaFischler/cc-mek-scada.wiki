@@ -1,7 +1,5 @@
 # Supervisor Configurator Tool
 
-> This page is a work-in-progress.
-
 The supervisor configurator tool can be brought up any time from the terminal by running `configure` on a supervisor. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
@@ -68,19 +66,43 @@ This option will walk you through configuring the supervisor. Fields will be pre
 
 ### Facility Configuration
 
+Facility configuration begins with setting the number of reactor units present. The system currently supports 1 to 4 total units.
+
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d35e917e-bbbc-4898-9966-aad3ab4af869">
+
+After setting the number of units, you will need to input the number of boilers and turbines each unit has in addition to if it has a connection to a dynamic tank used for emergency coolant. Each unit can have 0 to 2 boilers and 1 to 3 turbines. 
+
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bd321040-b633-4cd5-a751-b36890976e61">
+
+If you have indicated any units have dynamic tank connections, you will then be prompted about facility dynamic tanks. These are configured on an RTU as "for the facility" with an index (#1 for example). #1 would then translate to Tank F1 on the visualization used for dynamic tank mode selection described later.
+
+If you choose to not use facility tanks, which is generally the path to take if you only have one reactor or have one tank per reactor, then the tanks connected to RTUs should be configured as "for a unit" with that unit's ID. If you mix and match these with facility tanks in facility tank mode, you will see these displayed on the right of the unit list as Tank U#, where Tank U1 would be the tank for unit 1.
+
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/64dedc7d-e77f-4030-a917-419118a5b899">
 
 #### Facility Tanks
 
+When using dynamic tanks for emergency coolant, you have the option to assign them as facility devices rather than unit devices. Below, I have selected all four units as being connected to tanks in order to show the modes in full. If fewer than 4 tanks are selected, some modes will appear the same. If they appear the same, they will function the same.
+
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/630fc8c2-6096-4396-b486-9a60a206e60d">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e3f0b3ee-3a61-48aa-9c0f-1e0d40ecf6d6">
+
+Once you have selected facility dynamic tanks, you can then pick which units are using facility tanks and which are using unit tanks, as shown in the first screen below. This allows mixing and matching of tanks in order to match whatever in-world connections are already present, as shown in the second screen below.
+
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bf2629a1-40bc-458c-8c88-f51d5dce3316">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7c9c258e-734b-4fe7-a13c-60e805aa7dad">
+
+There is an "About" button on this page that displays additional information and an example of how configuration works, which is shown below.
+
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/60387e02-c2b9-4e72-af63-e6cbea5c76ef">
 
 ##### All Tank Modes
+
+In order to demonstrate the different modes, this section contains previews for all of them when using 4 facility dynamic tanks. This was done using the below settings:
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3fa79b1b-cfb6-4d0d-8025-654a72d733f9">
+
+Below are the previews of all 8 of the different facility tank modes when using 4 facility dynamic tanks.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/554b9526-6a22-4399-9f4e-78cf808d4459">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7c7b703c-790e-44fc-9cdd-063049502de7">
