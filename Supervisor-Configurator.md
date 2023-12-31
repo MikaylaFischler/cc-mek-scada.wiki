@@ -58,7 +58,7 @@ Or this one if there was somehow a problem saving the settings.
 
 ## Configure System
 
-This option will walk you through configuring the reactor PLC. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
+This option will walk you through configuring the supervisor. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
 
 ### Facility Configuration
 
