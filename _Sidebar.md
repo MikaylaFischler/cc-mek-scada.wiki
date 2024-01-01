@@ -60,3 +60,4 @@
    1. [`config.lua` Files](Legacy-Config)
       1. [Reactor PLC `config.lua`](Reactor-PLC-Legacy-Config)
       1. [RTU Gateway `config.lua`](RTU-Gateway-Legacy-Config)
+      1. [Supervisor `config.lua`](Supervisor-Legacy-Config)
