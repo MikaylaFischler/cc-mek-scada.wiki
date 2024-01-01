@@ -4,7 +4,7 @@ This system contains a main view, a valve & flow view, and 1 to 4 unit view moni
 
 ## [Main View](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Main-View-Screen)
 
-_**< insert picture of main view screen here >**_
+![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d27c3d77-1886-4b2a-a2e2-ebcad5370318)
 
 ## [Valve and Flow Monitoring View](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Valve-and-Flow-Screen)
 
