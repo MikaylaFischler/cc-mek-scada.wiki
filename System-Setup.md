@@ -106,7 +106,9 @@ Applications can be uninstalled with `ccmsi uninstall <app>` where app is the ap
 
 ## Config Files
 
-These are intended to be self-documenting by the comments, but here are the example ones and I'll attempt to explain details. These files are imported into the lua code and are not parsed. If there is invalid lua code in here the system won't start. Validation of field types/data is performed when possible. The `config.lua` file can be found in the program directory (such as `/coordinator/`).
+> The migration from legacy `config.lua` files to new `.settings` files is in progress. Please read ahead, and at no point create a `config.lua` file if it is not already present. If it is not present, then that means that application uses the new system and has a `configure` command available for the GUI-based configuration. Currently, the only apps still using a `config.lua` file are the coordinator and the pocket. Note that the pocket app is still in an alpha state, so it is not documented here.
+
+These are intended to be self-documenting by the comments, but here are the example ones and I'll attempt to explain details. These files are imported into the Lua code and are not parsed. If there is invalid lua code in here the system won't start. Validation of field types/data is performed when possible. The `config.lua` file can be found in the program directory (such as `/coordinator/`).
 
 ### Common Configuration
 
