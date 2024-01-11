@@ -142,7 +142,7 @@ The RTU gateway uses the [new GUI configurator interface](https://github.com/Mik
 
 The supervisor uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator). This can be accessed by running `configure` on the supervisor. It no longer uses a `supervisor/config.lua`, but the configurator supports importing one.
 
-Additional context on facility dynamic tank configuration can be found on that configurator page, or you can skim the [legacy config documentation](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Legacy-Config).
+Additional context on facility dynamic tank configuration can be found on that configurator page, or you can skim the [legacy config documentation section on this topic](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Legacy-Config#advanced-facility-dynamic-tank-configuration).
 
 ### Coordinator Configuration
 
