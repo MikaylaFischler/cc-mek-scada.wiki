@@ -18,7 +18,7 @@ Here you will find detailed information on how to set up your system. If you wan
    1. [Installation](#installation)
    1. [Updating](#updating)
    1. [Uninstalling](#uninstalling)
-1. [Config Files](#config-files)
+1. [Device Configuration](#device-configuration)
    1. [Common Configuration](#common-configuration)
    1. [Network Channels](#network-channels)
    1. [Reactor PLC Configuration](#reactor-plc-configuration)
@@ -104,7 +104,7 @@ Additionally, the installer itself can be updating using `ccmsi update installer
 
 Applications can be uninstalled with `ccmsi uninstall <app>` where app is the application name. This deletes all application files, including the config and log files.
 
-## Config Files
+## Device Configuration
 
 > The migration from legacy `config.lua` files to new `.settings` files is in progress. Please read ahead, and at no point create a `config.lua` file if it is not already present. If it is not present, then that means that application uses the new system and has a `configure` command available for the GUI-based configuration. Currently, the only apps still using a `config.lua` file are the coordinator and the pocket. Note that the pocket app is still in an alpha state, so it is not documented here.
 
