@@ -10,6 +10,8 @@ Remember you can only have one coordinator and one supervisor in any given facil
 
 I've made a basic setup/usage guide video for the beta software, which can be found linked below. Note, don't be dissuaded by the video length if you just want a quick setup, most of that is the usage part.
 
+> This video is out-of-date, as configuration has migrated to graphical interfaces. See the YouTube channel for newer videos on those interfaces.
+
 [![Beta Setup Guide](https://img.youtube.com/vi/TaxsKxPHBao/0.jpg)](https://www.youtube.com/watch?v=TaxsKxPHBao)
 
 Most errors in configs and setup will be reported on their respective devices, but not all. If you're having issues, check out the full setup guide and jump to the areas you think might help, ask for help on the GitHub discussions, or ask on the Discord.
