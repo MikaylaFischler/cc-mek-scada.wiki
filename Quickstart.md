@@ -4,7 +4,7 @@ Was the setup too long and you didn't want to read it?
 
 2. The config files are intended to be self-documenting, so you can likely figure them out. Most devices now use a graphical configuration tool that can be accessed by running `configure`.
 
-3. Once everything has been configured, the system can be started up and everything will connect if configured correctly.
+3. Once everything has been set up, the system can be started up and everything will connect if configured correctly. Be aware that the coordinator still uses a `config.lua` file and defaults to 4 units. If this does not match the number of units you have, it won't connect to the supervisor.
 
 Remember you can only have one coordinator and one supervisor in any given facility system, with a maximum of 4 reactor units (each with no more than 2 boilers and no more than 3 turbines).
 
