@@ -2,7 +2,7 @@
 
 Here you will find detailed information on how to set up your system. If you want something brief, check out [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart).
 
-As a reminder, this _**app is still in beta**_. Configuration headaches may occur, though now that most of the graphical configuration tools are available, I hope they are lessened.
+As a reminder, this _**system is still in beta**_. Configuration headaches may occur, though now that most of the graphical configuration tools are available, I hope they are lessened.
 
 For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html). Attaching wired modems to peripherals is not sufficient, you also need to right click them so they light up red.
 
