@@ -3,6 +3,7 @@
 
 ### User Experience
 * ComputerCraft versions prior to [this fix](https://github.com/cc-tweaked/CC-Tweaked/issues/1243) will not display 12-hour time correctly.
+* Monitors [have been found to freeze under some circumstances](https://github.com/cc-tweaked/CC-Tweaked/issues/1560) in newer versions of CC: Tweaked. So far, it appears chunkloading the monitors & computers avoids this issue, but always make sure the clocks on the main and flow monitors are updating and that the PLC Heartbeat on the unit monitors are blinking. Those indications mean that the data you see is being refreshed.
 
 ### Compatibility
 * Beta versions of Advanced Peripherals may not have both radiation functions and therefor will not function with this system. Compatibility is unlikely to be patched.
