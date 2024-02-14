@@ -16,7 +16,7 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
          1. [Main Monitor](#main-monitor)
          1. [Flow Monitor](#flow-monitor)
 1. [Application Installation](#application-installation)
-   1. [Space Requirements](#space-requirements)
+   1. [Storage Requirements](#storage-requirements)
    1. [Installation](#installation)
    1. [Updating](#updating)
    1. [Uninstalling](#uninstalling)
