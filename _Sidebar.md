@@ -23,7 +23,6 @@
          1. [Updating](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#updating)
          1. [Uninstalling](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#uninstalling)
       1. [Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#config-files)
-         1. [Common Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#common-configuration)
          1. [Network Channels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#network-channels)
          1. [Reactor PLC Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator)
          1. [RTU Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator)
