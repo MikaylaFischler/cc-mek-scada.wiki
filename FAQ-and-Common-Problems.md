@@ -1,3 +1,9 @@
+# Frequently Asked Questions
+
+### Where can I download this mod?
+
+It's not a mod, it's ComputerCraft Lua code. It needs at least Mekanism 1.10, which is first available on Minecraft 1.16.5. CC: Tweaked on 1.16.5 and later will work. Follow the setup guides on this Wiki or YouTube for what to do next.
+
 # Common Problems
 
 ### My device won't connect!
