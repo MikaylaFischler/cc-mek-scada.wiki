@@ -3,7 +3,7 @@ Configurable ComputerCraft SCADA system for multi-reactor control of Mekanism fi
 
 Welcome to the cc-mek-scada wiki!
 
-[`System Setup`](wiki/System-Setup) [`RTU Config`](wiki/RTU-Gateway-Configurator) [`Redstone`](wiki/RSIO) [`Annunciator Panels`](wiki/Annunciator-Panels) [`Alarms`](wiki/Alarms) [`View Screens`](wiki/System-Views)
+[`System Setup`](wiki/System-Setup) [`RTU Configuration`](wiki/RTU-Gateway-Configurator) [`FAQ/Common Problems`](FAQ-and-Common-Problems) [`Redstone`](wiki/RSIO) [`Annunciator Panels`](wiki/Annunciator-Panels) [`Alarms`](wiki/Alarms) [`View Screens`](wiki/System-Views)
 
 <img width="1274" alt="image" src="https://user-images.githubusercontent.com/2926271/221392236-611d0db6-0fb9-45bd-9cc4-721b7913a494.png">
 
