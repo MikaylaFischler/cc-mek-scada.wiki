@@ -95,3 +95,29 @@ Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintex
 ### Facility Configuration
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/aa929722-91ec-46e8-93ce-f4d2c4a5b7cf">
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2ddc2714-bdac-42b1-ada9-d3a27994e959">
+
+### Monitor Configuration
+
+### Speaker Configuration
+
+Here you can adjust the volume of the speaker used to play alarms. It is recommended to leave this at 1, which is the default.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9f4fe3b4-6cd8-45c2-86be-f57dd5dc1276">
+
+### Coordinator UI Configuration
+
+On this page you can choose between various UI format preferences. First is the clock format used on the main and flow monitors, then next is the temperature scale to be used on the main and unit display monitors. All scales except for Kelvin will label units with a degree symbol, as per proper standards.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e333d4ae-d411-4a81-86a3-226cf127dd61">
+
+### Logging Configuration
+
+Before reaching the summary page, you will configure logging. This is likely to be unmodified, unless you want to store log files on a separate disk in-game for storage size reasons. That would allow for larger log files.
+
+- Log file modes are either "replace the log file each time the main coordinator program starts" (not recommended) or "append to the log file each time the main coordinator program starts" (recommended)
+- Log path should be a valid path to somewhere that a file can be created, otherwise the system will error on start
+- Debug messages are only really valuable for finding bugs of course, so if you have a problem and can send more detailed logs by reproducing the problem with debug messages enabled, that's ideal. If you are out to break the program, you might as well enable debug messages before you attempt to do so so the logs are already there. Do be aware this results in significantly larger log files, which may cause them to be recycled (cleared and restarted) more often if there are space problems.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3bb32457-116d-4efd-90d0-4cdd0c7f4a0a">
