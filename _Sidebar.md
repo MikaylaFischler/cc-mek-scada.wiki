@@ -28,7 +28,7 @@
          1. [Reactor PLC Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator)
          1. [RTU Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator)
          1. [Supervisor Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator)
-         1. [Coordinator Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#coordinator-configuration)
+         1. [Coordinator Configuration](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator)
       1. [Initial Startup](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#initial-startup)
    1. [Configurator Tools](Configurator-Tools)
       1. [Reactor PLC Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator)
