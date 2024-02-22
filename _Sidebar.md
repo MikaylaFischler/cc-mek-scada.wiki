@@ -48,7 +48,6 @@
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
 4. **Notes**
    1. [Known Issues](Known-Issues)
-   1. [Coordinator Settings File](Coordinator-Config-File)
    1. [Process Closed Loop Controller](Process-Control-Closed-Loop-Controller)
    1. [Project Files and Layout](Project-Files)
    1. [CC: Tweaked Character Set](Characters)
@@ -57,6 +56,7 @@
    1. [Mekanism API Notes](Mekanism-API-Notes)
    1. [Copying Installations via Disks](Copying-Installations-via-Disks)
 5. **Legacy**
+   1. [Coordinator Settings File](Coordinator-Config-File)
    1. [`config.lua` Files](Legacy-Config)
       1. [Reactor PLC `config.lua`](Reactor-PLC-Legacy-Config)
       1. [RTU Gateway `config.lua`](RTU-Gateway-Legacy-Config)
