@@ -21,7 +21,6 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
    1. [Updating](#updating)
    1. [Uninstalling](#uninstalling)
 1. [Device Configuration](#device-configuration)
-   1. [Common Configuration](#common-configuration)
    1. [Network Channels](#network-channels)
    1. [Reactor PLC Configuration](#reactor-plc-configuration)
    1. [RTU Gateway Configuration](#rtu-gateway-configuration)
