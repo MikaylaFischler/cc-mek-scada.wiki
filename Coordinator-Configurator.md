@@ -94,7 +94,15 @@ Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintex
 
 ### Facility Configuration
 
+You have the option of loading reactor unit count and cooling configuration (number of boilers and turbines in this case) information from the supervisor. This allows this configurator to accurately calculate monitor requirements. If you choose to skip (skip button enables after a short delay), you'll need to enter the unit count manually, and the computed monitor requirements will have to estimate dimensions rather than give specifics. Estimations will be denoted with an asterisk (*).
+
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/aa929722-91ec-46e8-93ce-f4d2c4a5b7cf">
+
+After connecting and clicking 'Next', you will be shown the summary of the recorded data received from the supervisor. 
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7da18f9d-2886-4e90-a7ad-2423c40ceae4">
+
+If you skip the connection, you'll need to manually enter the number of reactor units in the system. If this does not match the supervisor, the coordinator won't connect when you start up. By manually entering this rather than connecting to the supervisor, the cooling configuration won't be shared with the coordinator, so monitor size requirements on the next screen will be estimations rather than exact requirements.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2ddc2714-bdac-42b1-ada9-d3a27994e959">
 
