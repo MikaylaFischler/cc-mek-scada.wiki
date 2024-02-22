@@ -26,3 +26,5 @@ As you set up your system, keep in mind (or write down) the [network channels](h
 
 * [Reactor PLC `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Legacy-Config)
 * [RTU Gateway `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Legacy-Config)
+* [Supervisor `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Legacy-Config)
+* [Coordinator `config.lua`](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Legacy-Config)
