@@ -108,19 +108,7 @@ Applications can be uninstalled with `ccmsi uninstall <app>` where app is the ap
 
 ## Device Configuration
 
-> The migration from legacy `config.lua` files to new `.settings` files is in progress. Please read ahead, and at no point create a `config.lua` file if it is not already present. If it is not present, then that means that application uses the new system and has a `configure` command available for the GUI-based configuration. Currently, the only apps still using a `config.lua` file are the coordinator and the pocket. Note that the pocket app is still in an alpha state, so it is not documented here.
-
-These are intended to be self-documenting by the comments, but here are the example ones and I'll attempt to explain details. These files are imported into the Lua code and are not parsed. If there is invalid lua code in here the system won't start. Validation of field types/data is performed when possible. The `config.lua` file can be found in the program directory (such as `/coordinator/`).
-
-### Common Configuration
-
-These fields (except for `COMMS_TIMEOUT`) are used for all devices in their configurations.
-
-* `TRUSTED_RANGE` this should be an integer ≥ 1 if you want to use range limiting. This prevents devices from accepting messages from devices outside of this distance (in blocks).
-* `COMMS_TIMEOUT` this is the time before an existing connection is closed due to no messages being received. Sometimes it will use a different name depending on if a device has more than one connection type.
-* `AUTH_KEY` this is a string pass-key or nil. Do not use a password that you use for anything else, as these are stored in plain text and therefor viewable by anyone with access to the computer or the server's filesystem. When a string is provided, it is used as the authentication key for HMAC message authentication, preventing message packets from being accepted by that device if they fail authentication. Note, this is not encryption, data is still readable by anyone. What it does protect against is control messages or interference by devices without your authentication key.
-* `LOG_PATH` the path to the log file to use. This file will be created if not present, and will be 'recycled' if it runs out of disk space (cleared and started fresh).
-* `LOG_MODE` determines of log files should be `1` cleared on application start or `0` appended to.
+> The migration from legacy `config.lua` files to new `.settings` files is complete. At no point should you create a new `config.lua` file. If it is not present, then that means that application uses the new system and has a `configure` command available for the GUI-based configuration.
 
 ### Network Channels
 
@@ -148,53 +136,7 @@ Additional context on facility dynamic tank configuration can be found on that c
 
 ### Coordinator Configuration
 
-`NUM_UNITS` here is used to validate the number of displays before a supervisor connection has been established, which provides the final ruling on how many units there actually are. `SOUNDER_VOLUME` is used for `speaker.play()` for the alarm sounder, this defaults to `1.0`. If you want things to be extra loud or quite, feel free to change it here. `TIME_24_HOUR` allows you to selected 24-hour or 12-hour time for the coordinator's main clock display. Do note, there [is a bug](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues#user-experience) with 12-hour time formatting on older versions of CC: Tweaked.
-
-There is an optional field to disable the flow view monitor for legacy setups that do not have space for a new monitor. Setting `DISABLE_FLOW_VIEW` to true will disable this view and the requirement for having that additional monitor.
-
-```lua
-local config = {}
-
--- supervisor comms channel
-config.SVR_CHANNEL = 16240
--- coordinator comms channel
-config.CRD_CHANNEL = 16243
--- pocket comms channel
-config.PKT_CHANNEL = 16244
--- max trusted modem message distance (0 to disable check)
-config.TRUSTED_RANGE = 0
--- time in seconds (>= 2) before assuming a remote device is no longer active
-config.SV_TIMEOUT = 5
-config.API_TIMEOUT = 5
--- facility authentication key (do NOT use one of your passwords)
--- this enables verifying that messages are authentic
--- all devices on the same network must use the same key
--- config.AUTH_KEY = "SCADAfacility123"
-
--- expected number of reactor units, used only to require that number of unit monitors
-config.NUM_UNITS = 4
-
--- alarm sounder volume (0.0 to 3.0, 1.0 being standard max volume, this is the option given to to speaker.play())
--- note: alarm sine waves are at half saturation, so that multiple will be required to reach full scale
-config.SOUNDER_VOLUME = 1.0
-
--- true for 24 hour time on main view screen
-config.TIME_24_HOUR = true
-
--- disable flow view (for legacy layouts)
-config.DISABLE_FLOW_VIEW = false
-
--- log path
-config.LOG_PATH = "/log.txt"
--- log mode
---  0 = APPEND (adds to existing file on start)
---  1 = NEW (replaces existing file on start)
-config.LOG_MODE = 0
--- true to log verbose debug messages
-config.LOG_DEBUG = false
-
-return config
-```
+The coordinator uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the coordinator. It no longer uses a `coordinator/config.lua`, but the configurator supports importing one.
 
 ## Initial Startup
 
