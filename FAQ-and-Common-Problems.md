@@ -4,6 +4,10 @@
 
 It's not a mod, it's ComputerCraft Lua code. It needs at least Mekanism 1.10, which is first available on Minecraft 1.16.5. CC: Tweaked on 1.16.5 and later will work. Follow the setup guides on this Wiki or YouTube for what to do next.
 
+### What version of Minecraft do I need?
+
+Mekanism 10.1 came out for Minecraft 1.16.5, which has CC: Tweaked builds 1.97.0 through 1.101.3. I recommend using at least CC: Tweaked 1.101.3. Any Minecraft versions after 1.16.5 with any newer versions of those two mods will work!
+
 # Common Problems
 
 ### My computers won't connect to each other!
