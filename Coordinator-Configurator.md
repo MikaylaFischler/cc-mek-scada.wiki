@@ -60,7 +60,7 @@ This option is only available if `coordinator/config.lua` is found. Those settin
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cb9fc439-3012-4552-92b5-042776e6e48a">
 
-Afterwards you will see this prompt.
+Afterwards you will see this prompt. You may notice the `coord.settings` file is not previously mentioned here. It was [previously used](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Coordinator-Settings-File) to remember burn rate targets, limits, modes, waste configurations, etc that the user makes while using the system. This information is automatically brought into the new settings file `coordinator.settings`.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f9912dce-c1a1-4ef5-b595-a8f03d6848fc">
 
