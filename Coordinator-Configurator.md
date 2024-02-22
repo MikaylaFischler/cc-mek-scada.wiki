@@ -98,7 +98,7 @@ You have the option of loading reactor unit count and cooling configuration (num
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/aa929722-91ec-46e8-93ce-f4d2c4a5b7cf">
 
-When you connect, you'll see this if it succeeds. If there was a problem, there will be a message shown.
+When you connect, you'll see this if it succeeds. If there was a problem, there will be a message shown. Note that just like with general connection issues, it could fail if you are using ender modems rather than wireless modems, your network channels are wrong, trusted ranges are too short (if enabled), or the facility keys do not match (if set).
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/92b23655-c252-448f-b850-7a8720a06de2">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6ebc6554-ad42-4b0c-8189-da8709b71d40">
