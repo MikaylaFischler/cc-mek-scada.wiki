@@ -6,7 +6,7 @@ It's not a mod, it's ComputerCraft Lua code. It needs at least Mekanism 1.10, wh
 
 # Common Problems
 
-### My device won't connect!
+### My computers won't connect to each other!
 
 This is always caused by one of the following:
 1. Use of Wireless Modems rather than Ender Modems. Wireless Modems have limited range, so I always recommend using Ender Modems.
