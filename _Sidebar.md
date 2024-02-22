@@ -56,7 +56,7 @@
    1. [Mekanism API Notes](Mekanism-API-Notes)
    1. [Copying Installations via Disks](Copying-Installations-via-Disks)
 5. **Legacy**
-   1. [Coordinator Settings File](Coordinator-Config-File)
+   1. [`coord.settings` File](Legacy-Coordinator-Settings-File)
    1. [`config.lua` Files](Legacy-Config)
       1. [Reactor PLC `config.lua`](Reactor-PLC-Legacy-Config)
       1. [RTU Gateway `config.lua`](RTU-Gateway-Legacy-Config)
