@@ -9,9 +9,6 @@ General Tips:
 - When configuring the system, fields will be pre-filled with any valid existing configuration data
 - You will be shown a summary of settings before any are saved
 
-> This page is a work in progress. Some screenshots are for UNRELEASED FEATURES (temperature scale)
-
-
 ## Table of Contents
 
 1. [Main Menu](#main-menu)
@@ -22,6 +19,9 @@ General Tips:
    1. [Network Configuration](#network-configuration)
    1. [Facility Configuration](#facility-configuration)
    1. [Monitor Configuration](#monitor-configuration)
+      1. [Monitor Requirements](#monitor-requirements)
+      1. [Legacy Options](#legacy-options)
+      1. [Monitor Assignment](#monitor-assignment)
    1. [Coordinator UI Configuration](#coordinator-ui-configuration)
    1. [Logging Configuration](#logging-configuration)
    1. [Apply the Configuration](#apply-the-configuration)
@@ -127,7 +127,7 @@ For now there is one option if you click "Legacy Options" on the requirements sc
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a80646a6-516b-404a-8994-6964f3d9b8ea">
 
-#### Monitor Configuration Page
+#### Monitor Assignment
 
 On this page you will see a list of connected monitors, their current assignment (or 'Unused'), and their dimensions (width x height). This page will automatically update if you connect, disconnect, or resize monitors. Note that the "UNSET" buttons are only enabled once you have configured that particular monitor.
 
