@@ -1,5 +1,7 @@
 # Supervisory Computer
 
+Documentation for the setup/configurator of the Supervisor be found on the page for the GUI-based [Supervisor Configurator](Supervisor-Configurator) tool.
+
 ## Main Features
 
 * Open and closed loop controllers for automatic facility process control
