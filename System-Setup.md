@@ -80,7 +80,7 @@ This project has a whole lot of files, so the typical use of a single `wget` or 
 
 <img width="476" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f5eb23b2-78e0-4d73-9e19-0f65b48cf1f6">
 
-Note that the tag/branch should generally be left alone as `main` would provide the most up-to-date released code. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. `latest` is another likely use of this option, which will (sometimes, depending on when it's updated) provide newer code, usually with lest rigorous testing completed.
+Note that the tag/branch should generally be left alone as `main` would provide the most up-to-date released code. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Note that running development code is not recommended unless you are helping test something or are okay with the risks of running unreleased code (app crashes for example).
 
 <img width="476" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d24e166a-698f-438b-8cc3-67a7756c6ac4">
 <img width="479" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d32fdf4a-c0da-4f4a-a3d2-839fc1b59163">
