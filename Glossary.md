@@ -2,6 +2,11 @@ Here are some terms specific to this application in addition to general good-to-
 
 # Control Room Terms
 
+## Devices
+
+* **PLC**: [Programmable Logic Controller](https://en.wikipedia.org/wiki/Programmable_logic_controller). A device that not only reports data and controls outputs, but also can make decisions on its own.
+* **RTU**: [Remote Terminal Unit](https://en.wikipedia.org/wiki/Remote_terminal_unit). Provides monitoring to and basic output from a SCADA system, interfacing with various types of devices/controls.
+
 ## Abbreviations
 
 * **ACK**: Alarm ACKnowledge. This indicates you (the Operator) understand an alarm occured and would like to stop the audio tone(s).
