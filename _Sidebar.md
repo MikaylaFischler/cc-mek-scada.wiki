@@ -1,19 +1,6 @@
 [Homepage](https://github.com/MikaylaFischler/cc-mek-scada/wiki)
 
-1. **Computer Applications**
-   1. [Reactor PLC](Reactor-PLC)
-   1. [RTU Gateway](RTU-Gateway)
-   1. [Supervisory Computer](Supervisor)
-   1. [Coordinator Computer](Coordinator)
-   1. [Pocket](Pocket)
-2. **Notable System Components**
-   1. [Threaded Reactor PLC & RTU Gateway](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
-   1. [Project File Layout/Overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Project-Files)
-   1. [PPM - Protected Peripherals Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM)
-   1. [RSIO - Redstone I/O](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RSIO)
-   1. Utility Classes
-   1. [Networking](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking)
-3. **User Manual**
+1. **User Manual**
    1. [System Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup)
       1. [Device Layout](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#device-layout)
          1. [Coordinator Displays](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#coordinator-displays)
@@ -47,6 +34,19 @@
    1. [Operating Procedure](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Operating-Procedure)
    1. [Status Messages](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Status-Messages)
    1. [Glossary](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary)
+2. **Computer Applications**
+   1. [Reactor PLC](Reactor-PLC)
+   1. [RTU Gateway](RTU-Gateway)
+   1. [Supervisory Computer](Supervisor)
+   1. [Coordinator Computer](Coordinator)
+   1. [Pocket](Pocket)
+3. **Notable System Components**
+   1. [Threaded Reactor PLC & RTU Gateway](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
+   1. [Project File Layout/Overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Project-Files)
+   1. [PPM - Protected Peripherals Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM)
+   1. [RSIO - Redstone I/O](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RSIO)
+   1. Utility Classes
+   1. [Networking](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking)
 4. **Notes**
    1. [Known Issues](Known-Issues)
    1. [Process Closed Loop Controller](Process-Control-Closed-Loop-Controller)
