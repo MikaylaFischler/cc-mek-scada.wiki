@@ -17,6 +17,7 @@
    1. [System Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup)
       1. [Device Layout](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#device-layout)
          1. [Coordinator Displays](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#coordinator-displays)
+      1. [Connecting to Mekanism Machines](System-Setup#connecting-to-mekanism-machines)
       1. [Application Installation](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#application-installation)
          1. [Space Requirements](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#space-requirements)
          1. [Installation](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Setup#installation)
