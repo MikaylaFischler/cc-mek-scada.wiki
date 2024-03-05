@@ -12,7 +12,7 @@ Here are some terms specific to this application in addition to general good-to-
 ## Abbreviations
 
 * **ACK**: Alarm ACKnowledge. This indicates you (the Operator) understand an alarm occured and would like to stop the audio tone(s).
-* [**PPM**](wiki/PPM): Protected Peripheral Manager. This is an abstraction layer created specifically for this project that prevents peripheral calls from crashing applications.
+* [**PPM**](PPM): Protected Peripheral Manager. This is an abstraction layer created specifically for this project that prevents peripheral calls from crashing applications.
 * **RCP**: Reactor Coolant Pump. This is one of those things that is for real-world terminology with water-cooled reactors, here it just relates to the reactor coolant flow.
 * **RCS**: Reactor Coolant System. This encompasses the whole cooling loop (reactor coolant levels, boilers, and turbines).
 * **RPS**: [Reactor Protection System](https://en.wikipedia.org/wiki/Reactor_protection_system). This is the primary purpose of the Reactor PLC that monitors and protects the reactor from dangerous scenarios.
