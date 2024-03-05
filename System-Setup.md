@@ -15,7 +15,7 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
       1. [Monitor Sizing](#monitor-sizing)
          1. [Main Monitor](#main-monitor)
          1. [Flow Monitor](#flow-monitor)
-1. [Connecting to Mekanism Machines](#conencting-to-mekanism-machines)
+1. [Connecting to Mekanism Machines](#connecting-to-mekanism-machines)
 1. [Application Installation](#application-installation)
    1. [Storage Requirements](#storage-requirements)
    1. [Installation](#installation)
