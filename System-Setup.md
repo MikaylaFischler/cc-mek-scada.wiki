@@ -15,6 +15,7 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
       1. [Monitor Sizing](#monitor-sizing)
          1. [Main Monitor](#main-monitor)
          1. [Flow Monitor](#flow-monitor)
+1. [Connecting to Mekanism Machines](#conencting-to-mekanism-machines)
 1. [Application Installation](#application-installation)
    1. [Storage Requirements](#storage-requirements)
    1. [Installation](#installation)
@@ -37,12 +38,6 @@ It is **HIGHLY** encouraged that you use an ender modem rather than a standard w
 A facility setup would have one supervisor computer, one coordinator computer, one reactor PLC computer per reactor, and one or more RTUs connected to the various other machines (turbines, boilers, dynamic tanks, etc).
 
 > There can only be one supervisor and one coordinator per system. There can only be one reactor PLC per reactor. One RTU can be connected to multiple devices, such as all your turbines and boilers regardless of which reactor they are connected to, since the RTU configuration defines the actual assignments. Overloading one RTU with 10+ devices may cause it to run slower, so in that case you may want to use more than one. For further details and recommendations, see the [RTU Gateway](RTU-Gateway) page.
-
-To connect Mekanism machines to PLCs and RTUs, you can put a computer directly in contact with it or use ComputerCraft wired modems.
-
-> When connecting devices via wired modems, make sure that the network cables don't combine different computer's peripherals, e.g. don't have a single network cable connecting multiple devices to multiple RTUs. Each RTU/PLC should only connect to the devices it uses. This won't cause software issues, but it will cause your configuration to be more confusing.
-
-**When connecting to Mekanism machines, if the multiblock you are interacting with has a Logic Adapter (e.g. Fission Reactor Logic Adapater), you need to connect to that. Otherwise, connect to a Port (e.g. Induction Port, SPS Port) or a Valve (e.g. Boiler Valve, Turbine Valve, Dynamic Tank Valve).** If it isn't a multiblock, you can just put the modem/computer next to the device on most sides, just not on top of a Solar Neutron Activator, as it will prevent it from getting sunlight.
 
 ### Coordinator Displays
 
@@ -78,6 +73,14 @@ Terminology:
 | 4 | 1 - 2 units supported |
 | 5 | 1 - 3 units supported |
 | 6 | 1 - 4 units supported |
+
+## Connecting to Mekanism Machines
+
+To connect Mekanism machines to PLCs and RTUs, you can put a computer directly in contact with it or use ComputerCraft wired modems.
+
+> When connecting devices via wired modems, make sure that the network cables don't combine different computer's peripherals, e.g. don't have a single network cable connecting multiple devices to multiple RTUs. Each RTU/PLC should only connect to the devices it uses. This won't cause software issues, but it will cause your configuration to be more confusing.
+
+**When connecting to Mekanism machines, if the multiblock you are interacting with has a Logic Adapter (e.g. Fission Reactor Logic Adapater), you need to connect to that. Otherwise, connect to a Port (e.g. Induction Port, SPS Port) or a Valve (e.g. Boiler Valve, Turbine Valve, Dynamic Tank Valve).** If it isn't a multiblock, you can just put the modem/computer next to the device on most sides, just not on top of a Solar Neutron Activator, as it will prevent it from getting sunlight.
 
 ## Application Installation
 
