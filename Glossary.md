@@ -2,6 +2,8 @@ Here are some terms specific to this application in addition to general good-to-
 
 # Control Room Terms
 
+**SCADA**: [Supervisory Control and Data Acquisition](https://en.wikipedia.org/wiki/SCADA).
+
 ## Devices
 
 * **PLC**: [Programmable Logic Controller](https://en.wikipedia.org/wiki/Programmable_logic_controller). A device that not only reports data and controls outputs, but also can make decisions on its own.
