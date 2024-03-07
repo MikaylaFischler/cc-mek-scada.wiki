@@ -10,8 +10,10 @@ The valve positions are shown below. Redstone valve outputs are active low, mean
 
 ### Valve Commands
 
-These are the actions performed by the system based on the intended waste routing mode.
+These are the valve states set by the system per each waste product mode.
 
-* Plutonium: open `WASTE_PU`, close `WASTE_PO`, close `WASTE_POPL`, close `WASTE_AM`
-* Polonium: close `WASTE_PU`, open `WASTE_PO`, open `WASTE_POPL`, close `WASTE_AM`
-* Anti-Matter: close `WASTE_PU`, open `WASTE_PO`, close `WASTE_POPL`, open `WASTE_AM`
+| Product | `WASTE_PU` | `WASTE_PO` | `WASTE_POPL` | `WASTE_AM` |
+| --- | --- | --- | --- | --- |
+| Plutonium | OPEN | CLOSED | CLOSED | CLOSED |
+| Polonium | CLOSED | OPEN | OPEN | CLOSED |
+| Anti-Matter | CLOSED | OPEN | CLOSED | OPEN |
