@@ -8,6 +8,11 @@ The redstone outputs used for waste routing are as follows: `WASTE_PU` (waste pl
 
 ### Valve Requirements
 
+- If you have plutonium pellet production, you always need a `WASTE_PU` valve
+- Additionally, if you have polonium pellet production and...
+   - ...don't have antimatter production, you need `WASTE_PO`
+   - ...do have antimatter production, you need `WASTE_PO`, `WASTE_POPL`, and `WASTE_AM`
+
 ### Valve Setup
 
 The valve positions are shown below. Redstone valve outputs are active low, meaning that they apply a redstone signal when the valve is supposed to be closed. Redstone sensitive Mekanism pipes allow flow when no redstone signal is applied, so this "active low" state means it allows flow when the RTU outputs no redstone signal. Position the redstone outputs in the locations of the diagonal labelled lines shown below in order to correctly route waste. For setups missing certain parts of the production, valves can be omitted.
