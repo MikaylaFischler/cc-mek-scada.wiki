@@ -25,6 +25,7 @@
    1. [Redstone Waste Setup Guide](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Waste-Setup)
    1. [TL;DR Quickstart](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart)
    1. [FAQ and Common Problems](FAQ-and-Common-Problems)
+   1. [Colorblind Accessibility](Color-Accessibility)
    1. [Annunciator Panels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
    1. [Alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms)
    1. [System Views](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views)
