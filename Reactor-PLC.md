@@ -23,6 +23,8 @@ Documentation for the setup/configurator of Reactor PLC's can be found on the pa
 
 ## Front Panel
 
+> The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
+
 ![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0bfc6e13-a059-4497-956e-fc93d7b3c3bf)
 
 The front panel of the PLC should provide all the information you need to see what it's up to. This front panel is designed to look industrial, not a beautiful modern display screen. It uses "LEDs" to indicate states, and is color themed to look like an industrial automation device.
