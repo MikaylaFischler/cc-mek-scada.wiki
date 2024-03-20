@@ -18,8 +18,14 @@ If you have a colorblindness and are having trouble with something specific, let
 
 Three colorblind modes are made available to select that modify the color palette used for green, yellow, and red. Note: green always becomes a shade of blue. On the Coordinator displays, not all colors are shifted. Greens are still present, but are not used in indicator lights.
 
-###
+### Deuteranopia
 
-### 
+This mode is designed for those with no green cones or reduced sensitivity to greens; Deuternaopia and Deuteranomaly.
+
+### Protanopia
+
+This mode is designed for those with no red cones or reduced sensitivity to reds; Protanopia and Protanomaly.
 
 ### Tritanopia
+
+This mode is designed for those with no blue cones or reduced sensitivity to blues; Tritanopia and Tritanomaly.
