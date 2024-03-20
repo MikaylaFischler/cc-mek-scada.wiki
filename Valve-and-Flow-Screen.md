@@ -1,5 +1,7 @@
 # Coolant and Waste Valve and Flow Screen
 
+> The indicator lights in this project make extensive use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
+
 1. [Valve Brief](#valve-brief)
 2. [Coolant System](#coolant-system)
    1. [Cooling Loop](#cooling-loop)
