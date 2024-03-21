@@ -69,7 +69,7 @@
 * **Coolant Level Low Low**: [yellow] Cooled coolant (water or sodium) level is below 10%
 * **PPM Fault**: [yellow, 2Hz] A ComputerCraft peripheral problem has occurred, reactor SCRAM may not be possible
 * **Connection Timeout**: [yellow, 2Hz] The supervisor took too long to respond to the PLC
-* **System Failure**: [orange, 2Hz] The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
+* **System Failure**: [red, 2Hz] The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
 
 ### RCS Panel
 
