@@ -9,6 +9,7 @@
    1. [Disconnected](#disconnected)
    1. [Un-alarmed/Un-tripped Operation](#un-alarmedun-tripped-operation)
    1. [RPS Trips](#rps-trips)
+   1. [Alarm Messages](#alarm-messages)
 
 
 ## Facility Process Control Statuses
