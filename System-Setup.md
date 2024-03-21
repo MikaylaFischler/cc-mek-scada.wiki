@@ -47,7 +47,7 @@ A facility setup would have one supervisor computer, one coordinator computer, o
 2. The flow monitor display that also must be 8 blocks wide. Height also depends on the number of units configured, ranging from 3 to 6 blocks  (see below table). In the beta, this can be disabled in the config to support legacy setups.
 3. Each unit will additionally require its own unit monitor, which is always a square 4 blocks by 4 blocks.
 
-If one or more displays are not assigned to a unit, main, or flow display, an interactive prompt will appear in the terminal to assign the displays. You will only be able to assign displays not already assigned to other units/the main monitor. If you wish to change or unassign these, you can edit the `/coord.settings` [file](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Config-File).
+If one or more displays are not assigned to a unit, main, or flow display, the [Coordinator configurator](Coordinator-Configurator) will be launched. This will also occur if the monitors are missing or are incorrectly sized. You can launch the Coordinator configurator at any time by running `configure` on a Coordinator.
 
 #### Monitor Sizing
 
