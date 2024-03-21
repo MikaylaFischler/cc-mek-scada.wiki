@@ -6,8 +6,22 @@ Much of the operation is intended to be straight-forward, but this is where you 
 
 1. [Mode Selection](#mode-selection)
    1. [Automatic Mode Control](#automatic-mode-control)
-
-...
+      1. [Example of Burn Rate Allocation](#example-of-burn-rate-allocation)
+      1. [Automatic Mode Unit Indicators](#automatic-mode-unit-indicators)
+1. [Alarm Panel](#alarm-panel)
+1. ["Hazard" Button Controls](#hazard-button-controls)
+1. [Manual Operation](#manual-operation)
+   1. [Setting the Burn Rate](#setting-the-burn-rate)
+   1. [Starting and Stopping the Reactor](#starting-and-stopping-the-reactor)
+1. [Automatic Process Control Operation](#automatic-process-control-operation)
+   1. [Monitored Max Burn](#monitored-max-burn)
+   1. [Combined Burn Rate](#combined-burn-rate)
+   1. [Charge Level](#charge-level)
+   1. [Generation Rate](#generation-rate)
+   1. [Automatic Safety Checks](#automatic-safety-checks)
+      1. [Facility Safety Checks](#facility-safety-checks)
+      1. [Unit Safety Checks](#unit-safety-checks)
+      1. [Emergency Coolant Control](#emergency-coolant-control)
 
 ## Mode Selection
 
