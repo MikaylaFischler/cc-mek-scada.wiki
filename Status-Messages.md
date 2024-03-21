@@ -1,5 +1,12 @@
 # Status Message Details
 
+## Table of Contents
+
+1. [Facility Process Control Statuses](#facility-process-control-statuses)
+   1. [Process Control Mode Active States](#process-control-mode-active-states)
+   1. [Automatic SCRAM](#automatic-scram)
+
+
 ## Facility Process Control Statuses
 
 > "UNKNOWN", "awaiting data..."
