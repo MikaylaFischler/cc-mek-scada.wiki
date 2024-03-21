@@ -1,5 +1,7 @@
 # Status Message Details
 
+Below is a list of all the different status messages that can be shown on the Coordinator's Main Display and the Unit Displays.
+
 ## Table of Contents
 
 1. [Facility Process Control Statuses](#facility-process-control-statuses)
