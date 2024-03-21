@@ -93,7 +93,7 @@ A speaker is used to play auditory alarms to accompany the alarm lights. For the
 ### Tones
 
 * `T_340Hz_Int_2Hz` → 340Hz @ 2Hz Intermittent
-* `T_544Hz_440Hz_Alt` → 544Hz 100mS / 440Hz 400mS Alternating
+* `T_544Hz_440Hz_Alt` → 544Hz 100ms / 440Hz 400ms Alternating
 * `T_660Hz_Int_125ms` → 660Hz @ 125ms On 125ms Off
 * `T_745Hz_Int_1Hz` → 745Hz @ 1Hz Intermittent
 * `T_800Hz_Int` → 800Hz @ 0.25s On 1.75s Off
@@ -107,10 +107,10 @@ A speaker is used to play auditory alarms to accompany the alarm lights. For the
 * `Containment Radiation` → 800/1000Hz @ 0.25s Alternating
 * `Critical Damage` → 660Hz @ 125ms On 125ms Off
 * `Reactor Lost` → 340Hz @ 2Hz Intermittent
-* `Reactor Damage` → 544Hz 100mS / 440Hz 400mS Alternating
-* `Reactor Over Temp` → 544Hz 100mS / 440Hz 400mS Alternating
+* `Reactor Damage` → 544Hz 100ms / 440Hz 400ms Alternating
+* `Reactor Over Temp` → 544Hz 100ms / 440Hz 400ms Alternating
 * `Reactor High Temp` → 800Hz @ 0.25s On 1.75s Off
-* `Reactor Waste Leak` → 544Hz 100mS / 440Hz 400mS Alternating
+* `Reactor Waste Leak` → 544Hz 100ms / 440Hz 400ms Alternating
 * `Reactor High Waste` → 800Hz @ 0.25s On 1.75s Off
 * `RPS Transient` → 1KHz 1s on, 1s off Intermittent
 * `RCS High Waste` → 800Hz @ 0.25s On 1.75s Off
