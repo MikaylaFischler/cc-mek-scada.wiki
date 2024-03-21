@@ -5,6 +5,10 @@
 1. [Facility Process Control Statuses](#facility-process-control-statuses)
    1. [Process Control Mode Active States](#process-control-mode-active-states)
    1. [Automatic SCRAM](#automatic-scram)
+1. [Unit Statuses](#unit-statuses)
+   1. [Disconnected](#disconnected)
+   1. [Un-alarmed/Un-tripped Operation](#unalarmed-untripped-operation)
+   1. [RPS Trips](#rps-trips)
 
 
 ## Facility Process Control Statuses
