@@ -9,7 +9,9 @@
    1. [Main Panel](#main-panel)
    1. [RPS Panel](#rps-panel)
    1. [RCS Panel](#rcs-panel)
-      1. [Machine-Specific Checks](#machine---specific-checkcs)
+      1. [Machine-Specific Checks](#machine-specific-checkcs)
+         1. [Generator Trip](#generator-trip)
+         1. [Turbine Trip](#turbine-trip)
 
 ## Facility Annunciator Panel
 <img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e2091f54-4a71-4fc9-84fa-c8a20a16fc76">
