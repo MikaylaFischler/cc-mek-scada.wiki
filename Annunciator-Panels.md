@@ -2,6 +2,15 @@
 
 > The annunciator panels in this project make extensive use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Any [green] listed below will be blue in any colorblind mode.
 
+## Table of Contents
+
+1. [Facility Annunciator Panel](#facility-annunciator-panel)
+1. [Unit Annunciator Panels](#unit-annunciator-panels)
+   1. [Main Panel](#main-panel)
+   1. [RPS Panel](#rps-panel)
+   1. [RCS Panel](#rcs-panel)
+      1. [Machine-Specific Checks](#machine---specific-checkcs)
+
 ## Facility Annunciator Panel
 <img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e2091f54-4a71-4fc9-84fa-c8a20a16fc76">
 
@@ -23,6 +32,7 @@
 ## Unit Annunciator Panels
 
 ### Main Panel
+
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/2926271/221377084-0fa9f085-3594-4f58-841d-818969225d90.png">
 <img width="406" alt="image" src="https://user-images.githubusercontent.com/2926271/221377096-5af8a181-22e8-4792-9819-929703e86968.png">
 
@@ -45,6 +55,7 @@
 * **Startup Rate High**: [yellow] System computes this burn rate requires that extra coolant is buffered in pipes in order to not overheat (see the page on this for more information)
 
 ### RPS Panel
+
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/2926271/222939947-46f0b060-a632-4d1a-a429-725552ac1c97.png">
 
 * **RPS Trip**: [red, 4Hz] Reactor Protection System has tripped, see below items for the cause (or Manual/Auto trip on main panel)
@@ -74,6 +85,7 @@ The RCS panel spaces indicators out differently depending on the number of boile
 * **Max Water Return Feed**: [yellow] The turbines are condensing the max rate of water that they can per the build
 
 #### Machine-Specific Checks
+
 These are "tagged" by IDs to their right, such as B1 being Boiler #1, T2 being Turbine #2 (as configured on the RTU, not arbitrary)
 * **Water Level Low**: [red] Boiler water level < 40%
 * **Heating Rate Low**: [yellow] Boiler heating rate insufficient to reach boiling temperatures
