@@ -27,6 +27,7 @@ Timely alarms should be looked at (they _are_ alarms of course), but as their na
 #### `RCS Transient` Conditions
 
 An RCS transient is caused by any of the following per the [Annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels)
+
 * Reactor coolant level low
 * Boiler water level low
 * Turbine over speed
@@ -41,18 +42,21 @@ An RCS transient is caused by any of the following per the [Annunciator](https:/
 ### `URGENT` Alarms
 
 Urgent alarms demand operator attention, but are not immediate threats unless ignored.
+
 * `Reactor Over Temp`: Reactor is over-temperature (≥1200K) and is now starting to take damage, but will not meltdown until ≥100% damage. A timer will be shown on the status to estimate how much time until 100% damage is reached.
 * `Reactor High Waste`: Reactor waste has exceeded 85% full. At 100%, excess waste will vent and release significant amounts of radiation.
 
 ### `EMERGENCY` Alarms
 
 Emergency alarms represent a safety threat and may warrant evacuation after a facility SCRAM due to threat of a meltdown and/or radiation leaks.
+
 * `Reactor Damage`: The reactor containment is taking damage, and a meltdown will occur at some point at or after 100% damage.
 * `Reactor Waste Leak`: The reactor waste tank is full and radiation is now leaking.
 
 ### `CRITICAL` Alarms
 
 Remaining in the facility (if near the reactors) is very much not recommended at this point. Evacuation is encouraged.
+
 * `Containment Breach`: The reactor melted down (guessed by reactor not being formed, not being connected, and having previously been >90% damage).
 * `Containment Radiation`: Radiation has been detected at the unit radiation monitor (if configured).
 * `Critical Damage`: The reactor has met or exceeded critical levels of damage and may meltdown at any point.
@@ -114,17 +118,20 @@ A speaker is used to play auditory alarms to accompany the alarm lights. For the
 
 ### Preemption
 
+A concept of preemption is used to avoid playing too many alarms at once. In addition to that distorting the audio, certain alarms in combination are very uncomfortable to listen to, beyond what one usually would expect from an alarm. Preemption here ensures higher priority tones are always played and conflicting tones are disabled.
+
 * `Containment Breach` takes priority and will play instead of any other alarms.
-* otherwise
+* Otherwise:
   * `Critical Damage`
-  * `RPS Transient` (and disable T_340Hz_Int_2Hz)
-  * if not critical damage:
+  * `RPS Transient` (which will disable T_340Hz_Int_2Hz)
+  * If not critical damage:
      1. `Reactor Damage` or `Reactor Over Temp` or `Reactor Waste Leak`
      2. `Turbine Trip`
      3. `Reactor Lost`
      4. `Reactor High Temp` or `Reactor High Waste` or `RCS Transient`
   
-`Containment Radiation` will always play in synchrony with any other alarms, including `Containment Breach`. In order to avoid bad audio combinations:
+`Containment Radiation` will always play in synchrony with any other alarms, including `Containment Breach`. In order to avoid painful audio combinations it will:
+
 * Disable `RPS Transient` alarm if active due to conflict
 * Re-enable `Reactor Lost` alarm due to no longer conflicting with `RPS Transient` (if alarm is active)
 * Also disable T_745Hz_Int_1Hz, T_800Hz_Int, T_1000Hz_Int
