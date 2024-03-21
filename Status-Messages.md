@@ -7,7 +7,7 @@
    1. [Automatic SCRAM](#automatic-scram)
 1. [Unit Statuses](#unit-statuses)
    1. [Disconnected](#disconnected)
-   1. [Un-alarmed/Un-tripped Operation](#unalarmed-untripped-operation)
+   1. [Un-alarmed/Un-tripped Operation](#un-alarmedun-tripped-operation)
    1. [RPS Trips](#rps-trips)
 
 
