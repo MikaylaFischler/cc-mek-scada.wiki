@@ -2,6 +2,8 @@
 
 > The indicator lights in this project make extensive use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
+## Table of Contents
+
 1. [Valve Brief](#valve-brief)
 2. [Coolant System](#coolant-system)
    1. [Cooling Loop](#cooling-loop)
@@ -16,6 +18,8 @@
    3. [SPS](#supercritical-phase-shifter)
       1. [SPS Status Tags](#sps-status-tags)
    4. [Waste Processing Sums](#waste-processing-sums)
+
+## Examples
 
 ### 2 Units With Dynamic Tanks
 
