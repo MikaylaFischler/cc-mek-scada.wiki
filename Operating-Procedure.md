@@ -1,6 +1,6 @@
 # System Operation
 
-Much of the operation is intended to be straight-forward, but this is where you can find the details of how to use the system.
+Much of the operation is intended to be straight-forward, but this is where you can find the details of how to use the system. Just because I intended it to be straight-forward doesn't mean it is.
 
 ## Table of Contents
 
