@@ -9,7 +9,7 @@
    1. [Main Panel](#main-panel)
    1. [RPS Panel](#rps-panel)
    1. [RCS Panel](#rcs-panel)
-      1. [Machine-Specific Checks](#machine-specific-checkcs)
+      1. [Machine-Specific Checks](#machine-specific-checks)
          1. [Generator Trip](#generator-trip)
          1. [Turbine Trip](#turbine-trip)
 
