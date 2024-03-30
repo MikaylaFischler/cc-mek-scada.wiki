@@ -170,6 +170,17 @@ See [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Color-Acces
 - `Standard + Black`: Same as `Standard`, except indicators have black backgrounds\*.
 - `Blue + Black`: Same as `Blue for 'Good'`, except indicators have black backgrounds\*.
 
+#### Jump to Color Options
+
+If you jump to the color options from the main page, you will be able to apply the settings right away afterwards.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/95451e9f-3a6b-40b3-9a53-4961f61b86d7">
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e89deb6e-7975-4b1e-bb1a-66ebb08da212">
+
+If that fails, instead you will see the following:
+
+
 ### Apply the Configuration
 
 Lastly, you will see an overview of all the configurations that are going to be applied. Auth keys are hidden in this view until you use the unhide button (this does not affect how they are stored).
