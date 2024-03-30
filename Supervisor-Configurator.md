@@ -21,22 +21,25 @@ General Tips:
          1. [All Tank Modes](#all-tank-modes)
    1. [Network Configuration](#network-configuration)
    1. [Logging Configuration](#logging-configuration)
+   1. [Color Options](#color-options)
+      1. [Color Accessibility](#color-accessibility)
+         1. [Color Modes](#color-modes)
    1. [Apply the Configuration](#apply-the-configuration)
 
 ## Main Menu
 
-Below are two examples of the main menu. If the configurator is started by the supervisor app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option will be enabled (unlike in the first example).
+Below are two examples of the main menu. If the configurator is started by the supervisor app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option and color options button will be enabled (unlike in the first example).
 
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3196a5dc-ec4c-4db5-94c3-ba7e2e04f0c8">
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7d1c829e-603a-4b79-9430-d31d5f67a8f5">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4adbdabf-46a1-48b4-ab9b-194e1c9732d7">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bc301a8f-0307-4091-b7a3-4ea41f9a252c">
 
 ## Change Log
 
 There is an embedded configuration file change log that will show what fields have been changed, added, or removed. This will help you figure out why a previously valid configuration may no longer be valid.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a8acb44f-7fd8-4a0f-be48-489cdc710a99">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cd4dc8b2-280e-451b-aed0-8f90a12ce88e">
 
 ## View Configuration
 
@@ -143,6 +146,29 @@ Before reaching the summary page, you will configure logging. This is likely to 
 - Debug messages are only really valuable for finding bugs of course, so if you have a problem and can send more detailed logs by reproducing the problem with debug messages enabled, that's ideal. If you are out to break the program, you might as well enable debug messages before you attempt to do so so the logs are already there. Do be aware this results in significantly larger log files, which may cause them to be recycled (cleared and restarted) more often if there are space problems.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4d57ea0b-5c3d-4bba-9c3e-e4a407831c27">
+
+### Color Options
+
+With color options, you can customize themes and color accessibility options. The supervisor has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f9bfe820-db16-470c-be20-a3d074080627">
+
+#### Color Accessibility
+
+Clicking "Accessibility" will bring up the color accessibility options. Here you will find a set of color modes intended to help with different types of colorblindness, plus options to change indicators to be black when off or change greens to be blues. The three colorblindness modes always set indicators to be black when off and green indicators to be blue, in addition to shifting the other colors used for indicators. For all modes, a preview of what the indicators will look like is shown. Note that exact colors vary by the theme you have selected since contrast needs to be maintained.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8a4608a9-0982-4d41-87bd-0a8db1dc4492">
+
+See [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Color-Accessibility) for details on colorblindness modes.
+
+##### Color Modes
+- `Standard`: Standard green/yellow/red shades with gray backgrounds.
+- `Deuteranopia`: Colorblindness mode targeted for Deuteranopia that uses modified blue/yellow/red shades with black backgrounds. This has the same blue shade as Protanopia, but red and yellow are different.
+- `Protanopia`: Colorblindness mode targeted for Protanopia that uses modified blue/yellow/red shades with black backgrounds. This has the same blue shade as Deuteranopia, but red and yellow are different.
+- `Tritanopia`: Colorblindness mode targeted for Tritanopia that uses modified blue/yellow/red shades with black backgrounds.
+- `Blue for 'Good'`: Swaps blue in place of green in indicators. Uses standard shades for yellow and red, and maintains gray backgrounds.
+- `Standard + Black`: Same as `Standard`, except indicators have black backgrounds\*.
+- `Blue + Black`: Same as `Blue for 'Good'`, except indicators have black backgrounds\*.
 
 ### Apply the Configuration
 
