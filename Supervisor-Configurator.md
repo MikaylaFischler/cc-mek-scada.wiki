@@ -176,10 +176,13 @@ If you jump to the color options from the main page, you will be able to apply t
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/95451e9f-3a6b-40b3-9a53-4961f61b86d7">
 
+Once you apply, you will see this screen.
+
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e89deb6e-7975-4b1e-bb1a-66ebb08da212">
 
-If that fails, instead you will see the following:
+Or this one if there was somehow a problem saving the settings.
 
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8dd610b2-cce1-4735-a67f-43a557241f5f">
 
 ### Apply the Configuration
 
