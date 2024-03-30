@@ -31,24 +31,24 @@ General Tips:
 
 ## Main Menu
 
-Below are two examples of the main menu. If the configurator is started by the coordinator app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option will be enabled (unlike in the first example).
+Below are two examples of the main menu. If the configurator is started by the coordinator app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option and color options button will be enabled (unlike in the first example).
 
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1890f5f9-3a93-494a-a63b-61dd142f1a83">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/dc596c70-614d-422e-95bf-1235e551981d">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/32210127-91fd-4438-b46b-98f4091e7d10">
 
 You can jump directly to the color options using the Color Options button.
 
 The coordinator app can also detect some monitor misconfigurations. If it does, it will launch the configurator and include a message within the red text, like below.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/daec4693-ee48-4b64-b800-c27f1aab6363">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3085c072-444f-42ae-8485-b5c6e71805ba">
 
 ## Change Log
 
 There is an embedded configuration file change log that will show what fields have been changed, added, or removed. This will help you figure out why a previously valid configuration may no longer be valid.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a58a6e53-481d-4e5e-a3b2-d248f5933369">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/dd572fa9-d16c-46e3-8326-165a6be6aa56">
 
 ## View Configuration
 
