@@ -27,6 +27,7 @@ General Tips:
    1. [Color Options](#color-options)
       1. [Color Accessibility](#color-accessibility)
          1. [Color Modes](#color-modes)
+      1. [Jump to Color Options](#jump-to-color-options)
    1. [Apply the Configuration](#apply-the-configuration)
 
 ## Main Menu
@@ -210,6 +211,20 @@ See [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Color-Acces
 - `Blue + Black`: Same as `Blue for 'Good'`, except indicators have black backgrounds\*.
 
 \* \- Indicator background is black, except when the background the indicator is on is black.
+
+#### Jump to Color Options
+
+If you jump to the color options from the main page, you will be able to apply the settings right away afterwards.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bef7a143-ea1b-4020-ab95-bb856704de1a">
+
+Once you apply, you will see this screen.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1e963ebf-8682-41e8-8a68-67281d26782b">
+
+Or this one if there was somehow a problem saving the settings.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4c979a2c-b8da-4065-8ab2-da9af9d9dbf1">
 
 ### Apply the Configuration
 
