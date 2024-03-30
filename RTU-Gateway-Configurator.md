@@ -20,6 +20,10 @@ General Tips:
    1. [RTU Gateway Configuration Options](#rtu-gateway-configuration-options)
    1. [Network Configuration](#network-configuration)
    1. [Logging Configuration](#logging-configuration)
+   1. [Color Options](#color-options)
+      1. [Color Accessibility](#color-accessibility)
+         1. [Color Modes](#color-modes)
+      1. [Jump to Color Options](#jump-to-color-options)
    1. [Apply the Configuration](#apply-the-configuration)
 1. [Peripheral Connections](#peripheral-connections)
 1. [Redstone Connections](#redstone-connections)
@@ -27,19 +31,18 @@ General Tips:
 
 ## Main Menu
 
-Below are two examples of the main menu. If the configurator is started by the RTU gateway app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option will be enabled (unlike in the first example).
+Below are two examples of the main menu. If the configurator is started by the RTU gateway app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view gateway configuration, peripheral connections, redstone connections, and color options buttons will be enabled (unlike in the first example).
 
 If a legacy config.lua file is present, the import option will be shown as seen below.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a9296638-ab5a-414c-9e89-a31a7de680bb">
-
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/68277eb2-869e-4989-9049-0d9ca27f67df">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/84f42b01-dac9-4c63-a6b4-1db1421fb577">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2459c556-7140-4cf8-91f9-d91c55efcaef">
 
 ## Change Log
 
 There is an embedded configuration file change log that will show what fields have been changed, added, or removed. This will help you figure out why a previously valid configuration may no longer be valid.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8e24882e-c15b-41bd-9129-b3b33a6a41ad">
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0be33d56-b7dc-48d2-9e71-6f1d7bb76411">
 
 ## View Gateway Configuration
 
@@ -118,6 +121,45 @@ Before reaching the summary page, you will configure logging. This is likely to 
 - Debug messages are only really valuable for finding bugs of course, so if you have a problem and can send more detailed logs by reproducing the problem with debug messages enabled, that's ideal. If you are out to break the program, you might as well enable debug messages before you attempt to do so so the logs are already there. Do be aware this results in significantly larger log files, which may cause them to be recycled (cleared and restarted) more often if there are space problems.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/819d755c-e4a4-41ba-9901-921e28fc5660">
+
+### Color Options
+
+With color options, you can customize themes and color accessibility options. The RTU gateway has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a23420d4-5882-4cbf-94a3-8be746262cf1">
+
+#### Color Accessibility
+
+Clicking "Accessibility" will bring up the color accessibility options. Here you will find a set of color modes intended to help with different types of colorblindness, plus options to change indicators to be black when off or change greens to be blues. The three colorblindness modes always set indicators to be black when off and green indicators to be blue, in addition to shifting the other colors used for indicators. For all modes, a preview of what the indicators will look like is shown. Note that exact colors vary by the theme you have selected since contrast needs to be maintained.
+
+Non-standard color modes split up the NETWORK light on the front panel for clarity.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e17b9b55-e073-418b-a67f-9bf0233c09d0">
+
+See [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Color-Accessibility) for details on colorblindness modes.
+
+##### Color Modes
+- `Standard`: Standard green/yellow/red shades with color tinted backgrounds.
+- `Deuteranopia`: Colorblindness mode targeted for Deuteranopia that uses modified blue/yellow/red shades with black backgrounds. This has the same blue shade as Protanopia, but red and yellow are different.
+- `Protanopia`: Colorblindness mode targeted for Protanopia that uses modified blue/yellow/red shades with black backgrounds. This has the same blue shade as Deuteranopia, but red and yellow are different.
+- `Tritanopia`: Colorblindness mode targeted for Tritanopia that uses modified blue/yellow/red shades with black backgrounds.
+- `Blue for 'Good'`: Swaps blue in place of green in indicators. Uses standard shades for yellow and red, and maintains color tinted backgrounds.
+- `Standard + Black`: Same as `Standard`, except indicators have black backgrounds.
+- `Blue + Black`: Same as `Blue for 'Good'`, except indicators have black backgrounds.
+
+#### Jump to Color Options
+
+If you jump to the color options from the main page, you will be able to apply the settings right away afterwards.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8520590f-93a3-4a2e-af1a-2700e24c6d2a">
+
+Once you apply, you will see this screen.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/270d7a5e-5fce-4078-8b12-5813862f4f2b">
+
+Or this one if there was somehow a problem saving the settings.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/471654a4-2509-4b6c-9c67-4ba698eb59cb">
 
 ### Apply the Configuration
 
