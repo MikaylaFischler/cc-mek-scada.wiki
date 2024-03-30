@@ -168,8 +168,8 @@ See [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Color-Acces
 - `Protanopia`: Colorblindness mode targeted for Protanopia that uses modified blue/yellow/red shades with black backgrounds. This has the same blue shade as Deuteranopia, but red and yellow are different.
 - `Tritanopia`: Colorblindness mode targeted for Tritanopia that uses modified blue/yellow/red shades with black backgrounds.
 - `Blue for 'Good'`: Swaps blue in place of green in indicators. Uses standard shades for yellow and red, and maintains gray backgrounds.
-- `Standard + Black`: Same as `Standard`, except indicators have black backgrounds\*.
-- `Blue + Black`: Same as `Blue for 'Good'`, except indicators have black backgrounds\*.
+- `Standard + Black`: Same as `Standard`, except indicators have black backgrounds.
+- `Blue + Black`: Same as `Blue for 'Good'`, except indicators have black backgrounds.
 
 #### Jump to Color Options
 
