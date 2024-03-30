@@ -105,6 +105,43 @@ Before reaching the summary page, you will configure logging. This is likely to 
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5332f450-2ccc-4e9b-880f-3bf267d8b28a">
 
+### Color Options
+
+With color options, you can customize themes and color accessibility options. The reactor PLC has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0d42b689-3076-4fa2-99bb-961ff83e1dd1">
+
+#### Color Accessibility
+
+Clicking "Accessibility" will bring up the color accessibility options. Here you will find a set of color modes intended to help with different types of colorblindness, plus options to change indicators to be black when off or change greens to be blues. The three colorblindness modes always set indicators to be black when off and green indicators to be blue, in addition to shifting the other colors used for indicators. For all modes, a preview of what the indicators will look like is shown. Note that exact colors vary by the theme you have selected since contrast needs to be maintained.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b9c4e8f1-dac6-433f-b514-73dba7eda552">
+
+See [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Color-Accessibility) for details on colorblindness modes.
+
+##### Color Modes
+- `Standard`: Standard green/yellow/red shades with gray backgrounds.
+- `Deuteranopia`: Colorblindness mode targeted for Deuteranopia that uses modified blue/yellow/red shades with black backgrounds. This has the same blue shade as Protanopia, but red and yellow are different.
+- `Protanopia`: Colorblindness mode targeted for Protanopia that uses modified blue/yellow/red shades with black backgrounds. This has the same blue shade as Deuteranopia, but red and yellow are different.
+- `Tritanopia`: Colorblindness mode targeted for Tritanopia that uses modified blue/yellow/red shades with black backgrounds.
+- `Blue for 'Good'`: Swaps blue in place of green in indicators. Uses standard shades for yellow and red, and maintains gray backgrounds.
+- `Standard + Black`: Same as `Standard`, except indicators have black backgrounds\*.
+- `Blue + Black`: Same as `Blue for 'Good'`, except indicators have black backgrounds\*.
+
+#### Jump to Color Options
+
+If you jump to the color options from the main page, you will be able to apply the settings right away afterwards.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d0b6df36-4791-4203-adee-9d57510f4651">
+
+Once you apply, you will see this screen.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b9a7cdc7-46ba-4591-81de-6eeff47be9f5">
+
+Or this one if there was somehow a problem saving the settings.
+
+<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/246df923-0801-42f7-aa6c-7d57980b929e">
+
 ### Apply the Configuration
 
 Lastly, you will see an overview of all the configurations that are going to be applied. Auth keys are hidden in this view until you use the unhide button (this does not affect how they are stored).
