@@ -24,7 +24,7 @@ If you have a colorblindness and are having trouble with something specific, let
 
 Three colorblind modes are made available to select that modify the color palette used for green, yellow, and red. Note: green always becomes a shade of blue. On the Coordinator displays, not all colors are shifted. Greens are still present, but are not used in indicator lights.
 
-<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8fe4c81b-753a-43f7-b4f6-b9e4c32967e2">
+<img width="610" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/245c62be-29f1-4b64-899d-e1cbb99ef25c">
 
 As shown in the screenshot, there is a note that the exact shade varies across themes. This is to ensure contrast and readability.
 
@@ -32,16 +32,16 @@ As shown in the screenshot, there is a note that the exact shade varies across t
 
 This mode is designed for those with no green cones or reduced sensitivity to greens; Deuternaopia and Deuteranomaly.
 
-<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f936d0b3-ef21-41b4-ad06-e358bc8b4608">
+<img width="610" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/262d3c14-58ef-4eb0-bf5e-cf4cad98b108">
 
 ### Protanopia
 
 This mode is designed for those with no red cones or reduced sensitivity to reds; Protanopia and Protanomaly.
 
-<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7e9e756f-ea57-4e87-99d1-c90ca2ad4a19">
+<img width="610" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8da3e83d-d812-4838-98c9-be58685cffd6">
 
 ### Tritanopia
 
 This mode is designed for those with no blue cones or reduced sensitivity to blues; Tritanopia and Tritanomaly.
 
-<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7ce7b1f6-1852-44f5-a5b9-4ba7b5ab1331">
+<img width="610" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/df172aeb-06ff-4646-831b-d6db480f3611">
