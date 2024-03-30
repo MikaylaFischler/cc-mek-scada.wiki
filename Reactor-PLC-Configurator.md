@@ -19,6 +19,10 @@ General Tips:
    1. [PLC Configuration Options](#plc-configuration-options)
    1. [Network Configuration](#network-configuration)
    1. [Logging Configuration](#logging-configuration)
+   1. [Color Options](#color-options)
+      1. [Color Accessibility](#color-accessibility)
+         1. [Color Modes](#color-modes)
+      1. [Jump to Color Options](#jump-to-color-options)
    1. [Apply the Configuration](#apply-the-configuration)
 
 ## Main Menu
