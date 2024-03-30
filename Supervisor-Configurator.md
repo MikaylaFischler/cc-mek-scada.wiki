@@ -24,6 +24,7 @@ General Tips:
    1. [Color Options](#color-options)
       1. [Color Accessibility](#color-accessibility)
          1. [Color Modes](#color-modes)
+      1. [Jump to Color Options](#jump-to-color-options)
    1. [Apply the Configuration](#apply-the-configuration)
 
 ## Main Menu
