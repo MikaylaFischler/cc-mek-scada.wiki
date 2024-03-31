@@ -45,3 +45,21 @@ This mode is designed for those with no red cones or reduced sensitivity to reds
 This mode is designed for those with no blue cones or reduced sensitivity to blues; Tritanopia and Tritanomaly.
 
 <img width="610" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/df172aeb-06ff-4646-831b-d6db480f3611">
+
+### Blue for 'Good'
+
+This mode replaces green indicators with blue ones. It maintains the standard gray indicator backgrounds for the coordinator UI and the tinted off indicators on the front panels.
+
+<img width="610" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/ac856181-ffbd-4294-95c0-4fc197c95069">
+
+### Standard + Black
+
+This mode is the same as standard, but indicator backgrounds are black (except when the background is black).
+
+<img width="610" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4fa3ea30-2437-402c-a976-0932844f4ca9">
+
+### Blue + Black
+
+This mode replaces green indicators with blue ones. Indicator backgrounds are black, except when the background is black.
+
+<img width="610" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/48307ac6-22e5-4856-b25c-520ad991e2b0">
