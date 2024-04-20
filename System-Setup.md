@@ -41,6 +41,17 @@ A facility setup would have one supervisor computer, one coordinator computer, o
 
 > There can only be one supervisor and one coordinator per system. There can only be one reactor PLC per reactor. One RTU can be connected to multiple devices, such as all your turbines and boilers regardless of which reactor they are connected to, since the RTU configuration defines the actual assignments. Overloading one RTU with 10+ devices may cause it to run slower, so in that case you may want to use more than one. For further details and recommendations, see the [RTU Gateway](RTU-Gateway) page.
 
+### Device Requirements
+
+Each computer requires one wireless (Ender) modem, not listed below.
+
+| Type | For | Quantity | Purpose |
+| --- | --- | --- | --- |
+| Advanced Computer | Coordinator | 1 | Run the graphical user interface for controlling and monitoring the system. |
+| Advanced Monitors | Coordinator | 3+ | Provide the graphical user interface for controlling and monitoring the system. |
+| Speaker | Coordinator | 1 | Play alarm tones in the control room. |
+| Advanced Computer | Supervisor | 1 | Connect to all computers and manage the system with and without Coordinator instructions. |
+
 ### Coordinator Displays
 
 1. There is one main system display, which will need to be the maximum monitor width of 8 monitor blocks. The height depends on the number of units configured, ranging from 4 to 6 blocks (see below table).
