@@ -1,4 +1,4 @@
-> Page overhaul in progress, screenshots and diagrams coming Soon™️!
+> Page overhaul in progress, screenshots coming Soon™️!
 
 # Facility Setup Guide
 
