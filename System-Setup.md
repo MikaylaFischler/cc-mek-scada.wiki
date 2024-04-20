@@ -213,9 +213,8 @@ For all devices, if there is some big issue preventing boot, a reasonably detail
 <img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f831826f-90f4-4f70-96b3-33c636c04845">
 
 The supervisor will list out all the connections in scroll boxes or static lists, depending on device type. Tabs and lists allow viewing all the connected types. Computer IDs are included for all devices, which are prefaced with an `@` sign wherever listed (except the coordinator that spells out "COMPUTER".
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/)
 
-<img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/ba20f330-9d04-4e86-b67c-1defd45b4de7.png">
+<img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/45fb037b-518d-4130-81b1-538e2d198647">
 <img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/01626b74-a4e1-44d0-bbed-4979a2bf9274.png">
 
 The coordinator gives a nice fancy output on its main monitor (including a nice little spinny line as it attempts to connect to the supervisor).
