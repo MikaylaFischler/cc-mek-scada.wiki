@@ -220,6 +220,6 @@ The supervisor will list out all the connections in scroll boxes or static lists
 
 The coordinator gives a nice fancy output on its main monitor (including a nice little spinny line as it attempts to connect to the supervisor).
 
-<img width="830" alt="image" src="https://user-images.githubusercontent.com/2926271/77810325-14dd-4fcb-a4c4-ec4caa86eaa0">
+<img width="830" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/77810325-14dd-4fcb-a4c4-ec4caa86eaa0">
 
 Once everything's booted and connected, then you should be ready to go!
