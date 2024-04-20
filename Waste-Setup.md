@@ -19,7 +19,7 @@ The valve positions are shown below. Redstone valve outputs are active low, mean
 
 <img width="710" alt="image" src="https://user-images.githubusercontent.com/2926271/221696823-0cc913b9-584a-4151-85bb-77150eeb4827.png">
 
-Below is an example with bundled control with Immersive Engineering. Red controls `WASTE_PU`, orange controls `WASTE_PO`, yellow controls `WASTE_POPL`, and lime controls `WASTE_AM`.
+Below is an example with bundled control with Immersive Engineering. Red controls `WASTE_PU`, orange controls `WASTE_PO`, yellow controls `WASTE_POPL`, and lime controls `WASTE_AM`. This setup in the screenshot is currently commanding anti-matter production.
 
 <img width="710" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9a6e9600-2be4-45df-a2c2-c8796c2ff84b">
 
