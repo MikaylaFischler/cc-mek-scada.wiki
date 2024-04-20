@@ -23,12 +23,12 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
    1. [Installation](#installation)
    1. [Updating](#updating)
    1. [Uninstalling](#uninstalling)
-1. [Device Configuration](#device-configuration)
+1. [Device Setup and Configuration](#device-setup-and-configuration)
    1. [Network Channels](#network-channels)
    1. [Reactor PLC Configuration](#reactor-plc-configuration)
    1. [RTU Gateway Configuration](#rtu-gateway-configuration)
    1. [Supervisor Configuration](#supervisor-configuration)
-   1. [Coordinator Configuration](#coordinator-configuration)
+   1. [Coordinator Setup](#coordinator-setup)
 1. [Initial Startup](#initial-startup)
 
 ## Device Layout
@@ -120,7 +120,7 @@ Additionally, the installer itself can be updating using `ccmsi update installer
 
 Applications can be uninstalled with `ccmsi uninstall <app>` where app is the application name. This deletes all application files, including the config and log files.
 
-## Device Configuration
+## Device Setup and Configuration
 
 > The migration from legacy `config.lua` files to new `.settings` files is complete. At no point should you create a new `config.lua` file. If it is not present, then that means that application uses the new system and has a `configure` command available for the GUI-based configuration.
 
@@ -148,7 +148,11 @@ The supervisor uses the [new GUI configurator interface](https://github.com/Mika
 
 Additional context on facility dynamic tank configuration can be found on that configurator page, or you can skim the [legacy config documentation section on this topic](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Legacy-Config#advanced-facility-dynamic-tank-configuration).
 
-### Coordinator Configuration
+### Coordinator Setup
+
+Your coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs a wireless modem (Ender modem) and a speaker.
+
+<img width="765" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/79896e1a-6cd8-45bd-9f24-6e975fa7b664">
 
 The coordinator uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the coordinator. It no longer uses a `coordinator/config.lua`, but the configurator supports importing one.
 
