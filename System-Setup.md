@@ -227,4 +227,8 @@ Once everything's booted and connected, then you should be ready to go!
 
 ### Setup Failures
 
-If your devices never connect and network lights stay off, check out [this page](FAQ-and-Common-Problems#my-computers-wont-connect-to-each-other).
+If your devices never connect and network lights stay off, check out [this page](FAQ-and-Common-Problems#my-computers-wont-connect-to-each-other). If you get a yellow light (or NT VERSION light) on any devices, make sure everything is up-to-date. If you see an orange light (or NT COLLISION) on the Reactor PLC, make sure none of your reactor PLC's have the same unit ID.
+
+| Wrong Version | Same Unit ID |
+| --- | --- |
+| <img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/c577904c-543e-474e-b609-a1ffa1236d4a"> | <img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6a8665e9-e3f5-4e5f-9913-43d017eafbfc"> |
