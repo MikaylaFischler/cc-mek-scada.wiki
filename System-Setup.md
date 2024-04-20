@@ -146,7 +146,9 @@ The reactor PLC uses the [new GUI configurator interface](https://github.com/Mik
 
 ### RTU Gateway Setup
 
-Your RTU gateway computers can connect to a multitude of different peripherals. These devices can be split across multiple RTUs or, depending on how many you have, just all be on one. Shown below are the different peripherals that can be connected. Additionally, redstone can be put on any side of the computer (bundled and not bundled).
+Your RTU gateway computers can connect to a multitude of different peripherals. These devices can be split across multiple RTUs or, depending on how many you have, just all be on one. Shown below are the different peripherals that can be connected. You can connect more than one of each to an RTU gateway, as you'll have to assign them all (except speakers) in the configuration.
+
+Additionally, redstone can be put on any side of the computer (bundled and not bundled).
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fb6e681e-49db-4856-9400-1e5f445a4e73">
 
@@ -164,7 +166,7 @@ Additional context on facility dynamic tank configuration can be found on that c
 
 ### Coordinator Setup
 
-Your coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs a wireless modem (Ender modem) and a speaker.
+Your coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs one wireless modem (Ender modem) and one speaker.
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0e651fa3-005e-494e-b517-255ea58ce181">
 
