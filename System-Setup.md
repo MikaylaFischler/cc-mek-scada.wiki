@@ -8,7 +8,7 @@ As a reminder, this _**system is still in beta**_. Configuration headaches may o
 
 For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html). Attaching wired modems to peripherals is not sufficient, you also need to right click them so they light up red.
 
-> **You will need to select 5 channels for use with the wireless/ender modems in the system, please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.**
+**You will need to select 5 channels for use with the wireless/Ender modems in the system, please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.**
 
 ## Table of Contents
 
