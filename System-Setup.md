@@ -53,7 +53,7 @@ Each computer requires one wireless (Ender) modem, not listed below.
 | Advanced Computer | Supervisor | 1 | Connect to all computers and manage the system with and without Coordinator instructions. |
 | Advanced Computer | Reactor PLC | 1-4 | Interface with a single Fission Reactor and enforce safe operation. |
 | Advanced Computer | RTU Gateway | 1+ | Connect to all other machines (besides the Fission Reactor) to the system and provide access to them to the Supervisor. |
-| Speaker | RTU | 0+ | Play alarm tones elsewhere outside the control room. |
+| Speaker | RTU Gateway | 0+ | Play alarm tones elsewhere outside the control room. |
 
 Below are the other devices supported/required. Quantity refers to per unit or per facility. For example, 1-3 turbines per unit means you can have a total of 12 turbines if you have 4 reactors, since you can have 3 turbines per reactor.
 
