@@ -225,3 +225,6 @@ Once everything's booted and connected, then you should be ready to go!
 
 ![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6b8297a4-9607-4462-bcb2-cf085797ecf1)
 
+### Setup Failures
+
+If your devices never connect and network lights stay off, check out [this page](FAQ-and-Common-Problems#my-computers-wont-connect-to-each-other).
