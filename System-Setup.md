@@ -185,6 +185,8 @@ Additionally, redstone can be put on any side of the computer (bundled and not b
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fb6e681e-49db-4856-9400-1e5f445a4e73">
 
+For details on setting up waste control, see [this page](Waste-Setup#valve-setup)!
+
 The RTU gateway uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator). This can be accessed by running `configure` on an RTU gateway. It no longer uses a `rtu/config.lua`, but the configurator supports importing one.
 
 ### Supervisor Setup
