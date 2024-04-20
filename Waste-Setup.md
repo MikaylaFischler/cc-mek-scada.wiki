@@ -19,9 +19,16 @@ The valve positions are shown below. Redstone valve outputs are active low, mean
 
 <img width="710" alt="image" src="https://user-images.githubusercontent.com/2926271/221696823-0cc913b9-584a-4151-85bb-77150eeb4827.png">
 
-Below is an example with bundled control with Immersive Engineering. Red controls `WASTE_PU`, orange controls `WASTE_PO`, yellow controls `WASTE_POPL`, and lime controls `WASTE_AM`. This setup in the screenshot is currently commanding anti-matter production.
+Below is an example with bundled control using the Immersive Engineering mod. Red controls `WASTE_PU`, orange controls `WASTE_PO`, yellow controls `WASTE_POPL`, and lime controls `WASTE_AM`. This setup in the screenshot is currently commanding anti-matter production.
 
 <img width="710" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9a6e9600-2be4-45df-a2c2-c8796c2ff84b">
+
+Note that is a Redstone Interface Connector on the computer, then Redstone Connectors on the pipes. Pipes are right clicked with a configurator to set them as redstone-sensitive, then an Immersive Engineering screwdriver is used to configure the colors of the connectors and set them as outputs.
+
+<img width="600" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e721b93c-ed75-4122-ad1c-45a1ec689ac8">
+<img width="600" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/65af8341-bfb5-49ef-aa2a-0e95e3e486d4">
+<img width="600" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/47d105b6-648a-4afe-8ba2-23824c4e1737">
+<img width="600" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1279102d-f041-4758-9ae0-4921849b399b">
 
 ### Valve Commands
 
