@@ -13,6 +13,7 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
 ## Table of Contents
 
 1. [Device Layout](#device-layout)
+   1. [Device Requirements](#device-requirements)
    1. [Coordinator Displays](#coordinator-displays)
       1. [Monitor Sizing](#monitor-sizing)
          1. [Main Monitor](#main-monitor)
