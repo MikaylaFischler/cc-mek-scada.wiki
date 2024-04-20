@@ -138,9 +138,9 @@ As you set up your system, keep in mind (or write down) the [network channels](h
 
 ### Reactor PLC Setup
 
-The Reactor PLC computer requires two peripherals, an Ender (or wireless) modem and a Fission Reactor Logic Adapter (NOT a Fission Reactor Port). These can either touch the computer directly, or be connected via wired modems.
+The Reactor PLC computer requires two peripherals, an Ender (or wireless) modem and a Fission Reactor Logic Adapter (NOT a Fission Reactor Port).
 
-<img width="842" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/13f79dcf-e638-43c6-86a2-c064e0ca2fe8">
+<img width="873" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bc90e478-258b-464b-a112-25097eadc3ba">
 
 The reactor PLC uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on a reactor PLC. It no longer uses `reactor-plc/config.lua`, but the configurator supports importing one.
 
