@@ -140,7 +140,7 @@ As you set up your system, keep in mind (or write down) the [network channels](h
 
 The Reactor PLC computer requires two peripherals, an Ender (or wireless) modem and a Fission Reactor Logic Adapter (NOT a Fission Reactor Port).
 
-<img width="873" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bc90e478-258b-464b-a112-25097eadc3ba">
+<img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/06c4238f-5e4b-4fc8-ba30-6e6914360e07">
 
 The reactor PLC uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on a reactor PLC. It no longer uses `reactor-plc/config.lua`, but the configurator supports importing one.
 
@@ -152,7 +152,7 @@ The RTU gateway uses the [new GUI configurator interface](https://github.com/Mik
 
 Your supervisor computer requires one peripheral, an Ender (or wireless) modem. This can be attached on any side. No other peripheral connections are required.
 
-<img width="804" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2c60bf91-8d79-44e1-b516-3803b2f440f4">
+<img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2e33c890-e29b-46f8-8f2c-3ba8ea74deca">
 
 The supervisor uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator). This can be accessed by running `configure` on the supervisor. It no longer uses a `supervisor/config.lua`, but the configurator supports importing one.
 
@@ -162,7 +162,7 @@ Additional context on facility dynamic tank configuration can be found on that c
 
 Your coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs a wireless modem (Ender modem) and a speaker.
 
-<img width="804" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/90bc7a04-f656-41e8-93d0-d3c2165310e2">
+<img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0e651fa3-005e-494e-b517-255ea58ce181">
 
 The coordinator uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the coordinator. It no longer uses a `coordinator/config.lua`, but the configurator supports importing one.
 
