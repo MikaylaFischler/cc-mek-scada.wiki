@@ -152,7 +152,7 @@ Additional context on facility dynamic tank configuration can be found on that c
 
 Your coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs a wireless modem (Ender modem) and a speaker.
 
-<img width="765" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/79896e1a-6cd8-45bd-9f24-6e975fa7b664">
+<img width="804" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/90bc7a04-f656-41e8-93d0-d3c2165310e2">
 
 The coordinator uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the coordinator. It no longer uses a `coordinator/config.lua`, but the configurator supports importing one.
 
