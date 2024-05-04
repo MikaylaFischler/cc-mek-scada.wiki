@@ -51,14 +51,16 @@
 4. **Notes**
    1. [Known Issues](Known-Issues)
    1. [Process Closed Loop Controller](Process-Control-Closed-Loop-Controller)
-   1. [Startup Rate High](High-Rate-Calculation)
-   1. [Reactor Temperature Calculation](Reactor-Temperature-Calculation)
    1. [Project Files and Layout](Project-Files)
    1. [Copying Installations via Disks](Copying-Installations-via-Disks)
+5. **Investigations**
+   1. [Startup Rate High](High-Rate-Calculation)
+   1. [Reactor Temperature Calculation](Reactor-Temperature-Calculation)
+6. **References & Resources**
    1. [CC: Tweaked Character Set](Characters)
    1. [Mekanism API Notes](Mekanism-API-Notes)
    1. [Design & Regulatory References](Design-and-Regulatory-References)
-5. **Legacy**
+6. **Legacy**
    1. [`coord.settings` File](Legacy-Coordinator-Settings-File)
    1. [`config.lua` Files](Legacy-Config)
       1. [Supervisor `config.lua`](Supervisor-Legacy-Config)
