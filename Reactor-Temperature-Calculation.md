@@ -7,7 +7,7 @@ Before [this](https://github.com/MikaylaFischler/cc-mek-scada/issues/455) was co
 
 Here is the Excel spreadsheet used throughout this page: [burn temp by capacity.xlsx](https://github.com/MikaylaFischler/cc-mek-scada/files/15144388/burn.temp.by.capacity.xlsx)
 
-## Simulator Heat Modelling
+## Simulator Heat Modeling
 
 Below is a screenshot of the LabVIEW code that simulates the heat in the Mekanism fission reactor multiblock. The important things here are what creates heat (`energyPerFissionFuel` * burn rate) and what dissipates heat (environmental loss and coolant).
 
