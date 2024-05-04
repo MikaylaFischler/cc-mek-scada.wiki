@@ -1,5 +1,6 @@
 <img width="1274" alt="image" src="https://user-images.githubusercontent.com/2926271/221392236-611d0db6-0fb9-45bd-9cc4-721b7913a494.png">
 
+> [!TIP]
 > The indicator lights in this project make extensive use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
 This system contains a main view, a valve & flow view, and 1 to 4 unit view monitors. See the below linked respective pages for these 3 screen types.
