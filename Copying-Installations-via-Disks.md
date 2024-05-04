@@ -1,3 +1,4 @@
+> [!NOTE]
 > This page is a work-in-progress.
 
 Installations can be copied from computer to computer via disks.
