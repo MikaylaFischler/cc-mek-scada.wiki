@@ -1,3 +1,4 @@
+> [!WARNING]
 > The coordinator no longer uses a `coord.settings` file. These fields are renamed and present in the new `coordinator.settings` file.
 
 Fields in the `coord.settings` configuration file. These don't need to be user modified, but no one is stopping you. Monitor configuration is done first time (or on display loss) by interactive terminal.
