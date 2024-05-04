@@ -9,7 +9,8 @@
 
 ## Debug/Testing Applications
 
-In order to use any debug/testing application __controls__ (generally, indicators will still update without authentication), HMAC message authentication must be enabled on your system. This is intended to protect your system from the meddling of outsiders with pocket computers.
+> [!IMPORTANT]
+> In order to use any debug/testing application __controls__ (generally, indicators will still update without authentication), HMAC message authentication must be enabled on your system. This is intended to protect your system from the meddling of outsiders with pocket computers.
 
 ### Alarm Testing Tool
 
