@@ -1,7 +1,11 @@
 > [!NOTE]
 > Work in progress page
 
-Spreadsheet: [burn temp by capacity.xlsx](https://github.com/MikaylaFischler/cc-mek-scada/files/15144388/burn.temp.by.capacity.xlsx)
+# Finding a Better Reactor Temperature High Threshold
+
+Before [this](https://github.com/MikaylaFischler/cc-mek-scada/issues/455) was completed, the reactor temperature high threshold was always 1150K, which was not great for anyone running max size reactors at just under 1200K. In order to solve this, I utilized my simulator tool and brought over the associated Mekanism knowledge determined to find an equation to approximate the temperature that would accurately indicate that the reactor is hotter than it should be with the given coolant and maximum safe burn rate.
+
+Here is the Excel spreadsheet used throughout this page: [burn temp by capacity.xlsx](https://github.com/MikaylaFischler/cc-mek-scada/files/15144388/burn.temp.by.capacity.xlsx)
 
 <img width="800" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/c860f6de-2f6e-4928-a6a2-9a50127cf3e7">
 
