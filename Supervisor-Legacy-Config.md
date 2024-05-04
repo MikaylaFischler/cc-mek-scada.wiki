@@ -1,4 +1,5 @@
-> The supervisor no longer uses a `config.lua` file. Please see the page on the [Supervisor Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator).
+> [!WARNING]
+> ARCHIVED PAGE: The supervisor no longer uses a `config.lua` file. Please see the page on the [Supervisor Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator).
 
 For details on common fields, see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Config). Supervisor specific fields are identified below.
 
