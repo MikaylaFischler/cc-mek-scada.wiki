@@ -13,9 +13,8 @@ Here is the Excel spreadsheet used throughout this page: [burn temp by capacity.
 
 <img width="800" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/21b77127-2d73-4d21-bf15-feeae038f3cd">
 
-After reviewing multiple reactors with my [simulator](https://github.com/MikaylaFischler/Mekanism-Sim), I have concluded that:
+After reviewing multiple reactors with my [simulator](https://github.com/MikaylaFischler/Mekanism-Sim), I concluded that:
 - Environmental loss and ambient temperature have minimal effect (<0.1K) on temperatures
 - The approximate conversion function from mB to temperature when water cooled is `burn_rate * 2 *  (1,000,000 * (heat_capacity ^ -1)) + 373.15` or without the `* 2` for sodium cooled
 
-I am deducing 1,000,000 is `energyPerFissionFuel`, and I know for sure that 373.15 is `HeatUtils.BASE_BOIL_TEMP` from Mekanism. The 2 vs 1 for sodium vs water is water having an efficiency of 0.5 while sodium has an efficiency of 1.
-
+I am deducing the `1,000,000` is `energyPerFissionFuel` from the Mekanism config, and I know for sure that `373.15` is `HeatUtils.BASE_BOIL_TEMP` from Mekanism. The 2 vs 1 for sodium vs water is due to water having a thermal efficiency of 0.5 while sodium has an efficiency of 1.
