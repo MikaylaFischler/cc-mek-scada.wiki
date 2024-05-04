@@ -1,4 +1,5 @@
-> The coordinator no longer uses a `config.lua` file. Please see the page on the [Coordinator Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator).
+> [!WARNING]
+> ARCHIVED PAGE: The coordinator no longer uses a `config.lua` file. Please see the page on the [Coordinator Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator).
 
 For details on common fields, see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Config). Coordinator specific fields are identified below.
 
