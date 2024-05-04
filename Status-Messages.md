@@ -201,17 +201,17 @@ Radiation detected by the unit environment detector.
 * "severely high radiation level": radiation ≥ 8Sv/h
 * "extremely high radiation level": radiation ≥ 100Sv/h
 
-> "CORE OVER TEMP", "reactor core temperature >=1200K"
+> "CORE OVER TEMP", "reactor core temp damaging"
 
-Reactor core temperature at damaging levels.
+Reactor core temperature at damaging levels (≥1200K).
 
 > "WASTE LEAK", "radioactive waste leak detected"
 
 Reactor waste level reached 100%.
 
-> "CORE TEMP HIGH", "reactor core temperature >1150K"
+> "CORE TEMP HIGH", "reactor core temperature high"
 
-Reactor core temperature approaching damaging levels.
+Reactor core temperature approaching damaging levels. This varies by reactor construction.
 
 > "WASTE LEVEL HIGH", "waste accumulating in reactor"
 
