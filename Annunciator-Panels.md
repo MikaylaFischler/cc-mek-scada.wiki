@@ -1,5 +1,6 @@
 # Control Room Annunciator Panels
 
+> [!TIP]
 > The annunciator panels in this project make extensive use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Any [green] listed below will be blue in any colorblind mode.
 
 ## Table of Contents
@@ -14,6 +15,7 @@
          1. [Turbine Trip](#turbine-trip)
 
 ## Facility Annunciator Panel
+
 <img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e2091f54-4a71-4fc9-84fa-c8a20a16fc76">
 
 * **Unit Systems Online**: [green] All unit systems (reactors, boilers, and turbines) are connected
