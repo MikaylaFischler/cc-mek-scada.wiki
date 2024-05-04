@@ -1,3 +1,4 @@
+> [!TIP]
 > The indicator lights in this project make extensive use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
 <img width="574" alt="image" src="https://user-images.githubusercontent.com/2926271/221396459-07513778-b4da-4733-9143-a804a411f56c.png">
