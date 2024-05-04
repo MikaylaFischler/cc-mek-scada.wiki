@@ -41,7 +41,7 @@ A power scale function! Nice! That 999842 that Excel computed seems a little off
 
 <img width="242" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d45a5d30-44cf-4753-ad78-a75157c7555d">
 
-I initially wondered if the 999842 was due to environmental loss, but computing with 999842 is simply less accurate than 1000000, so 1000000 it is then.
+I initially wondered if the 999842 was due to environmental loss, but computing with 999842 is simply a worse fit to the data than 1000000, so 1000000 it is then.
 
 ## Environmental Loss
 
