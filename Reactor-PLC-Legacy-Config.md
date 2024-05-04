@@ -1,4 +1,5 @@
-> The reactor PLC no longer uses a `config.lua` file. Please see the page on the [Reactor PLC Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator).
+> [!WARNING]
+> ARCHIVED PAGE: The reactor PLC no longer uses a `config.lua` file. Please see the page on the [Reactor PLC Configurator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator).
 
 For details on common fields, see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Config). Reactor PLC specific fields are identified below.
 
