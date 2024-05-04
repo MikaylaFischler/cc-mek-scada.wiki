@@ -89,6 +89,7 @@ Next, continuing network configuration, there are some more options. There is th
 
 Second, for a very basic level of security/utility there is the connection range, which prevents the PLC from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
 
+> [!NOTE]
 > This may be changed in the future to block packets with nil distance if a max range is configured.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/95d406dd-5e0b-4e12-9ed5-86a39be79ac6">
