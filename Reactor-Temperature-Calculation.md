@@ -1,6 +1,3 @@
-> [!NOTE]
-> Work in progress page
-
 # Finding a Better Reactor Temperature High Threshold
 
 Before [this](https://github.com/MikaylaFischler/cc-mek-scada/issues/455) was completed, the reactor temperature high threshold was always 1150K, which was not great for anyone running max size reactors at just under 1200K. In order to solve this, I utilized my [simulator tool](https://github.com/MikaylaFischler/Mekanism-Sim) and associated new Mekanism knowledge determined to find an equation to approximate the temperature that would accurately indicate that the reactor is hotter than it should be with the given coolant and maximum safe burn rate.
@@ -55,10 +52,10 @@ The approximate conversion function from mB to temperature when water cooled is 
 
 and sodium cooled is `burn_rate *  (1000000 * (heat_capacity ^ -1)) + 373.15`:
 
-<img width="575" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e9c6ae9d-98fe-4011-820c-ca788e7bad8b">
+<img width="575" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2658e1a3-f002-407b-b50d-1b04b7b9c762">
 
 I am deducing the `1,000,000` is `energyPerFissionFuel` from the Mekanism config, and I know for sure that `373.15` is `HeatUtils.BASE_BOIL_TEMP` from Mekanism. The 2 vs 1 for sodium vs water is due to water having a thermal efficiency of 0.5 while sodium has an efficiency of 1.
 
 ### Note
 
-I ran all my later tests with a maximum heat ambient temperature, as that would make sure high temp calcs err'd on the safe side. Since this whole thing is an appxoimation anyways, and these finals
+I ran all my later tests with a maximum heat ambient temperature, as my intention was to  make sure high temp calculations were on the safe side. However, this didn't end up mattering much, since the constants in the final equation map to values independent of ambient temperatures.
