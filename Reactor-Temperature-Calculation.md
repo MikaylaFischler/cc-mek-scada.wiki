@@ -59,6 +59,8 @@ and sodium cooled is `burn_rate *  (1000000 * (heat_capacity ^ -1)) + 373.15`:
 
 I am deducing the `1,000,000` is `energyPerFissionFuel` from the Mekanism config, and I know for sure that `373.15` is `HeatUtils.BASE_BOIL_TEMP` from Mekanism. The 2 vs 1 for sodium vs water is due to water having a thermal efficiency of 0.5 while sodium has an efficiency of 1.
 
+The final value `cc-mek-scada` uses to report high temp on the annunciator is the maximum burn rates temperature + 5K for a tolerance on minor coolant transients. For the high temperature alarm it uses that value, but limits it to between 1100K and 1199.995K.
+
 ### Note
 
 I ran all my later tests with a maximum heat ambient temperature, as my intention was to  make sure high temp calculations were on the safe side. However, this didn't end up mattering much, since the constants in the final equation map to values independent of ambient temperatures.
