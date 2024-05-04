@@ -1,5 +1,21 @@
+# Main View Screen
+
 > [!TIP]
 > The indicator lights in this project make extensive use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
+
+## Table of Contents
+
+1. [Title Bar](#title-bar)
+2. [Unit Overview](#unit-overview)
+   1. [Reactor Status Tags](#reactor-status-tags)
+   2. [Boiler Status Tags](#boiler-status-tags)
+   3. [Turbine Status Tags](#turbine-status-tags)
+3. [Facility and Process Control](#facility-and-process-control)
+4. [Facility Waste Production](#facility-waste-production)
+   1. [Waste Status Tags](#waste-status-tags)
+   2. [Indicators](#indicators)
+5. [Induction Matrix](#induction-matrix)
+   1. [Induction Matrix Status Tags](#induction-matrix-status-tags)
 
 ## Title Bar
 
