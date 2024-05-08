@@ -63,6 +63,7 @@ Remaining in the facility (if near the reactors) is very much not recommended at
 
 ## Alarm Panel
 
+> [!TIP]
 > The alarm panel utilizes red vs green and yellow vs green indicators. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). The ring-back status color (green) will be blue in any colorblind mode.
 
 <img width="301" alt="image" src="https://user-images.githubusercontent.com/2926271/221391025-4ee79c61-6a32-47c8-bcb9-0b31f7f710b7.png">
