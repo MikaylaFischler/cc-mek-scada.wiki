@@ -19,7 +19,7 @@
 <img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e2091f54-4a71-4fc9-84fa-c8a20a16fc76">
 
 * **Unit Systems Online**: [green] All unit systems (reactors, boilers, and turbines) are connected
-* **Radiation Monitor**: [green] The facility radiation monitor is connected
+* **Radiation Monitor**: [green] At least one facility radiation monitor is connected
 * **Induction Matrix**: [green] The induction matrix is connected
 * **SPS Connected**: [green] The supercritical phase shifter is connected
 * **Configured Units Ready**: [green] All units configured for auto control are ready for auto control
@@ -42,7 +42,7 @@
 
 * **PLC Online**: [green] Reactor PLC is connected
 * **PLC Heartbeat**: [white] Switches between white and off about once a second as status messages are received
-* **Radiation Monitor**: [green] Radiation monitor is connected
+* **Radiation Monitor**: [green] At least one radiation monitor is connected
 * **Active**: [green] Reactor is active
 * **Automatic Control**: [white] Reactor is under control of the automatic process control system
 * **Reactor SCRAM**: [red] Reactor was SCRAMed, and that command is being applied continuously until the RPS is reset, enable not possible
