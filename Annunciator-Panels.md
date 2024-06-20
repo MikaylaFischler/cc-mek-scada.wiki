@@ -27,11 +27,11 @@
 * **Process Ramping**: [white, 4Hz] Automatic process control is performing an initial ramp-up of the reactors for later PID control (generation and charge mode)
 * **Min/Max Burn Rate**: [yellow] Auto control has either commanded 0 mB/t or the maximum total burn rate available
 * **Automatic SCRAM**: [red, 4Hz] Process control triggered an automatic SCRAM of all assigned units
-* **Matrix Disconnected**: [red, 2Hz] Automatic SCRAM occurred to loss of induction matrix connection\
-* **Matrix Charge High**: [red, 2Hz] Automatic SCRAM occurred to induction matrix charge exceeding acceptable limit
-* **Unit Critical Alarm**: [red, 4Hz] Automatic SCRAM occurred to critical level unit alarm
-* **Facility Radiation High**: [red, 4Hz] Automatic SCRAM occurred to high facility radiation levels
-* **Gen. Control Fault**: [red, 2Hz] Automatic SCRAM occurred to a assigned units being degraded/no longer ready during generation mode, _**the system will automatically resume**_ (starting with initial ramp) once the problem is resolved 
+* **Matrix Disconnected**: [red, 2Hz] Automatic SCRAM occurred due to loss of induction matrix connection
+* **Matrix Charge High**: [red, 2Hz] Automatic SCRAM occurred due to induction matrix charge exceeding acceptable limit
+* **Unit Critical Alarm**: [red, 4Hz] Automatic SCRAM occurred due to critical level unit alarm
+* **Facility Radiation High**: [red, 4Hz] Automatic SCRAM occurred due to high facility radiation levels
+* **Gen. Control Fault**: [red, 2Hz] Automatic SCRAM occurred due to assigned units being degraded/no longer ready during generation mode, _**the system will automatically resume**_ (starting with initial ramp) once the problem is resolved 
 
 ## Unit Annunciator Panels
 
