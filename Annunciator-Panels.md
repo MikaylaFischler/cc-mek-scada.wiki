@@ -29,7 +29,7 @@
 * **Automatic SCRAM**: [red, 4Hz] Process control triggered an automatic SCRAM of all assigned units
 * **Matrix Disconnected**: [red, 2Hz] Automatic SCRAM occurred due to loss of induction matrix connection
 * **Matrix Charge High**: [red, 2Hz] Automatic SCRAM occurred due to induction matrix charge exceeding acceptable limit
-* **Unit Critical Alarm**: [red, 4Hz] Automatic SCRAM occurred due to critical level unit alarm
+* **Unit Critical Alarm**: [red, 4Hz] Automatic SCRAM occurred due to critical level unit alarm(s)
 * **Facility Radiation High**: [red, 4Hz] Automatic SCRAM occurred due to high facility radiation levels
 * **Gen. Control Fault**: [red, 2Hz] Automatic SCRAM occurred due to assigned units being degraded/no longer ready during generation mode, _**the system will automatically resume**_ (starting with initial ramp) once the problem is resolved 
 
