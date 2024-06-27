@@ -1,7 +1,12 @@
 > [!NOTE]
 > This page is a work-in-progress.
 
-Installations can be copied from computer to computer via disks, though you will need to increase the size of the disks in the ComputerCraft configuration, as the default size as of writing this is far too small. This is intended for those who are unable to use the installer due to HTTP being disabled in servers where they cannot enable it or successfully request it to be enabled, but are able to get the disk size increased. Alternatively, [other methods, TODO]
+When you are unable to have HTTP enabled on a multiplayer server, you will need to revert to other installation methods.
+
+1. Having an admin/mod/someone with permissions load the files directly onto your computers in the server (and optionally redistribute with disks)
+2. Drag-and-drop the folders/files onto the computers (and optionally redistribute with disks)
+
+Installations can be copied from computer to computer via disks, though you will need to increase the size of the disks in the ComputerCraft configuration, as the default size as of writing this is far too small. This is intended for those who are unable to use the installer due to HTTP being disabled in servers where they cannot enable it or successfully request it to be enabled, but are able to get the disk size increased. Alternatively, folders can be drag-and-dropped into ComputerCraft (if your version of ComputerCraft supports that).
 
 Currently, the following folders would need to be copied and transferred via disks:
 - `scada-common`
