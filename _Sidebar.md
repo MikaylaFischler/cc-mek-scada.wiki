@@ -52,7 +52,7 @@
    1. [Known Issues](Known-Issues)
    1. [Process Closed Loop Controller](Process-Control-Closed-Loop-Controller)
    1. [Project Files and Layout](Project-Files)
-   1. [Copying Installations via Disks](Copying-Installations-via-Disks)
+   1. [Alternative Installation Strategies](Alternative-Installation-Strategies)
 5. **Investigations**
    1. [Startup Rate High](High-Rate-Calculation)
    1. [Reactor Temperature Calculation](Reactor-Temperature-Calculation)
