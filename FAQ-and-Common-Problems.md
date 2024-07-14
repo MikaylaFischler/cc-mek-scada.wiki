@@ -17,6 +17,7 @@ This is always caused by one of the following:
 2. Wrong channels. All network channels with the same name must match across all devices in your network.
 3. Trusted range is too short. Trusted ranges should either be zero to disable the functionality, or set large enough that all your devices can talk to each other.
 4. Facility authentication keys don't match. Facility authentication keys need to be set on all or none of the devices in the network. If set, they need to all match. Please double check them.
+5. Communication protocol versions don't match. If you see a yellow network light (or a lit NT VERSION light in color accessibility modes), then make sure all your devices on your network are up-to-date. Use `ccmsi update <app>` to update your app (such as `ccmsi update supervisor` on the supervisor).
 
 There are specific cases as well (usually apply after things had been previously working, or some did connect):
 1. PLC's with the same reactor unit ID will not connect if another PLC with that ID is already connected. Make sure you only have one PLC configured per reactor.
