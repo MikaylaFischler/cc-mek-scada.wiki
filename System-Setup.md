@@ -9,6 +9,9 @@ As a reminder, _**this system is still in beta**_. Configuration headaches may o
 
 For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html). Attaching wired modems to peripherals is not sufficient, you also need to right click them so they light up red.
 
+> [!IMPORTANT]
+> For this system, you should only connect devices via wired modems to computers that need those devices. Do not put everything on one network, as you'll probably end up with something going wrong. For example, Reactor PLCs control the first reactor they find, so if you have multiple reactors and reactor PLCs on a wired network, all PLCs may end up using the same single reactor.
+
 | Not Connected | Connected|
 | --- | --- |
 | <img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/799a4208-ecc3-46e0-9e14-91e289b8cd15"> | <img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/948e666f-35ab-4835-a6f9-115d977d6ed1"> |
