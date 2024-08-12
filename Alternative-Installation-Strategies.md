@@ -11,7 +11,7 @@ When you are unable to have HTTP enabled on a multiplayer server, you will need 
 
 ## Release Bundles
 
-Attached to all releases starting with `v1.8.18-beta` are a set of large `.lua` files. Here is an example list of the released files for `v1.8.18-beta`:
+Attached to all [releases](https://github.com/MikaylaFischler/cc-mek-scada/releases) starting with `v1.8.18-beta` are a set of large `.lua` files. Here is an example list of the released files for `v1.8.18-beta`:
 * `common_v1.8.18-beta.lua`
 * `coordinator_v1.8.18-beta.lua`
 * `pocket_v1.8.18-beta.lua`
