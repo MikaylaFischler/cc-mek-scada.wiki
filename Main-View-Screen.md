@@ -78,7 +78,7 @@ This display dynamically scales based on the number of boilers and turbines. The
 
 Facility level SCRAM and alarm ACK (ack all alarms for all units) are to the left of the process controls, above the [facility annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#facility-annunciator-panel). Facility radiation is displayed below, and the count of all connected RTUs is displayed next to that.
 
-<img width="938" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/60a1f53b-0890-49e8-b08d-671e89f28aaf">
+<img width="938" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d620852e-6d28-4b5b-8d29-e845494510cb">
 
 The three control target controls are at the top left of the process control. The burn target is a target burn rate that will be split amongst all the assigned units. The total burn rate of all assigned units is shown in the indicator in brown. The charge target is the induction matrix charge level in MFE to attempt to maintain with process control. The current charge of the induction matrix is shown in the indicator in brown. The generation target is the total induction matrix input rate to attempt to maintain. The current induction matrix input is shown in the indicator in brown. The selector for which mode is next to the burn target control.
 
@@ -93,10 +93,14 @@ Above the unit statuses are the waste modes for each unit. "Auto" lights up whit
 
 ## Facility Waste Production
 
-<img width="417" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/578c0896-3db7-4ba2-b1b5-ced8a6fad80a">
-<img width="417" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d0e7f752-0386-43f4-a664-b54427ffddff">
+<img width="417" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a2e93c8f-b9c2-49de-b2da-a24de295015a">
+<img width="417" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f6ce773e-f2e7-4760-95fb-e83cb241cc3c">
 
-This interface controls all the units set to automatic waste mode. 3 waste products are available for production, in addition to enabling the option of "Pu Fallback". When set to Polonium or Antimatter with this option enabled, if the combined production rate of the connected SNAs for any given unit is insufficient to process the waste output of that unit, the system will switch to Plutonium production. This likely will only occur at night, but depending on your setup and conditions, storms may also cause the system to fallback to Plutonium. The main use case for this is to avoid waste buildup in pipes, but it's also a way to balance different waste product production with the day/night cycle.
+This interface controls all the units set to automatic waste mode. 3 waste products are available for production, in addition to enabling automated overrides.
+
+The first automatic override options is "Pu Fallback". When set to Polonium or Antimatter with this option enabled, if the combined production rate of the connected SNAs for any given unit is insufficient to process the waste output of that unit, the system will switch to Plutonium production. This likely will only occur at night, but depending on your setup and conditions, storms may also cause the system to fallback to Plutonium. The main use case for this is to avoid waste buildup in pipes, but it's also a way to balance different waste product production with the day/night cycle.
+
+The second option is "Low Charge SPS". This will allow anti-matter production (using the SPS) regardless of the charge level of the induction matrix. By default, anti-matter production will be disabled at low charge levels to avoid fully depleting your induction matrix accidentally.
 
 ### Waste Status Tags
 
@@ -106,17 +110,19 @@ This interface controls all the units set to automatic waste mode. 3 waste produ
 
 ### Indicators
 
-* **Fallback Active**: [white] Plutonium fallback is active, production has been switched temporarily to plutonium
-* Plutonium Rate: Plutonium production rate, which is always the burn rate of units assigned to plutonium divided by 10
-* Polonium Rate: Polonium production rate, which is always the burn rate of units assigned to polonium or antimatter divided by 10
-* Antimatter Rate: Reported production rate from the SPS, converted to microbuckets per tick
-* Linked SNAs: Total number of solar neutron activators connected to the system
+* **Fallback Active**: [white] Plutonium fallback is active, production has been switched temporarily to plutonium due to the solar neutron activators not being able to keep up with waste production
+* **SPS Disabled LC**: [yellow] The SPS has been disabled (switching off of anti-matter) due to the induction matrix having low charge
 
 ## Induction Matrix
 
-<img width="333" alt="image" src="https://user-images.githubusercontent.com/2926271/221395840-fae5485a-21a5-48ce-8cf1-aede4b44c375.png">
+> [!TIP]
+> You can customize the energy display to be in FE, RF, or J.
 
-Most fields here are self-explanatory by their labels. Average charge is over 3 samples, and average inflow/outflows are over 6 samples. The tall vertical bar is charge, then the 'I' bar is input rate capacity and the 'O' bar is output rate capacity.
+<img width="333" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/51063fb5-2a82-4689-9309-aec5136a4da6">
+
+Most fields here are self-explanatory by their labels. Averages are placed below the field for which the average represents ("Average" below "Energy" is average energy). Average energy is over 3 samples while average input and output rates are over 6 samples. "Max I/O" is the maximum input/output rate available based on the induction matrix providers you have.
+
+Three fill bars are used in this block. The tall wide vertical bar is energy/charge, the 'I' bar is input rate utilization, and the 'O' bar is output rate utilization.
 
 ### Induction Matrix Status Tags
 
