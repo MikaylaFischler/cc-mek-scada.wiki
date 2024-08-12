@@ -1,0 +1,1 @@
+If you need help beyond this wiki, open a [support discussion](https://github.com/MikaylaFischler/cc-mek-scada/discussions/new?category=support) or ask on [Discord](https://discord.gg/R9NSCkhcwt)!
