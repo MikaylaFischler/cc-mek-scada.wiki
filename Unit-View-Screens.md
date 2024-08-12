@@ -43,7 +43,7 @@ The START and RESET buttons enable/disable depending on state. For example, if t
 
 ## Auto Control Assignment
 
-<img width="142" alt="image" src="https://user-images.githubusercontent.com/2926271/221397090-a5fb3f1d-dd25-4f4f-9e2d-c11bd373daf2.png">
+<img width="150" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/61f3f62a-864b-4add-82e1-744efb3b186e"> 
 
 This panel is used to assign a unit to auto control groups. "Manual" allows for manual control of start/stop and the burn rate. All other modes lock out that operation and allow for auto process control of this unit. Press SET to change this mode, but this cannot be done if the reactor is actively running in auto mode. "Prio. Group" shows the acknowledged state of the control, which means it shows what the supervisor thinks its assignment is. "Ready" indicates if all unit devices are ready for auto control (not tripped, online, not faulted, has builds, has statuses, etc). "Standby" blinks white if the reactor is not active at the moment but it is part of a running process control loop.
 
