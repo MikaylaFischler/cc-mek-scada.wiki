@@ -132,3 +132,9 @@ Three fill bars are used in this block. The tall wide vertical bar is energy/cha
 * ONLINE (green) → matrix connected, charge OK
 * LOW CHARGE (yellow) → charge level low (≤ 1%)
 * HIGH CHARGE (red) → charge level high (≥ 99%)
+
+### Indicators
+
+* **Charging**: [white] The energy level in the induction matrix is increasing
+* **Discharging**: [white] The energy level in the induction matrix is decreasing
+* **Max I/O Rate**: [yellow] The input and/or output energy transfer limit is being reached. You may want to add additional induction matrix providers if you need a higher transfer rate
