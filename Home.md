@@ -5,7 +5,8 @@ Welcome to the cc-mek-scada wiki!
 
 [`System Setup`](wiki/System-Setup) [`RTU Configuration`](wiki/RTU-Gateway-Configurator) [`FAQ/Common Problems`](FAQ-and-Common-Problems) [`Redstone`](wiki/RSIO) [`Annunciator Panels`](wiki/Annunciator-Panels) [`Alarms`](wiki/Alarms) [`View Screens`](wiki/System-Views)
 
-<img width="1274" alt="image" src="https://user-images.githubusercontent.com/2926271/221392236-611d0db6-0fb9-45bd-9cc4-721b7913a494.png">
+<!--<img width="1274" alt="image" src="https://user-images.githubusercontent.com/2926271/221392236-611d0db6-0fb9-45bd-9cc4-721b7913a494.png">-->
+<img width="1124" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/38b35099-cecc-4bff-98bc-96b0b3e74abd">
 
 ### [Join](https://discord.gg/R9NSCkhcwt) the Discord!
 
