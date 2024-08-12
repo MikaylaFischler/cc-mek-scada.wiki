@@ -25,7 +25,7 @@ Much of the operation is intended to be straight-forward, but this is where you 
 
 ## Mode Selection
 
-<img width="142" alt="image" src="https://user-images.githubusercontent.com/2926271/221397090-a5fb3f1d-dd25-4f4f-9e2d-c11bd373daf2.png">
+<img width="142" alt="image" src="https://user-images.githubusercontent.com/2926271/61f3f62a-864b-4add-82e1-744efb3b186e.png">
 
 The auto mode selection defines how you will use the system. "Manual" mode puts the reactor into independent, manual operation. This allows use of the START button and allows manual control of the burn rate.
 
