@@ -39,5 +39,6 @@ Mod Requirements:
 Mod Recommendations:
 - Advanced Peripherals (adds the capability to detect environmental radiation levels)
 - Immersive Engineering (provides bundled redstone, though any mod containing bundled redstone will do)
+  - If you can't get Immersive Engineering, some users have turned to MoreRed for bundled redstone
 
 v10.1+ is required due to the complete support of CC:Tweaked added in Mekanism v10.1
