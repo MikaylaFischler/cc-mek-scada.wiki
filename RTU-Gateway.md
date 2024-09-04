@@ -31,16 +31,34 @@ The current list of supported peripherals is below. All peripherals are from Mek
 
 ### System Status
 
-- POWER: decorative, always should be on
-- HEARTBEAT: 0.5 Hz blink, 1s on 1s off if all timings are accurate (unlikely): indicates the main loop is running OK
-- MODEM: green off if disconnected, green on if connected (in gray, the computer ID is shown next to this indicator)
-- NETWORK: gray for no connection acknowledged yet, red if supervisor connection denied generically, orange for version mismatch, green for successful link with supervisor.
-- RT ...: [co]routine thread statuses. green on if running, green off if not (thread stopped)
+- `POWER`: decorative, always should be on
+- `HEARTBEAT`: 0.5 Hz blink, 1s on 1s off if all timings are accurate (unlikely): indicates the main loop is running OK
+- `MODEM`: green off if disconnected, green on if connected (in gray, the computer ID is shown next to this indicator)
+- `NETWORK`: gray for no connection acknowledged yet, red if supervisor connection denied generically, orange for version mismatch, green for successful link with supervisor.
+- `RT ...`: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
 ### RTU Statuses
 
+Configured RTU entries are listed in the format `[#] [LED] RT [LED] [DEVICE_TYPE] [INDEX] → [ASSIGNMENT]` where:
+- `#` is the RTU ID on this device (used in development and logging)
+- `[LED] RT` indicates the status of the RTU's co-routine. Redstone entries do not have co-routines so this will never be lit on those. See the [LED States](#LED-States) section below.
+- `[LED] [DEVICE_TYPE]` indicates the status of the peripheral. See the [LED States](#LED-States) section below.
+  - `UNKNOWN` → The peripheral configured for this unit is not connected (or is not compatible, which may happen if you tried to configure it manually and did so incorrectly).
+  - `REDSTONE` → Redstone connection
+  - `BOILER` → Thermoelectric Boiler
+  - `TURBINE` → Industrial Turbine
+  - `DYNAMIC TANK` → Dynamic Tank
+  - `IND MATRIX` → Induction Matrix
+  - `SPS` → Super-critical Phase Shifter
+  - `SNA` → Solar Neutron Activator
+  - `ENV DETECTOR` → Environment Detector
+- `[INDEX]` gives the index of this device type assignment, such as being the #3 (`TURBINE 3`) turbine for a unit.
+- `[ASSIGNMENT]` either the unit this is for (ex: `UNIT 1`) or the facility (ex: `FACIL`).
+
+#### LED States
+
 - ##: RTU unit number (start of the line)
-- RT: RTU unit [co]routine thread status. green on if running, green off if not (thread stopped). green off always if it's a redstone RTU since those run on the main thread
+- `RT`: RTU unit [co]routine thread status. green on if running, green off if not (thread stopped). green off always if it's a redstone RTU since those run on the main thread
 - DEVICE_TYPE: The second RTU status LED is labeled with the device type (detected) and its index (from the config file). at the end of the line is what the RTU is for (UNIT w/ ID or FACIL for facility)
   - red: disconnected
   - yellow: unformed
