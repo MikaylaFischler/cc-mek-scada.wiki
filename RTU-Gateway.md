@@ -20,6 +20,7 @@ The current list of supported peripherals is below. All peripherals are from Mek
 1. [Front Panel](#front-panel)
    1. [System Status](#system-status)
    1. [RTU Statuses](#rtu-statuses)
+     1. [LED States](#led-states)
 
 ## Front Panel
 
@@ -42,7 +43,7 @@ The current list of supported peripherals is below. All peripherals are from Mek
 Configured RTU entries are listed in the format `[#] [LED] RT [LED] [DEVICE_TYPE] [INDEX] → [ASSIGNMENT]` where:
 - `#` is the RTU ID on this device (used in development and logging)
 - `[LED] RT` indicates the status of the RTU's co-routine. Redstone entries do not have co-routines so this will never be lit on those. See the [LED States](#LED-States) section below.
-- `[LED] [DEVICE_TYPE]` indicates the status of the peripheral. See the [LED States](#LED-States) section below.
+- `[LED] [DEVICE_TYPE]` indicates the status of the peripheral. See the [LED States](#led-states) section below.
   - `UNKNOWN` → The peripheral configured for this unit is not connected (or is not compatible, which may happen if you tried to configure it manually and did so incorrectly).
   - `REDSTONE` → Redstone connection
   - `BOILER` → Thermoelectric Boiler
