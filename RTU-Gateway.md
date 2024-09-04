@@ -20,7 +20,7 @@ The current list of supported peripherals is below. All peripherals are from Mek
 1. [Front Panel](#front-panel)
    1. [System Status](#system-status)
    1. [RTU Statuses](#rtu-statuses)
-     1. [LED States](#led-states)
+      1. [LED States](#led-states)
 
 ## Front Panel
 
