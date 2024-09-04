@@ -41,7 +41,7 @@ The current list of supported peripherals is below. All peripherals are from Mek
 ### RTU Statuses
 
 Configured RTU entries are listed in the format `[#] [LED] RT [LED] [DEVICE_TYPE] [INDEX] → [ASSIGNMENT]` where:
-- `#` is the RTU ID on this device (used in development and logging)
+- `##` is the RTU ID on this device (used in development and logging)
 - `[LED] RT` indicates the status of the RTU's co-routine. Redstone entries do not have co-routines so this will never be lit on those. See the [LED States](#LED-States) section below.
 - `[LED] [DEVICE_TYPE]` indicates the status of the peripheral. See the [LED States](#led-states) section below.
   - `UNKNOWN` → The peripheral configured for this unit is not connected (or is not compatible, which may happen if you tried to configure it manually and did so incorrectly).
@@ -58,9 +58,11 @@ Configured RTU entries are listed in the format `[#] [LED] RT [LED] [DEVICE_TYPE
 
 #### LED States
 
-- ##: RTU unit number (start of the line)
+See the above section for details on what `[##]` and `[DEVICE_TYPE]` are.
+
+- `[##]`: RTU unit number (start of the line)
 - `RT`: RTU unit [co]routine thread status. green on if running, green off if not (thread stopped). green off always if it's a redstone RTU since those run on the main thread
-- DEVICE_TYPE: The second RTU status LED is labeled with the device type (detected) and its index (from the config file). at the end of the line is what the RTU is for (UNIT w/ ID or FACIL for facility)
+- `[DEVICE_TYPE]`: The second RTU status LED is labeled with the device type (detected) and its index (from the config file). at the end of the line is what the RTU is for (UNIT w/ ID or FACIL for facility)
   - red: disconnected
   - yellow: unformed
   - orange: faulted
