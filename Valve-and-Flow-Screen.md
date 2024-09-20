@@ -38,7 +38,7 @@ Valves on this display are shown with a `><` icon. This is meant to match the st
 
 <img width="162" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9a8e9bed-42d8-4426-97bf-c23d0b7bd953">
 
-The steam relief valves that the turbines have have a hashed icon to the right of the valve, as I could not with much accuracy re-create actual pressure relief valve symbols with the limited character set used in ComputerCraft. These do not have a connection light due to space constraints to fit up to three of them, but the connection is implied by the turbine being connected. These lights are tri-state, and match the turbine's [`Steam Relief Valve Open` annunciator indicator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rcs-panel).
+The steam relief valves (PRV stands for Pressure Relief Valve) that the turbines have have a hashed icon to the right of the valve, as I could not with much accuracy re-create actual pressure relief valve symbols with the limited character set used in ComputerCraft. These do not have a connection light due to space constraints to fit up to three of them, but the connection is implied by the turbine being connected. These lights are tri-state, and match the turbine's [`Steam Relief Valve Open` annunciator indicator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rcs-panel).
 
 ## Coolant System
 
