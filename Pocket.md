@@ -5,7 +5,11 @@
 
 ## Main Applications
 
+There are numerous sub-applications present within the pocket application, providing access to the functionality of the coordinator, but with much more. Some apps are dependent on being connected to the supervisor and/or coordinator while others (like the guide app) can be launched without having set anything up. This is important for the guide app, as it will provide instructions for setup.
+
 ### Units App
+
+This app provides access to the unit-specific information. This encompasses the information present on the coordinator's unit monitors and adds additional details from the unit diagrams on the coordinator's main view screen. Within the tabs in this app, you can find more detailed status information about the multiblocks belonging to the selected unit, along with a helpful diagnostics display listing the current status and any actions to fix problems.
 
 ### Facility App
 
