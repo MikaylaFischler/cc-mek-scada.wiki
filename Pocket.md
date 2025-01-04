@@ -1,7 +1,7 @@
 # Pocket Computer
 
 > [!WARNING]
-> The pocket application is currently in an alpha state, so its documentation is sparse. No setup information for it is currently available on the setup page, but the config file is relatively simple and self-documenting.
+> The pocket application is currently in an alpha state, so its documentation is sparse. No setup information for it is currently available on the setup page, but the configuration process is the same as the other devices.
 
 ## Main Applications
 
