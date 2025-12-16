@@ -1,16 +1,21 @@
+> [!WARNING]
+> This page is currently being updated. Most information should still be accurate.
+
 # Facility Setup Guide
 
 > [!IMPORTANT]
-> You will need to select 5 channels for use with the wireless/Ender modems in the system. Please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.
+> You will need to select 5 channels for use with the communications in this system. Please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.
 
-Here you will find detailed information on how to set up your system. If you want something brief, check out [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart), then refer back to this page as needed.
+Here you will find detailed information on how to set up your SCADA system. If you want something brief, check out [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart), then refer back to this page as needed.
 
-As a reminder, _**this system is still in beta**_. Configuration headaches may occur, though now that the graphical configuration tools are available, I hope they are lessened. If you have any confusions that aren't clarified by reading available material, either in the configurator tools or here, let me know with a GitHub discussion.
+If you find anything confusing after reviewing the available material, or are otherwise struggling with the instructions, feel free to reach out with [GitHub Discussions](https://github.com/MikaylaFischler/cc-mek-scada/discussions/new?category=support) or on [Discord](https://discord.gg/R9NSCkhcwt)!
 
-For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html). Attaching wired modems to peripherals is not sufficient, you also need to right click them so they light up red.
+For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html). Placing wired modems on peripherals is not sufficient, you must also right click them. This will cause them to have a red border, indicating it is connected to the wired modem network.
 
 > [!IMPORTANT]
-> For this system, you should only connect devices via wired modems to computers that need those devices. Do not put everything on one network, as you'll probably end up with something going wrong. For example, Reactor PLCs control the first reactor they find, so if you have multiple reactors and reactor PLCs on a wired network, all PLCs may end up using the same single reactor.
+> You should only connect devices via wired modems to computers that need those devices. Do not put everything on one network, as you'll likely end up with something going wrong.
+
+> For example, Reactor PLCs control the first reactor they find, so if you have multiple reactors and reactor PLCs on a wired network, all PLCs may end up using the same single reactor. There will be a warning on the PLC if this is detected. The risk of this increases if you use wired communications between computer, so you should connect nothing except the SCADA computers on that wire.
 
 | Not Connected | Connected|
 | --- | --- |
@@ -41,21 +46,24 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
 
 ## Device Layout
 
-A common requirement for all devices is requiring one wireless modem to allow connections. The communications code as written *requires* the use of a wireless or ender modem. Devices will not operate without one, with the one exception being the reactor PLC, when configured in non-networked standalone mode. In this mode, it can operate on its own as a safety system, replacing a basic redstone breaker circuit.
+A common requirement for all devices is requiring at least one communications modem. You may configure a wireless (including Ender) modem or a wired modem. Most devices will not boot without at least one detected configured communications modem.
 
-It is **HIGHLY** encouraged that you use an ender modem rather than a standard wireless modem, as ender modems have infinite range and work across dimensions, while wireless modems have limited distances. If devices are not connecting, the cause may be using wireless modems too far away from each other.
+> [!NOTE]
+> If you are only using the Reactor PLC as a safety regulator with no other computers, you can configure it to not be networked. In this mode, it can operate on its own as a safety system, replacing a basic redstone breaker circuit.
 
-A facility setup would have one supervisor computer, one coordinator computer, one reactor PLC computer per reactor, and one or more RTUs connected to the various other machines (turbines, boilers, dynamic tanks, etc).
+When using wireless networking, it is **HIGHLY** encouraged that you use an Ender modem rather than a standard wireless modem, as Ender modems have infinite range and work across dimensions (helpful for the Pocket Computer), while wireless modems have limited distances. If devices are not connecting, the cause may be using wireless modems too far away from each other.
+
+A standard facility setup would have one Supervisor computer, one Coordinator computer, one Reactor PLC computer per reactor, and one or more RTU Gateway computers connected to the other machines (turbines, boilers, dynamic tanks, etc).
 
 > [!TIP]
-> There can only be one supervisor and one coordinator per system, and only one reactor PLC per reactor. However, one RTU can be connected to multiple devices, such as all your turbines and boilers regardless of which reactor they are connected to, since the RTU configuration defines the actual assignments. You can also use multiple RTUs if things are far apart!
+> There can only be one Supervisor and one Coordinator per system, and only one Reactor PLC per reactor. However, one RTU Gateway can be connected to multiple devices, such as all your turbines and boilers regardless of which reactor they are connected to, since the RTU Gateway configuration defines the actual assignments. You can also use multiple RTU Gateways if machines are far apart.
 
 > [!WARNING]
-> Overloading one RTU with 10+ devices may cause it to run slower, so in that case you may want to use more than one. For further details and recommendations, see the [RTU Gateway](RTU-Gateway) page.
+> Overloading one RTU Gateway with 10+ devices may cause it to run slower on slow servers. In that case, you may want to use more than one. For further details and recommendations, see the [RTU Gateway](RTU-Gateway) page.
 
 ### Device Requirements
 
-Each computer requires one wireless (Ender) modem, not listed below.
+Each computer requires one communications modem (wired or wireless), not included in the list below.
 
 | Type | For | Quantity | Purpose |
 | --- | --- | --- | --- |
@@ -67,20 +75,22 @@ Each computer requires one wireless (Ender) modem, not listed below.
 | Advanced Computer | RTU Gateway | 1+ | Connect to all other machines (besides the Fission Reactor) to the system and provide access to them to the Supervisor. |
 | Speaker | RTU Gateway | 0+ | Play alarm tones elsewhere outside the control room. |
 
-Below are the other devices supported/required. Quantity refers to per unit or per facility. For example, 1-3 turbines per unit means you can have a total of 12 turbines if you have 4 reactors, since you can have 3 turbines per reactor.
+Below are the other devices supported and/or required. The quantity refers to per unit or per facility. For example, 1-3 turbines per unit means you can have a total of 12 turbines if you have 4 reactors, since you can have up to 3 turbines per reactor.
 
-| Type | For | Quantity | Notes |
-| --- | --- | --- | --- |
-| Fission Reactor [Logic Adapter] | Unit | 1 |
-| Industrial Turbine [Valve] | Unit | 1-3 |
-| Steam Boiler [Valve] | Unit | 0-2 | Only required if you have sodium cooling for that particular reactor. |
-| Solar Neutron Activator | Unit | 0+ | No limit, but if you have too many it will slow things down. SNAs are highly efficient, since their output/production rate consumes 10x of the input. For example, an output rate of 80 mB/t consumes 800 mB/t of waste. |
-| Dynamic Tank [Valve] | Unit | 0-1 | Total including facility tanks can't exceed 4. |
-| Environment Detector | Unit | 0+ | From the advanced peripherals mod. |
-| Supercritical Phase Shifter [Port] | Facility | 0-1 |
-| Induction Matrix [Port] | Facility | 1 |
-| Dynamic Tank [Valve] | Facility | 0-4 | Total including unit tanks can't exceed 4. |
-| Environment Detector | Facility | 0+ | From the advanced peripherals mod. |
+| Type | Connection Block | For | Quantity | Notes |
+| --- | --- | --- | --- | --- |
+| Fission Reactor | Logic Adapter | Unit | 1 |
+| Industrial Turbine | Valve | Unit | 1-3 |
+| Steam Boiler | Valve | Unit | 0-2 | Only required if you have sodium cooling for that particular reactor. |
+| Solar Neutron Activator | N/A | Unit | 0+ | No limit, but if you have too many it will add excess network traffic, degrading performance. SNAs are highly efficient, since their output/production rate consumes **10x of the input**. For example, an output rate of 80 mB/t consumes 800 mB/t of waste. |
+| Dynamic Tank | Valve | Unit | 0-1 | The total including facility tanks can't exceed 4. |
+| Environment Detector | N/A | Unit | 0+ | Provided by the Advanced Peripherals mod. |
+| Supercritical Phase Shifter | Port | Facility | 0-1 |
+| Induction Matrix | Port | Facility | 1 | Required for automatic control. |
+| Dynamic Tank | Valve | Facility | 0-4 | The total including unit tanks can't exceed 4. |
+| Environment Detector | N/A | Facility | 0+ | Provided by the Advanced Peripherals mod. |
+
+*** PAGE UPDATE PROGRESS 2025.12.16 ***
 
 ### Coordinator Displays
 
