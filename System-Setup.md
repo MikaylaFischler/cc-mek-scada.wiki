@@ -131,7 +131,7 @@ Terminology:
 
 To connect Mekanism machines to PLCs and RTU Gateways, you can put a computer directly in contact with it or use ComputerCraft wired modems.
 
-> [!TIP]
+> [!IMPORTANT]
 > When connecting devices via wired modems, make sure that the network cables don't combine different computer's peripherals, e.g. don't have a single network cable connecting multiple devices to multiple RTU Gateways. Each computer should only connect to the devices it uses.
 
 **When connecting to Mekanism machines, if the multiblock you are interacting with has a Logic Adapter (e.g. Fission Reactor Logic Adapater), you need to connect to that. Otherwise, connect to a Port (e.g. Induction Port, SPS Port) or a Valve (e.g. Boiler Valve, Turbine Valve, Dynamic Tank Valve).** If it isn't a multiblock, you can just put the modem/computer next to the device on most sides, just not on top of a Solar Neutron Activator, as it will prevent it from getting sunlight.
