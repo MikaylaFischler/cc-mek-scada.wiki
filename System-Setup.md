@@ -90,32 +90,32 @@ Below are the other devices supported and/or required. The quantity refers to pe
 | Dynamic Tank | Valve | Facility | 0-4 | The total including unit tanks can't exceed 4. |
 | Environment Detector | N/A | Facility | 0+ | Provided by the Advanced Peripherals mod. |
 
-*** PAGE UPDATE PROGRESS 2025.12.16 ***
-
 ### Coordinator Displays
 
-1. There is one main system display, which will need to be the maximum monitor width of 8 monitor blocks. The height depends on the number of units configured, ranging from 4 to 6 blocks (see below table).
-2. The flow monitor display that also must be 8 blocks wide. Height also depends on the number of units configured, ranging from 3 to 6 blocks  (see below table). In the beta, this can be disabled in the config to support legacy setups.
-3. Each unit will additionally require its own unit monitor, which is always a square 4 blocks by 4 blocks.
+Each SCADA system will have 3 to 6 monitors. This includes 2 facility oriented overview monitors and 1-4 unit detail monitors for each unit.
 
-If one or more displays are not assigned to a unit, main, or flow display, the [Coordinator configurator](Coordinator-Configurator) will be launched. This will also occur if the monitors are missing or are incorrectly sized. You can launch the Coordinator configurator at any time by running `configure` on a Coordinator.
+1. The main display must be 8 blocks wide. The minimum height depends on the number of units, ranging from 4 to 6 blocks (see below table).
+2. The waste and flow view display must be 8 blocks wide. The minimum height depends on the number of units, ranging from 3 to 6 blocks (see below table).
+3. Each unit requires its own unit monitor, which is always a square of 4 blocks by 4 blocks.
+
+If there is a problem with one or more required/configured monitors, the [Coordinator configurator](Coordinator-Configurator) will be launched. This will also occur if the monitors are missing or incorrectly sized.
 
 #### Monitor Sizing
 
-The below tables can assist you in determining the heights of your main and flow monitors. These monitors are always 8 blocks wide, but the height varies.
+The below tables is provided to help you determine the heights of your main and flow monitors. These monitors are always 8 blocks wide, but have a variable minimum height.
 
 ##### Main Monitor
 
-Terminology:
-- row: units #1 and #2 make up the top row, units #3 and #4 make up the bottom row
-- distribution: even if the top row and bottom row have the same limitations, biased otherwise
+Terminology:.
+- 'row': Units #1 and #2 make up the top row, Units #3 and #4 make up the bottom row.
+- 'distribution': 'Even' if the top row and bottom row have the same limitations, 'Biased' otherwise.
 
 | Height | Total Units | Distribution | Supported Coolant Configurations |
 | --- | --- | --- | --- |
 | 4 | 1 - 2 | N/A | no more than 1 boiler per unit, no more than 2 turbines per unit |
 | 5 | 1 - 2 | N/A | normal support (max 2 boilers, max 3 turbines) for all units |
-| 5 | 3 - 4 | Even | any units can have up to 1 boiler and up to 2 turbines
-| 5 | 3 - 4 | Biased | two units in the same row can have up to 2 boilers and 3 turbines, but the other row must have no boilers and max 1 turbine per unit |
+| 5 | 3 - 4 | Even | any unit can have up to 1 boiler and up to 2 turbines |
+| 5 | 3 - 4 | Biased | two units in the same row can have up to 2 boilers and 3 turbines, but the other row must have no boilers and only 1 turbine per unit |
 | 6 | 1 - 4 | N/A | normal support (max 2 boilers, max 3 turbines) for all units |
 
 ##### Flow Monitor
@@ -126,6 +126,8 @@ Terminology:
 | 4 | 1 - 2 units supported |
 | 5 | 1 - 3 units supported |
 | 6 | 1 - 4 units supported |
+
+*** PAGE UPDATE PROGRESS 2025.12.16 ***
 
 ## Connecting to Mekanism Machines
 
