@@ -122,10 +122,10 @@ Terminology:.
 
 | Height | Total Units |
 | --- | --- |
-| 3 | 1 unit supported |
-| 4 | 1 - 2 units supported |
-| 5 | 1 - 3 units supported |
-| 6 | 1 - 4 units supported |
+| 3 | 1 |
+| 4 | 1 - 2 |
+| 5 | 1 - 3 |
+| 6 | 1 - 4 |
 
 *** PAGE UPDATE PROGRESS 2025.12.16 ***
 
