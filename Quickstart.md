@@ -8,12 +8,7 @@ Was the setup too long and you didn't want to read it?
 
 You can only have one Coordinator and one Supervisor in any one facility system with a maximum of 4 reactor units (each with no more than 2 boilers and no more than 3 turbines).
 
-I've made a basic setup/usage guide video for the beta software, which can be found linked below. Don't be dissuaded by the video length if you just want a quick setup, most of that is the usage part and timestamp links are in the description.
-
-> [!WARNING]
-> This video is out-of-date, as configuration has migrated to graphical interfaces. See the YouTube channel for newer videos on those interfaces.
-
-[![Beta Setup Guide](https://img.youtube.com/vi/TaxsKxPHBao/0.jpg)](https://www.youtube.com/watch?v=TaxsKxPHBao)
+Setup guides for the devices can be found in this [YouTube playlist](https://www.youtube.com/playlist?list=PLPTRLQjcSlD1cbCCdECJIZGFbLwicCzFm).
 
 Most errors in configurations and setup will be automatically detected reported on their respective devices, but not all. If you're having issues, check out the full setup guide and jump to the areas you think might help, ask for help on the GitHub discussions, or ask on the Discord. You can also run the Self-Check in the Reactor PLC or RTU Gateway configurator to check configurations and connections of the respective devices.
 
