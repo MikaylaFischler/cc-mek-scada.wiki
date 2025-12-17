@@ -1,13 +1,13 @@
 # Reactor Programmable Logic Controller
 
-Unlike the RTUs, this device both provides an interface to a peripheral (the reactor) to the supervisor, but also takes actions on its own. This application offers:
+Unlike the RTU Gateways, this device both provides an interface to a peripheral (the reactor) to the Supervisor, but also takes actions on its own. This application provides:
 
 * The Reactor Protection System (RPS)
-* Communications interface with the supervisor for manual and automatic control and reporting of build and status information
+* Communications interface with the Supervisor for manual and automatic control and reporting of build and status information
 * Burn rate setpoint ramping
 * [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
 
-Documentation for the setup/configurator of Reactor PLC's can be found on the page for the GUI-based [Reactor PLC Configurator](Reactor-PLC-Configurator) tool.
+Documentation for the setup/configurator of Reactor PLCs can be found on the page for the GUI-based [Reactor PLC Configurator](Reactor-PLC-Configurator) tool.
 
 ## Table of Contents
 
