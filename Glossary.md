@@ -28,9 +28,12 @@ Here are some terms specific to this application in addition to general good-to-
 ## Terminology
 
 * **Assigned Unit**: A unit that is assigned to an automatic control group (not assigned to Manual).
-* **Auxiliary Coolant**: A separate water input to the reactor or boiler to supplement return water from a turbine during initial ramp-up
+* **Auxiliary Coolant**: A separate water input to the reactor or boiler to supplement return water from a turbine during initial ramp-up.
 * **Emergency Coolant**: A dynamic tank or other water supply used when a reactor or boiler does not have enough water to stop a runaway reactor overheat.
-* [**Fault**](https://en.wikipedia.org/wiki/Fault_(technology)): mething has gone wrong and/or failed to function.
+* [**Fault**](https://en.wikipedia.org/wiki/Fault_(technology)): Something has gone wrong and/or failed to function.
+* **Front Panel**: A basic interface on the front of a device for viewing and sometimes modifying its state. This is what you see when looking at a computer running one of the SCADA applications.
+* **High High**: Very High.
+* **Low Low**: Very Low.
 * **Nominal**: Normal operation. Everything operating as intended.
 * **Ringback**: An indication that an alarm had gone off so that you (the Operator) is aware, even if the alarm condition is no longer met.
 * **Transient**: A change in state from normal operation. Coolant levels dropping or core temperature rising above nominal values would be examples of [transients](https://en.wikipedia.org/wiki/Transient_response).
