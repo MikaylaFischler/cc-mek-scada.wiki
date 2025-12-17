@@ -1,21 +1,29 @@
 Here are some terms specific to this application in addition to general good-to-know terms.
 
-# Control Room Terms
-
-**SCADA**: [Supervisory Control and Data Acquisition](https://en.wikipedia.org/wiki/SCADA). An architecture for managing control systems.
-
-## Devices
-
-* **PLC**: [Programmable Logic Controller](https://en.wikipedia.org/wiki/Programmable_logic_controller). A device that not only reports data and controls outputs, but also can make decisions on its own.
-* **RTU**: [Remote Terminal Unit](https://en.wikipedia.org/wiki/Remote_terminal_unit). Provides monitoring to and basic output from a SCADA system, interfacing with various types of devices/controls.
+# `cc-mek-scada` Glossary
 
 ## Abbreviations
 
 * **ACK**: Alarm ACKnowledge. This indicates you (the Operator) understand an alarm occured and would like to stop the audio tone(s).
-* [**PPM**](PPM): Protected Peripheral Manager. This is an abstraction layer created specifically for this project that prevents peripheral calls from crashing applications.
+* **Auto**: Automatic.
+* **CRD**: Coordinator. Abbreviation for the Coordinator computer.
+* **FP**: Front Panel. See [Terminology](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary#terminology).
+* **Hi**: High.
+* **Hi Hi**: Very high.
+* **Lo**: Low.
+* **Lo Lo**: Very low.
+* **PID**: A Proportional Integral Derivative closed-loop controller.
+* **PKT**: Pocket. Abbreviation for the pocket computer.
+* **PLC**: [Programmable Logic Controller](https://en.wikipedia.org/wiki/Programmable_logic_controller). A device that not only reports data and controls outputs, but can also make decisions on its own.
+* [**PPM**](PPM): [Protected Peripheral Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM). This is an abstraction layer created specifically for this project that prevents failed peripheral calls from crashing applications, among other management enhancements.
 * **RCP**: Reactor Coolant Pump. This is one of those things that is for real-world terminology with water-cooled reactors, here it just relates to the reactor coolant flow.
 * **RCS**: Reactor Coolant System. This encompasses the whole cooling loop (reactor coolant levels, boilers, and turbines).
 * **RPS**: [Reactor Protection System](https://en.wikipedia.org/wiki/Reactor_protection_system). This is the primary purpose of the Reactor PLC that monitors and protects the reactor from dangerous scenarios.
+* **RT**: Co-**r**ou**t**ine. This is used to identify the status of core Lua co-routines on front panels.
+* **RTU**: [Remote Terminal Unit](https://en.wikipedia.org/wiki/Remote_terminal_unit). Provides monitoring to and basic output from a SCADA system, interfacing with various types of devices/controls.
+* **SCADA**: [Supervisory Control and Data Acquisition](https://en.wikipedia.org/wiki/SCADA). An architecture for managing control systems.
+* **SVR**: Supervisor. Abbreviation for the supervisory computer.
+* **UI**: User Interface
 
 ## Terminology
 
@@ -27,7 +35,7 @@ Here are some terms specific to this application in addition to general good-to-
 * **Tripping**: An alarm condition is met but has not met the minimum time before a condition is deemed a problem.
 * **Turbine Trip**: The turbine stops, which prevents heated coolant from being properly cooled. In Mekanism, this would occur when a turbine cannot generate any more energy due to filling its buffer and having no output with any storage for energy left.
 
-You may want to review [this Wikipedia page](https://en.wikipedia.org/wiki/Alarm_management) for details on alarm terminology.
+If you are curious, you can review [this Wikipedia page](https://en.wikipedia.org/wiki/Alarm_management) for details on alarm terminology.
 
 # Software Terms
 
