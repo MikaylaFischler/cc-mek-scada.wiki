@@ -36,9 +36,11 @@ Here are some terms specific to this application in addition to general good-to-
 * **Low Low**: Very Low.
 * **Nominal**: Normal operation. Everything operating as intended.
 * **Ringback**: An indication that an alarm had gone off so that you (the Operator) is aware, even if the alarm condition is no longer met.
+* **SCRAM**: [Emergency] shut-down of a reactor by stopping the fission. In Mekanism and here, it isn't always for an emergency.
 * **Transient**: A change in state from normal operation. Coolant levels dropping or core temperature rising above nominal values would be examples of [transients](https://en.wikipedia.org/wiki/Transient_response).
+* **Trip**: A checked condition had occurred, see 'Tripped'.
 * **Tripped**: An alarm condition has been met and is still met.
-* **Tripping**: An alarm condition is met but has not met the minimum time before a condition is deemed a problem.
+* **Tripping**: Alarm condition(s) is/are met, but has/have not reached the minimum time before the condition(s) is/are deemed a problem.
 * **Turbine Trip**: The turbine stops, which prevents heated coolant from being properly cooled. In Mekanism, this would occur when a turbine cannot generate any more energy due to filling its buffer and having no output with any storage for energy left.
 
 If you are curious, you can review [this Wikipedia page](https://en.wikipedia.org/wiki/Alarm_management) for details on alarm terminology.
