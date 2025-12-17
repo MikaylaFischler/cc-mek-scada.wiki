@@ -8,8 +8,10 @@ The specific error message from the failed function call can be checked. Automat
 
 The PPM provides a `should_terminate()` function that will report if any device had an exception caused by the computer receiving a Terminate interrupt (`ctrl + T` in the computer console usually).
 
-Code for this system can be found within the file `/scada-common/ppm.lua`.
+Code for this system can be found within the file [`/scada-common/ppm.lua`](https://github.com/MikaylaFischler/cc-mek-scada/blob/main/scada-common/ppm.lua).
 
 ### Virtual Devices
 
-Virtual devices can be "mounted" as placeholder, which are utilized by the RTU application when it can't find devices that it was configured to use. Arbitrary functions on both virtual and non-virtual devices can be called without raising exceptions as the `__index` metamethod has been set to handle and log these as a fault as well.
+Virtual devices can be "mounted" as placeholder, which are utilized by the RTU Gateway application when it can't find devices that it was configured to use and by the Reactor PLC when no reactor was found on boot.
+
+Arbitrary functions on both virtual and non-virtual devices can be called without raising exceptions as the `__index` metamethod has been set to handle and log these as a fault as well.
