@@ -8,6 +8,9 @@ It's not a mod, it's ComputerCraft Lua code. It needs at least Mekanism 10.1, wh
 
 Mekanism 10.1 came out for Minecraft 1.16.5, which has CC: Tweaked builds 1.97.0 through 1.101.3. I recommend using at least CC: Tweaked 1.101.3. Any Minecraft versions after 1.16.5 with any newer versions of those two mods will work!
 
+> [!WARNING]
+> There are bugs in various versions of CC: Tweaked and Advanced Peripherals that cause different problems. Please refer to [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Known-Issues) for known issues.
+
 # Common Problems
 
 ### My computers won't connect to each other!
