@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page's documentation and screenshots are currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Some information may be inaccurate.
+
 # Supervisory Computer
 
 Documentation for the setup/configurator of the Supervisor be found on the page for the GUI-based [Supervisor Configurator](Supervisor-Configurator) tool.
