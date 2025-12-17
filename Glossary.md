@@ -6,7 +6,7 @@ Here are some terms specific to this application in addition to general good-to-
 
 * **ACK**: Alarm ACKnowledge. This indicates you (the Operator) understand an alarm occured and would like to stop the audio tone(s).
 * **Auto**: Automatic.
-* **CRD**: Coordinator. Abbreviation for the Coordinator computer.
+* **CRD**: [Coordinator](Coordinator). Abbreviation for the Coordinator computer.
 * **FP**: Front Panel. See [Terminology](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Glossary#terminology).
 * **Hi**: High.
 * **Hi Hi**: Very high.
@@ -22,7 +22,7 @@ Here are some terms specific to this application in addition to general good-to-
 * **RT**: Co-**r**ou**t**ine. This is used to identify the status of core Lua co-routines on front panels.
 * **RTU**: [Remote Terminal Unit](https://en.wikipedia.org/wiki/Remote_terminal_unit). Provides monitoring to and basic output from a SCADA system, interfacing with various types of devices/controls.
 * **SCADA**: [Supervisory Control and Data Acquisition](https://en.wikipedia.org/wiki/SCADA). An architecture for managing control systems.
-* **SVR**: Supervisor. Abbreviation for the supervisory computer.
+* **SVR**: [Supervisor](Supervisor). Abbreviation for the supervisory computer.
 * **UI**: User Interface
 
 ## Terminology
