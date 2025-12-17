@@ -86,23 +86,47 @@ cc-mek-scada/
     themes.lua
   lockbox/
   pocket/
+    config/
+      system.lua
     ui/
+      apps/
+        about.lua
+        alarm.lua
+        comps.lua
+        control.lua
+        facility.lua
+        guide.lua
+        loader.lua
+        process.lua
+        radiation.lua
+        unit.lua
+        waste.lua
       components/
         conn_waiting.lua
-      pages
-        boiler_page.lua
+      pages/
+        dynamic_tank.lua
+        facility_matrix.lua
+        facility_sps.lua
+        guide_section.lua
         home_page.lua
-        reactor_page.lua
-        turbine_page.lua
-        unit_page.lua
+        unit_boiler.lua
+        unit_reactor.lua
+        unit_turbine.lua
+      docs.lua
       main.lua
       style.lua
-    config.lua
+    configure.lua
     iocontrol.lua
+    iorx.lua
     pocket.lua
+    process.lua
     renderer.lua
     startup.lua
+    threads.lua
   reactor-plc/
+    config/
+      check.lua
+      system.lua
     panel/
       front_panel.lua
       style.lua
@@ -113,6 +137,11 @@ cc-mek-scada/
     startup.lua
     threads.lua
   rtu/
+    config/
+      check.lua
+      peripherals.lua
+      redstone.lua
+      system.lua
     dev/
       boilerv_rtu.lua
       dynamicv_rtu.lua
@@ -462,4 +491,81 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
     │   ├── events.lua
     │   ├── flasher.lua
     │   └── themes.lua
+    ├── lockbox/
+    ├── pocket/
+    │   ├── config/
+    │   │   └── system.lua
+    │   ├── ui/
+    │   │   ├── apps/
+    │   │   │   ├── about.lua
+    │   │   │   ├── alarm.lua
+    │   │   │   ├── comps.lua
+    │   │   │   ├── control.lua
+    │   │   │   ├── facility.lua
+    │   │   │   ├── guide.lua
+    │   │   │   ├── loader.lua
+    │   │   │   ├── process.lua
+    │   │   │   ├── radiation.lua
+    │   │   │   ├── unit.lua
+    │   │   │   └── waste.lua
+    │   │   ├── components/
+    │   │   │   └── conn_waiting.lua
+    │   │   ├── pages/
+    │   │   │   ├── dynamic_tank.lua
+    │   │   │   ├── facility_matrix.lua
+    │   │   │   ├── facility_sps.lua
+    │   │   │   ├── guide_section.lua
+    │   │   │   ├── home_page.lua
+    │   │   │   ├── unit_boiler.lua
+    │   │   │   ├── unit_reactor.lua
+    │   │   │   └── unit_turbine.lua
+    │   │   ├── docs.lua
+    │   │   ├── main.lua
+    │   │   └── style.lua
+    │   ├── configure.lua
+    │   ├── iocontrol.lua
+    │   ├── iorx.lua
+    │   ├── pocket.lua
+    │   ├── process.lua
+    │   ├── renderer.lua
+    │   ├── startup.lua
+    │   └── threads.lua
+    ├── reactor-plc/
+    │   ├── config/
+    │   │   ├── check.lua
+    │   │   └── system.lua
+    │   ├── panel/
+    │   │   ├── front_panel.lua
+    │   │   └── style.lua
+    │   ├── configure.lua
+    │   ├── databus.lua
+    │   ├── plc.lua
+    │   ├── renderer.lua
+    │   ├── startup.lua
+    │   └── threads.lua
+    ├── rtu/
+    │   ├── config/
+    │   │   ├── check.lua
+    │   │   ├── peripherals.lua
+    │   │   ├── redstone.lua
+    │   │   └── system.lua
+    │   ├── dev/
+    │   │   ├── boilerv_rtu.lua
+    │   │   ├── dynamicv_rtu.lua
+    │   │   ├── envd_rtu.lua
+    │   │   ├── imatrix_rtu.lua
+    │   │   ├── redstone_rtu.lua
+    │   │   ├── sna_rtu.lua
+    │   │   ├── sps_rtu.lua
+    │   │   └── turbinev_rtu.lua
+    │   ├── panel/
+    │   │   ├── front_panel.lua
+    │   │   └── style.lua
+    │   ├── configure.lua
+    │   ├── databus.lua
+    │   ├── modbus.lua
+    │   ├── renderer.lua
+    │   ├── rtu.lua
+    │   ├── startup.lua
+    │   └── threads.lua
 ```
