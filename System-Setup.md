@@ -1,5 +1,5 @@
 > [!WARNING]
-> This page is currently being updated. Most information should still be accurate.
+> This page's screenshots are currently being updated. Written information has been updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680).
 
 # Facility Setup Guide
 
@@ -210,6 +210,7 @@ The defaults are as follows:
 The Reactor PLC computer requires a minimum of two peripherals, a communications modem and a Fission Reactor Logic Adapter (NOT a Fission Reactor Port).
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/06c4238f-5e4b-4fc8-ba30-6e6914360e07">
+> TODO: IMAGE REQUIRES UPDATING
 
 The Reactor PLC is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on a Reactor PLC.
 
@@ -220,6 +221,7 @@ RTU Gateway computers can connect to many different peripherals. Your machines c
 Additionally, redstone can be put on any side of the computer (bundled and not bundled) or via a redstone relay.
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fb6e681e-49db-4856-9400-1e5f445a4e73">
+> TODO: IMAGE REQUIRES UPDATING
 
 For details on setting up waste control, see [this page](Waste-Setup#valve-setup)!
 
@@ -230,6 +232,7 @@ The RTU Gateway is configured with a [GUI configurator tool](https://github.com/
 The Supervisor computer requires at least one peripheral, a communications modem. This can be attached on any side. No other peripheral connections are required.
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2e33c890-e29b-46f8-8f2c-3ba8ea74deca">
+> TODO: IMAGE REQUIRES UPDATING
 
 The Supervisor is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator). This can be accessed by running `configure` on the Supervisor.
 
@@ -240,34 +243,34 @@ Additional context on facility dynamic tank configuration can be found on that c
 The Coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs one speaker and at least one communications modem.
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0e651fa3-005e-494e-b517-255ea58ce181">
+> TODO: IMAGE REQUIRES UPDATING
 
 The Coordinator is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the Coordinator.
 
-*** PAGE UPDATE PROGRESS 2025.12.17 ***
-
 ## Initial Startup
+> TODO: IMAGES REQUIRE UPDATING
 
-For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTUs perform extensive validation of the config tables, so any errors there will be listed. Please be sure not to duplicate indexes on RTU entries or reactor unit IDs on PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal, log file, and network light). The successful Reactor PLC and RTU Gateway front panels are shown below.
+For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTU Gateways perform extensive validation of the configuration, so any errors there will be listed. Please be sure not to duplicate indexes on RTU entries or reactor unit IDs on Reactor PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal, log file, and network light). The successful Reactor PLC and RTU Gateway front panels are shown below.
 
 <img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e85aef2f-1743-4b9e-b566-83dfd9944420">
 <img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/c698f154-7a47-48f8-9fc6-c4dcd6cb578f">
 
-The supervisor will list out all the connections in scroll boxes or static lists, depending on device type. Tabs and lists allow viewing all the connected types. Computer IDs are included for all devices, which are prefaced with an `@` sign wherever listed (except the coordinator that spells out "COMPUTER".
+The Supervisor will list out all the connections in scroll boxes or static lists, depending on device type. Tabs and lists allow viewing all the connected types. Computer IDs are included for all devices, which are prefaced with an `@` sign wherever listed (except the coordinator that spells out "COMPUTER". The DEV tab will list issues detected with connected devices, helping you find out what is missing or if there are duplicated entries.
 
 <img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b678e07c-230e-4900-8fbe-75d358e83a10">
 <img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bac3e17f-ac56-424f-b33a-093093d7654a">
 
-The coordinator gives a nice fancy output on its main monitor (including a nice little spinny line as it attempts to connect to the supervisor).
+The Coordinator gives a dmesg-esque output on its main monitor (including a fun little spinny line as it attempts to connect to the Supervisor).
 
 <img width="830" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3eed32ae-4ba0-430e-a37a-de25baef1138">
 
-Once everything's booted and connected, then you should be ready to go!
+Once everything's booted and connected, you should be ready to go!
 
 ![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6b8297a4-9607-4462-bcb2-cf085797ecf1)
 
 ### Setup Failures
 
-If your devices never connect and network lights stay off, check out [this page](FAQ-and-Common-Problems#my-computers-wont-connect-to-each-other). If you get a yellow light (or NT VERSION light) on any devices, make sure everything is up-to-date. If you see an orange light (or NT COLLISION) on the Reactor PLC, make sure none of your reactor PLC's have the same unit ID.
+If your devices never connect and network lights stay off, check out [this page](FAQ-and-Common-Problems#my-computers-wont-connect-to-each-other). If you get a yellow light (or NT VERSION light) on any devices, make sure everything is up-to-date. If you see an orange light (or NT COLLISION) on the Reactor PLC, make sure none of your Reactor PLC's have the same unit ID.
 
 | Wrong Version | Duplicate Unit ID |
 | --- | --- |
