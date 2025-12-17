@@ -42,7 +42,7 @@
    1. [Coordinator Computer](Coordinator)
    1. [Pocket](Pocket)
 3. **Notable System Components**
-   1. [Coroutine Threading](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
+   1. [Co-routine Threading](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
    1. [Project File Layout/Overview](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Project-Files)
    1. [PPM - Protected Peripherals Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM)
    1. [RSIO - Redstone I/O](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RSIO)
