@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page's documentation and screenshots are currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680).
+
 # Reactor Programmable Logic Controller
 
 Unlike the RTU Gateways, this device both provides an interface to a peripheral (the reactor) to the Supervisor, but also takes actions on its own. This application provides:
