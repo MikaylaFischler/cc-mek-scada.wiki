@@ -412,15 +412,15 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 ```
 
 ```
-cc-mek-scada/
-├── coordinator/
-│   ├── config/
-│   │   ├── facility.lua
-│   │   ├── hmi.lua
-│   │   └── system.lua
-│   ├── session/
-│   │   ├── apisessions.lua
-│   │   └── pocket.lua
+cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
+├── coordinator/                        = Coordinator application
+│   ├── config/                         = Coordinator configurator sections
+│   │   ├── facility.lua                - facility configuration management
+│   │   ├── hmi.lua                     - HMI (human machine interface) configuration management
+│   │   └── system.lua                  - system configuration management
+│   ├── session/                        = Coordinator device sessions
+│   │   ├── apisessions.lua             - session manager for API
+│   │   └── pocket.lua                  - pocket API session
 │   ├── ui/
 │   │   ├── components/
 │   │   │   ├── boiler.lua
