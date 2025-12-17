@@ -1,7 +1,7 @@
-# Pocket Computer
-
 > [!WARNING]
-> The pocket application is currently in an alpha state, so its documentation is sparse. No setup information for it is currently available on the setup page, but the configuration process is the same as the other devices.
+> This page's documentation and screenshots are currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Some information may be inaccurate.
+
+# Pocket Computer
 
 ## Main Applications
 
