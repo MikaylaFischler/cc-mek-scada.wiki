@@ -423,215 +423,215 @@ cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
 │   │   └── pocket.lua                  - Pocket API session
 │   ├── ui/                             = Coordinator UI definitions
 │   │   ├── components/                 = Coordinator UI componenets
-│   │   │   ├── boiler.lua              - 
-│   │   │   ├── imatrix.lua             -
-│   │   │   ├── pkt_entry.lua           -
-│   │   │   ├── process_ctl.lua         -
-│   │   │   ├── reactor.lua             -
-│   │   │   ├── turbine.lua             -
-│   │   │   ├── unit_detail.lua         -
-│   │   │   ├── unit_flow.lua           -
-│   │   │   └── unit_overview.lua       -
-│   │   ├── layout/                     =
-│   │   │   ├── flow_view.lua           -
-│   │   │   ├── front_panel.lua         -
-│   │   │   ├── main_view.lua           -
-│   │   │   └── unit_view.lua           -
-│   │   ├── pgi.lua                     -
-│   │   └── style.lua                   -
-│   ├── configure.lua                   -
-│   ├── coordinator.lua                 -
-│   ├── iocontrol.lua                   -
-│   ├── process.lua                     -
-│   ├── renderer.lua                    -
-│   ├── sounder.lua                     -
-│   ├── startup.lua                     -
-│   └── threads.lua                     -
-├── graphics/                           =
-│   ├── elements/                       =
-│   │   ├── animations/                 =
-│   │   │   └── Waiting.lua             -
-│   │   ├── controls/                   =
-│   │   │   ├── App.lua                 -
-│   │   │   ├── Checkbox.lua            -
-│   │   │   ├── HazardButton.lua        -
-│   │   │   ├── MultiButton.lua         -
-│   │   │   ├── NumericSpinbox.lua      -
-│   │   │   ├── PushButton.lua          -
-│   │   │   ├── Radio2D.lua             -
-│   │   │   ├── RadioButton.lua         -
-│   │   │   ├── Sidebar.lua             -
-│   │   │   ├── SwitchButton.lua        -
-│   │   │   └── TabBar.lua              -
-│   │   ├── form/                       =
-│   │   │   ├── NumberField.lua         -
-│   │   │   └── TextField.lua           -
-│   │   ├── indicators/                 =
-│   │   │   ├── AlarmLight.lua          -
-│   │   │   ├── CoreMap.lua             -
-│   │   │   ├── DataIndicator.lua       -
-│   │   │   ├── HorizontalBar.lua       -
-│   │   │   ├── IconIndicator.lua       -
-│   │   │   ├── IndicatorLight.lua      -
-│   │   │   ├── LED.lua                 -
-│   │   │   ├── LEDPair.lua             -
-│   │   │   ├── PowerIndicator.lua      -
-│   │   │   ├── RGBLED.lua              -
-│   │   │   ├── RadIndicator.lua        -
-│   │   │   ├── SignalBar.lua           -
-│   │   │   ├── StateIndicator.lua      -
-│   │   │   ├── TriIndicatorLight.lua   -
-│   │   │   └── VerticalBar.lua         -
-│   │   ├── AppMultiPane.lua            -
-│   │   ├── ColorMap.lua                -
-│   │   ├── DisplayBox.lua              -
-│   │   ├── Div.lua                     -
-│   │   ├── ListBox.lua                 -
-│   │   ├── MultiPane.lua               -
-│   │   ├── PipeNetwork.lua             -
-│   │   ├── Rectangle.lua               -
-│   │   ├── TextBox.lua                 -
-│   │   └── Tiling.lua                  -
-│   ├── core.lua                        -
-│   ├── element.lua                     -
-│   ├── events.lua                      -
-│   ├── flasher.lua                     -
-│   └── themes.lua                      -
-├── lockbox/                            =
-├── pocket/                             =
-│   ├── config/                         =
-│   │   └── system.lua                  -
-│   ├── ui/                             =
-│   │   ├── apps/                       =
-│   │   │   ├── about.lua               -
-│   │   │   ├── alarm.lua               -
-│   │   │   ├── comps.lua               -
-│   │   │   ├── control.lua             -
-│   │   │   ├── facility.lua            -
-│   │   │   ├── guide.lua               -
-│   │   │   ├── loader.lua              -
-│   │   │   ├── process.lua             -
-│   │   │   ├── radiation.lua           -
-│   │   │   ├── unit.lua                -
-│   │   │   └── waste.lua               -
-│   │   ├── components/                 =
-│   │   │   └── conn_waiting.lua        -
-│   │   ├── pages/                      =
-│   │   │   ├── dynamic_tank.lua        -
-│   │   │   ├── facility_matrix.lua     -
-│   │   │   ├── facility_sps.lua        -
-│   │   │   ├── guide_section.lua       -
-│   │   │   ├── home_page.lua           -
-│   │   │   ├── unit_boiler.lua         -
-│   │   │   ├── unit_reactor.lua        -
-│   │   │   └── unit_turbine.lua        -
-│   │   ├── docs.lua                    -
-│   │   ├── main.lua                    -
-│   │   └── style.lua                   -
-│   ├── configure.lua                   -
-│   ├── iocontrol.lua                   -
-│   ├── iorx.lua                        -
-│   ├── pocket.lua                      -
-│   ├── process.lua                     -
-│   ├── renderer.lua                    -
-│   ├── startup.lua                     -
-│   └── threads.lua                     -
-├── reactor-plc/                        =
-│   ├── config/                         =
-│   │   ├── check.lua                   -
-│   │   └── system.lua                  -
-│   ├── panel/                          =
-│   │   ├── front_panel.lua             -
-│   │   └── style.lua                   -
-│   ├── configure.lua                   -
-│   ├── databus.lua                     -
-│   ├── plc.lua                         -
-│   ├── renderer.lua                    -
-│   ├── startup.lua                     -
-│   └── threads.lua                     -
-├── rtu/                                =
-│   ├── config/                         =
-│   │   ├── check.lua                   -
-│   │   ├── peripherals.lua             -
-│   │   ├── redstone.lua                -
-│   │   └── system.lua                  -
-│   ├── dev/                            =
-│   │   ├── boilerv_rtu.lua             -
-│   │   ├── dynamicv_rtu.lua            -
-│   │   ├── envd_rtu.lua                -
-│   │   ├── imatrix_rtu.lua             -
-│   │   ├── redstone_rtu.lua            -
-│   │   ├── sna_rtu.lua                 -
-│   │   ├── sps_rtu.lua                 -
-│   │   └── turbinev_rtu.lua            -
-│   ├── panel/                          =
-│   │   ├── front_panel.lua             -
-│   │   └── style.lua                   -
-│   ├── configure.lua                   -
-│   ├── databus.lua                     -
-│   ├── modbus.lua                      -
-│   ├── renderer.lua                    -
-│   ├── rtu.lua                         -
-│   ├── startup.lua                     -
-│   └── threads.lua                     -
-├── scada-common/                       =
-│   ├── audio.lua                       -
-│   ├── comms.lua                       -
-│   ├── constants.lua                   -
-│   ├── crash.lua                       -
-│   ├── log.lua                         -
-│   ├── mqueue.lua                      -
-│   ├── network.lua                     -
-│   ├── ppm.lua                         -
-│   ├── psil.lua                        -
-│   ├── rsio.lua                        -
-│   ├── tcd.lua                         -
-│   ├── types.lua                       -
-│   └── util.lua                        -
-├── supervisor/                         =
-│   ├── config/                         =
-│   │   ├── facility.lua                -
-│   │   └── system.lua                  -
-│   ├── panel/                          =
-│   │   ├── components/                 =
-│   │   │   ├── chk_entry.lua           -
-│   │   │   ├── pdg_entry.lua           -
-│   │   │   └── rtu_entry.lua           -
-│   │   ├── front_panel.lua             -
-│   │   ├── pgi.lua                     -
-│   │   └── style.lua                   -
-│   ├── session/                        =
-│   │   ├── rtu/                        =
-│   │   │   ├── boilerv.lua             -
-│   │   │   ├── dynamicv.lua            -
-│   │   │   ├── envd.lua                -
-│   │   │   ├── imatrix.lua             -
-│   │   │   ├── qtypes.lua              -
-│   │   │   ├── redstone.lua            -
-│   │   │   ├── sna.lua                 -
-│   │   │   ├── sps.lua                 -
-│   │   │   ├── turbinev.lua            -
-│   │   │   ├── txnctrl.lua             -
-│   │   │   └── unit_session.lua        -
-│   │   ├── coordinator.lua             -
-│   │   ├── plc.lua                     -
-│   │   ├── pocket.lua                  -
-│   │   ├── rsctl.lua                   -
-│   │   ├── rtu.lua                     -
-│   │   ├── svqtypes.lua                -
-│   │   └── svsessions.lua              -
-│   ├── alarm_ctl.lua                   -
-│   ├── configure.lua                   -
-│   ├── databus.lua                     -
-│   ├── facility.lua                    -
-│   ├── facility_update.lua             -
-│   ├── renderer.lua                    -
-│   ├── startup.lua                     -
-│   ├── supervisor.lua                  -
-│   ├── unit.lua                        -
-│   └── unit_logic.lua                  -
-├── ccmsi.lua                           -
-├── configure.lua                       -
-├── initenv.lua                         -
-└── startup.lua                         -
+│   │   │   ├── boiler.lua              - boiler display for overview
+│   │   │   ├── imatrix.lua             - induction matrix display on main screen
+│   │   │   ├── pkt_entry.lua           - 
+│   │   │   ├── process_ctl.lua         - 
+│   │   │   ├── reactor.lua             - 
+│   │   │   ├── turbine.lua             - 
+│   │   │   ├── unit_detail.lua         - 
+│   │   │   ├── unit_flow.lua           - 
+│   │   │   └── unit_overview.lua       - 
+│   │   ├── layout/                     = 
+│   │   │   ├── flow_view.lua           - 
+│   │   │   ├── front_panel.lua         - 
+│   │   │   ├── main_view.lua           - 
+│   │   │   └── unit_view.lua           - 
+│   │   ├── pgi.lua                     - 
+│   │   └── style.lua                   - 
+│   ├── configure.lua                   - 
+│   ├── coordinator.lua                 - 
+│   ├── iocontrol.lua                   - 
+│   ├── process.lua                     - 
+│   ├── renderer.lua                    - 
+│   ├── sounder.lua                     - 
+│   ├── startup.lua                     - 
+│   └── threads.lua                     - 
+├── graphics/                           = 
+│   ├── elements/                       = 
+│   │   ├── animations/                 = 
+│   │   │   └── Waiting.lua             - 
+│   │   ├── controls/                   = 
+│   │   │   ├── App.lua                 - 
+│   │   │   ├── Checkbox.lua            - 
+│   │   │   ├── HazardButton.lua        - 
+│   │   │   ├── MultiButton.lua         - 
+│   │   │   ├── NumericSpinbox.lua      - 
+│   │   │   ├── PushButton.lua          - 
+│   │   │   ├── Radio2D.lua             - 
+│   │   │   ├── RadioButton.lua         - 
+│   │   │   ├── Sidebar.lua             - 
+│   │   │   ├── SwitchButton.lua        - 
+│   │   │   └── TabBar.lua              - 
+│   │   ├── form/                       = 
+│   │   │   ├── NumberField.lua         - 
+│   │   │   └── TextField.lua           - 
+│   │   ├── indicators/                 = 
+│   │   │   ├── AlarmLight.lua          - 
+│   │   │   ├── CoreMap.lua             - 
+│   │   │   ├── DataIndicator.lua       - 
+│   │   │   ├── HorizontalBar.lua       - 
+│   │   │   ├── IconIndicator.lua       - 
+│   │   │   ├── IndicatorLight.lua      - 
+│   │   │   ├── LED.lua                 - 
+│   │   │   ├── LEDPair.lua             - 
+│   │   │   ├── PowerIndicator.lua      - 
+│   │   │   ├── RGBLED.lua              - 
+│   │   │   ├── RadIndicator.lua        - 
+│   │   │   ├── SignalBar.lua           - 
+│   │   │   ├── StateIndicator.lua      - 
+│   │   │   ├── TriIndicatorLight.lua   - 
+│   │   │   └── VerticalBar.lua         - 
+│   │   ├── AppMultiPane.lua            - 
+│   │   ├── ColorMap.lua                - 
+│   │   ├── DisplayBox.lua              - 
+│   │   ├── Div.lua                     - 
+│   │   ├── ListBox.lua                 - 
+│   │   ├── MultiPane.lua               - 
+│   │   ├── PipeNetwork.lua             - 
+│   │   ├── Rectangle.lua               - 
+│   │   ├── TextBox.lua                 - 
+│   │   └── Tiling.lua                  - 
+│   ├── core.lua                        - 
+│   ├── element.lua                     - 
+│   ├── events.lua                      - 
+│   ├── flasher.lua                     - 
+│   └── themes.lua                      - 
+├── lockbox/                            = 
+├── pocket/                             = 
+│   ├── config/                         = 
+│   │   └── system.lua                  - 
+│   ├── ui/                             = 
+│   │   ├── apps/                       = 
+│   │   │   ├── about.lua               - 
+│   │   │   ├── alarm.lua               - 
+│   │   │   ├── comps.lua               - 
+│   │   │   ├── control.lua             - 
+│   │   │   ├── facility.lua            - 
+│   │   │   ├── guide.lua               - 
+│   │   │   ├── loader.lua              - 
+│   │   │   ├── process.lua             - 
+│   │   │   ├── radiation.lua           - 
+│   │   │   ├── unit.lua                - 
+│   │   │   └── waste.lua               - 
+│   │   ├── components/                 = 
+│   │   │   └── conn_waiting.lua        - 
+│   │   ├── pages/                      = 
+│   │   │   ├── dynamic_tank.lua        - 
+│   │   │   ├── facility_matrix.lua     - 
+│   │   │   ├── facility_sps.lua        - 
+│   │   │   ├── guide_section.lua       - 
+│   │   │   ├── home_page.lua           - 
+│   │   │   ├── unit_boiler.lua         - 
+│   │   │   ├── unit_reactor.lua        - 
+│   │   │   └── unit_turbine.lua        - 
+│   │   ├── docs.lua                    - 
+│   │   ├── main.lua                    - 
+│   │   └── style.lua                   - 
+│   ├── configure.lua                   - 
+│   ├── iocontrol.lua                   - 
+│   ├── iorx.lua                        - 
+│   ├── pocket.lua                      - 
+│   ├── process.lua                     - 
+│   ├── renderer.lua                    - 
+│   ├── startup.lua                     - 
+│   └── threads.lua                     - 
+├── reactor-plc/                        = 
+│   ├── config/                         = 
+│   │   ├── check.lua                   - 
+│   │   └── system.lua                  - 
+│   ├── panel/                          = 
+│   │   ├── front_panel.lua             - 
+│   │   └── style.lua                   - 
+│   ├── configure.lua                   - 
+│   ├── databus.lua                     - 
+│   ├── plc.lua                         - 
+│   ├── renderer.lua                    - 
+│   ├── startup.lua                     - 
+│   └── threads.lua                     - 
+├── rtu/                                = 
+│   ├── config/                         = 
+│   │   ├── check.lua                   - 
+│   │   ├── peripherals.lua             - 
+│   │   ├── redstone.lua                - 
+│   │   └── system.lua                  - 
+│   ├── dev/                            = 
+│   │   ├── boilerv_rtu.lua             - 
+│   │   ├── dynamicv_rtu.lua            - 
+│   │   ├── envd_rtu.lua                - 
+│   │   ├── imatrix_rtu.lua             - 
+│   │   ├── redstone_rtu.lua            - 
+│   │   ├── sna_rtu.lua                 - 
+│   │   ├── sps_rtu.lua                 - 
+│   │   └── turbinev_rtu.lua            - 
+│   ├── panel/                          = 
+│   │   ├── front_panel.lua             - 
+│   │   └── style.lua                   - 
+│   ├── configure.lua                   - 
+│   ├── databus.lua                     - 
+│   ├── modbus.lua                      - 
+│   ├── renderer.lua                    - 
+│   ├── rtu.lua                         - 
+│   ├── startup.lua                     - 
+│   └── threads.lua                     - 
+├── scada-common/                       = 
+│   ├── audio.lua                       - 
+│   ├── comms.lua                       - 
+│   ├── constants.lua                   - 
+│   ├── crash.lua                       - 
+│   ├── log.lua                         - 
+│   ├── mqueue.lua                      - 
+│   ├── network.lua                     - 
+│   ├── ppm.lua                         - 
+│   ├── psil.lua                        - 
+│   ├── rsio.lua                        - 
+│   ├── tcd.lua                         - 
+│   ├── types.lua                       - 
+│   └── util.lua                        - 
+├── supervisor/                         = 
+│   ├── config/                         = 
+│   │   ├── facility.lua                - 
+│   │   └── system.lua                  - 
+│   ├── panel/                          = 
+│   │   ├── components/                 = 
+│   │   │   ├── chk_entry.lua           - 
+│   │   │   ├── pdg_entry.lua           - 
+│   │   │   └── rtu_entry.lua           - 
+│   │   ├── front_panel.lua             - 
+│   │   ├── pgi.lua                     - 
+│   │   └── style.lua                   - 
+│   ├── session/                        = 
+│   │   ├── rtu/                        = 
+│   │   │   ├── boilerv.lua             - 
+│   │   │   ├── dynamicv.lua            - 
+│   │   │   ├── envd.lua                - 
+│   │   │   ├── imatrix.lua             - 
+│   │   │   ├── qtypes.lua              - 
+│   │   │   ├── redstone.lua            - 
+│   │   │   ├── sna.lua                 - 
+│   │   │   ├── sps.lua                 - 
+│   │   │   ├── turbinev.lua            - 
+│   │   │   ├── txnctrl.lua             - 
+│   │   │   └── unit_session.lua        - 
+│   │   ├── coordinator.lua             - 
+│   │   ├── plc.lua                     - 
+│   │   ├── pocket.lua                  - 
+│   │   ├── rsctl.lua                   - 
+│   │   ├── rtu.lua                     - 
+│   │   ├── svqtypes.lua                - 
+│   │   └── svsessions.lua              - 
+│   ├── alarm_ctl.lua                   - 
+│   ├── configure.lua                   - 
+│   ├── databus.lua                     - 
+│   ├── facility.lua                    - 
+│   ├── facility_update.lua             - 
+│   ├── renderer.lua                    - 
+│   ├── startup.lua                     - 
+│   ├── supervisor.lua                  - 
+│   ├── unit.lua                        - 
+│   └── unit_logic.lua                  - 
+├── ccmsi.lua                           - 
+├── configure.lua                       - 
+├── initenv.lua                         - 
+└── startup.lua                         - 
 ```
