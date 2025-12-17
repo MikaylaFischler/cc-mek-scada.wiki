@@ -1,6 +1,6 @@
 # Redstone Waste Routing Control
 
-In order to produce plutonium, polonium, and antimatter pellets, 4 'valves' are required. Note that the term 'valves' in this project, excluding multiblock valves, refers to redstone sensitive pressurized tubes and mechanical pipes. Those can be made redstone sensitive by right-clicking them with a Mekanism Configurator.
+In order to produce plutonium, polonium, and antimatter pellets, 4 'valves' are required. The term 'valves' used in this project, excluding multiblock valves, refers to redstone sensitive pressurized tubes or mechanical pipes. Those can be made redstone sensitive by right-clicking them with a Mekanism Configurator.
 
 The redstone outputs used for waste routing are as follows: `WASTE_PU` (waste plutonium pellets), `WASTE_PO` (waste polonium), `WASTE_AM` (waste anti-matter pellets), `WASTE_POPL` (waste polonium pellets).
 
@@ -15,7 +15,10 @@ The redstone outputs used for waste routing are as follows: `WASTE_PU` (waste pl
 
 ### Valve Setup
 
-The valve positions are shown below. Redstone valve outputs are active low, meaning that they apply a redstone signal when the valve is supposed to be closed. Redstone sensitive Mekanism pipes allow flow when no redstone signal is applied, so this "active low" state means it allows flow when the RTU outputs no redstone signal. Position the redstone outputs in the locations of the diagonal labelled lines shown below in order to correctly route waste. For setups missing certain parts of the production, valves can be omitted.
+The valve positions are shown below. Redstone valve outputs are active low, meaning that they apply a redstone signal when the valve is supposed to be closed. Redstone sensitive Mekanism pipes allow flow when no redstone signal is applied, so this "active low" state means it allows flow when the RTU outputs no redstone signal. Position the redstone outputs in the locations of the diagonal labelled lines shown below in order to correctly route waste. For setups missing certain parts of the production, certain valves can be omitted as described in the previous section.
+
+> [!TIP]
+> If you have a non-standard redstone setup, you can manually invert redstone outputs to change these to active high in the RTU Gateway Configurator.
 
 <img width="710" alt="image" src="https://user-images.githubusercontent.com/2926271/221696823-0cc913b9-584a-4151-85bb-77150eeb4827.png">
 
@@ -23,7 +26,9 @@ Below is an example with bundled control using the Immersive Engineering mod. Re
 
 <img width="710" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9a6e9600-2be4-45df-a2c2-c8796c2ff84b">
 
-Note that is a Redstone Interface Connector on the computer, then Redstone Connectors on the pipes. Pipes are right clicked with a configurator to set them as redstone-sensitive, then an Immersive Engineering screwdriver is used to configure the colors of the connectors and set them as outputs.
+It is important with Immersive Engineering to place a Redstone Interface Connector on the computer and Redstone Connectors on the pipes. Redstone Connectors on a computer will not be able to transmit bundled signals.
+
+Pipes are right clicked with a Mekanism Configurator to set them to be redstone sensitive, then an Immersive Engineering screwdriver is used to configure the colors of the connectors and set them as outputs (they default to inputs).
 
 <img width="600" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e721b93c-ed75-4122-ad1c-45a1ec689ac8">
 <img width="600" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/65af8341-bfb5-49ef-aa2a-0e95e3e486d4">
