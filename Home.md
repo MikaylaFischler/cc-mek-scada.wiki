@@ -10,6 +10,9 @@ Welcome to the cc-mek-scada wiki!
 
 [`System Setup`](wiki/System-Setup) [`RTU Configuration`](wiki/RTU-Gateway-Configurator) [`FAQ/Common Problems`](FAQ-and-Common-Problems) [`Redstone`](wiki/RSIO) [`Annunciator Panels`](wiki/Annunciator-Panels) [`Alarms`](wiki/Alarms) [`View Screens`](wiki/System-Views)
 
+> [!TIP]
+> Setup guides for the devices can be found in this [YouTube playlist](https://www.youtube.com/playlist?list=PLPTRLQjcSlD1cbCCdECJIZGFbLwicCzFm).
+
 ### [Join](https://discord.gg/R9NSCkhcwt) the Discord!
 
 ![Discord](https://img.shields.io/discord/1129075839288496259)
