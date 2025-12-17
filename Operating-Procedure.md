@@ -140,17 +140,17 @@ Generation rate mode attempts to produce a set amount of MFE/t from the assigned
 
 At a facility level, the process control system monitors for the following alarm conditions and takes the listed actions:
 
-* [Critical level unit alarm](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#critical-alarms) -> assigned unit SCRAM, no automatic resume
-* Facility radiation detected (≥ 10 µSv/hr) -> assigned unit SCRAM, no automatic resume
-* Induction matrix disconnection -> assigned unit SCRAM until it is reconnected, then RESET and resume
-* Induction matrix high charge (100%) -> assigned unit SCRAM until charge lowers below re-activation threshold (< 95%), then RESET and resume
-* Generation fault (assigned units in generation mode become not ready/degraded) -> SCRAM then RESET assigned reactors, wait for all units to be ready again, then fully restart generation mode (starting with ramp)
+* [Critical level unit alarm](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#critical-alarms) → assigned unit SCRAM, no automatic resume
+* Facility radiation detected (≥ 10 µSv/hr) → assigned unit SCRAM, no automatic resume
+* Induction matrix disconnection → assigned unit SCRAM until it is reconnected, then RESET and resume
+* Induction matrix high charge (100%) → assigned unit SCRAM until charge lowers below re-activation threshold (< 95%), then RESET and resume
+* Generation fault (assigned units in generation mode become not ready/degraded) → SCRAM then RESET assigned reactors, wait for all units to be ready again, then fully restart generation mode (starting with ramp)
 
 #### Unit Safety Checks
 
 Each unit that is running in automatic mode (whether in standby or active) performs the following alarm checks and SCRAMs if any are tripped:
 
-* Check for [urgent and higher priority level alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#urgent-alarms) -> SCRAM, once condition is no longer met, facility process control will be responsible for RPS RESET
+* Check for [urgent and higher priority level alarms](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#urgent-alarms) → SCRAM, once condition is no longer met, facility process control will be responsible for RPS RESET
 
 #### Emergency Coolant Control
 
