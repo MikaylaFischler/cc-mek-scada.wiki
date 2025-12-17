@@ -168,7 +168,7 @@ The installation manifest file includes size information that allows the install
 If there is not enough space for a requested update, it will prompt for a mode that will delete/replace files one by one. If this is interrupted, the installation may be corrupt and should not be used until a successful update is completed.
 
 > [!WARNING]
-> Installation and updating will not delete your existing configurations. Un-installating an application will delete them.
+> Installation and updating will not delete your existing configurations. Uninstalling an application will delete them.
 
 ### Installation
 
