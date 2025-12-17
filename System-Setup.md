@@ -136,49 +136,61 @@ To connect Mekanism machines to PLCs and RTU Gateways, you can put a computer di
 
 **When connecting to Mekanism machines, if the multiblock you are interacting with has a Logic Adapter (e.g. Fission Reactor Logic Adapater), you need to connect to that. Otherwise, connect to a Port (e.g. Induction Port, SPS Port) or a Valve (e.g. Boiler Valve, Turbine Valve, Dynamic Tank Valve).** If it isn't a multiblock, you can just put the modem/computer next to the device on most sides, just not on top of a Solar Neutron Activator, as it will prevent it from getting sunlight.
 
-*** PAGE UPDATE PROGRESS 2025.12.16 ***
-
 ## Application Installation
 
-This project has a whole lot of files, so the typical use of a single `wget` or pastbin download is not reasonable. Therefore, a single file installation program is available titled `ccmsi.lua` (cc-mek-scada installer). The installation process pulls down a file called `install_manifest.json`. Do not delete this. It is required for updating or uninstalling an already installed application.
+Due to the size of the applications, a single file installation program is available titled `ccmsi.lua` (cc-mek-scada installer) that can download all the application files. The installation process pulls down a file called `install_manifest.json`. Do not delete this, as it is required for updating or uninstalling an already installed application.
 
 > [!IMPORTANT]
-> If you don't have HTTP enabled, you will not be able to use this installer. It is highly recommended to enable this in the ComputerCraft config, but if you cannot, you will need to try [alternative installation strategies](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alternative-Installation-Strategies), the easiest of which (as of v1.8.18-beta) is dragging over bundled lua files. See the releases for details. More will be added here soon.
+> If you don't have HTTP enabled, you will not be able to use this installer. It is highly recommended to enable this in the ComputerCraft config. Otherwise, you will need to use [alternative installation strategies](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alternative-Installation-Strategies).
 
 - To download the installer from GitHub using `wget`, use this command: `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
 - To download the installer from pastebin, use this command: `pastebin get sqUN6VUb ccmsi.lua`
 
-`ccmsi` or `ccmsi help` (or an invalid command) will display this following help information. 
+`ccmsi`, `ccmsi help`, or an invalid command will display this following help information.
 
 <img width="476" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f5eb23b2-78e0-4d73-9e19-0f65b48cf1f6">
+> TODO: IMAGE REQUIRES UPDATING
 
-Note that the tag/branch should generally be left alone as `main` would provide the most up-to-date released code. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Note that running development code is not recommended unless you are helping test something or are okay with the risks of running unreleased code (app crashes for example).
+Note that the tag/branch should generally be left alone as `main` provides the latest stable release. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Note that running development code has a higher risk of encountering bugs or incomplete features.
 
 <img width="476" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d24e166a-698f-438b-8cc3-67a7756c6ac4">
+> TODO: IMAGE REQUIRES UPDATING
 <img width="479" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d32fdf4a-c0da-4f4a-a3d2-839fc1b59163">
+> TODO: IMAGE REQUIRES UPDATING
 
 ### Storage Requirements
 
-The installation manifest file includes size information that allows the installer to verify there is sufficient space for installation. By default, files are downloaded to a temporary directory before copying them in in the case a network error interrupts the process. This would leave the current application intact.
+The installation manifest file includes size information that allows the installer to verify there is sufficient space for installation. By default, files are downloaded to a temporary directory before copying them in the case a network error interrupts the process. This would leave the current application intact.
 
 > [!NOTE]
 > By default, ComputerCraft computers have 1 MB of space available.
 
-If there is not space and an update is requested, the user has the option to try deleting/replacing files one by one. If this fails in the end, the installation may be corrupt and should not be used until an update is successful. If there isn't space, it's generally best to just delete the log file.
+If there is not enough space for a requested update, it will prompt for a mode that will delete/replace files one by one. If this is interrupted, the installation may be corrupt and should not be used until a successful update is completed.
+
+> [!WARNING]
+> Installation and updating will not delete your existing configurations. Un-installating an application will delete them.
 
 ### Installation
 
-Following the help info shown above, a command like `ccmsi install reactor-plc` would install the reactor PLC application. Installation overwrites any existing config file. Only one application can be installed at any one time.
+A command such as `ccmsi install reactor-plc` would install the respective application, which in that example is the Reactor PLC software.  Only one application can be installed at any one time.
 
 ### Updating
 
-Following the help info shown above, a command like `ccmsi update reactor-plc` would update the reactor PLC application. Updating does not touch the existing config file or the log file. If configuration options have changed in terms of the architecture, then there should be a warning about the config missing a field on startup. Also note that `update` will only update application components that are found to have newer versions.
+The easiest way to perform an update is `ccmsi update` which will automatically determine the installed application then update it. A command such as `ccmsi update reactor-plc` would specifically update the Reactor PLC application or fail if it isn't found.
 
-Additionally, the installer itself can be updating using `ccmsi update installer`. This is the only operation that 'installer' is a valid parameter to.
+The installer itself can be updating using `ccmsi update installer`. This is the only operation that 'installer' is a valid parameter to. If a new installer is found when installing/updating an application, you will be asked if you want to update it first. You'll need to retry that other install/update after the installer is updated.
+
+If configuration options have changed, there will be a warning about a problem with the configuration on startup. You will have not lost configurations, you just need to proceed through it to fill out new information.
+
+`update` will only update application components that are found to have newer versions.
 
 ### Uninstalling
 
-Applications can be uninstalled with `ccmsi uninstall <app>` where app is the application name. This deletes all application files, including the config and log files.
+Applications can be uninstalled with `ccmsi uninstall`. You may also specify the app with a command such as `ccmsi uninstall reactor-plc`, which would uninstall the Reactor PLC application or fail if it isn't found.
+
+Uninstalling deletes all application files, **including the configuration and log files**.
+
+*** PAGE UPDATE PROGRESS 2025.12.16 ***
 
 ## Device Setup and Configuration
 
