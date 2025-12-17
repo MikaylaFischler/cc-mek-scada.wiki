@@ -3,14 +3,19 @@ This project is a configurable ComputerCraft SCADA system for multi-reactor cont
 
 Welcome to the cc-mek-scada wiki!
 
-[`System Setup`](wiki/System-Setup) [`RTU Configuration`](wiki/RTU-Gateway-Configurator) [`FAQ/Common Problems`](FAQ-and-Common-Problems) [`Redstone`](wiki/RSIO) [`Annunciator Panels`](wiki/Annunciator-Panels) [`Alarms`](wiki/Alarms) [`View Screens`](wiki/System-Views)
+> [!WARNING]
+> Most of the information on this wiki is still accurate, but as part of #680 it is being combed through and updated with new screenshots and new feature information.
 
-<!--<img width="1274" alt="image" src="https://user-images.githubusercontent.com/2926271/221392236-611d0db6-0fb9-45bd-9cc4-721b7913a494.png">-->
-<img width="1124" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/38b35099-cecc-4bff-98bc-96b0b3e74abd">
+### Helpful Shortcuts
+
+[`System Setup`](wiki/System-Setup) [`RTU Configuration`](wiki/RTU-Gateway-Configurator) [`FAQ/Common Problems`](FAQ-and-Common-Problems) [`Redstone`](wiki/RSIO) [`Annunciator Panels`](wiki/Annunciator-Panels) [`Alarms`](wiki/Alarms) [`View Screens`](wiki/System-Views)
 
 ### [Join](https://discord.gg/R9NSCkhcwt) the Discord!
 
 ![Discord](https://img.shields.io/discord/1129075839288496259)
+
+<!--<img width="1274" alt="image" src="https://user-images.githubusercontent.com/2926271/221392236-611d0db6-0fb9-45bd-9cc4-721b7913a494.png">-->
+<img width="1124" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/38b35099-cecc-4bff-98bc-96b0b3e74abd">
 
 ## Released Component Versions
 
