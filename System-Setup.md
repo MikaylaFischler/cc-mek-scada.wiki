@@ -213,37 +213,37 @@ The Reactor PLC computer requires a minimum of two peripherals, a communications
 
 The Reactor PLC is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on a Reactor PLC.
 
-*** PAGE UPDATE PROGRESS 2025.12.16 ***
-
 ### RTU Gateway Setup
 
-Your RTU gateway computers can connect to a multitude of different peripherals. These devices can be split across multiple RTUs or, depending on how many you have, just all be on one. Shown below are the different peripherals that can be connected. You can connect more than one of each to an RTU gateway, as you'll have to assign them all (except speakers) in the configuration.
+RTU Gateway computers can connect to many different peripherals. Your machines can be split across multiple RTU Gateways or just one if you don't have too many. Shown below are the different peripherals that can be connected. You can connect more than one of each to an RTU Gateway, as you'll assign them all (except speakers) in the configuration.
 
-Additionally, redstone can be put on any side of the computer (bundled and not bundled).
+Additionally, redstone can be put on any side of the computer (bundled and not bundled) or via a redstone relay.
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fb6e681e-49db-4856-9400-1e5f445a4e73">
 
 For details on setting up waste control, see [this page](Waste-Setup#valve-setup)!
 
-The RTU gateway uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator). This can be accessed by running `configure` on an RTU gateway. It no longer uses a `rtu/config.lua`, but the configurator supports importing one.
+The RTU Gateway is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/RTU-Gateway-Configurator). This can be accessed by running `configure` on an RTU Gateway.
 
 ### Supervisor Setup
 
-Your supervisor computer requires one peripheral, an Ender (or wireless) modem. This can be attached on any side. No other peripheral connections are required.
+The Supervisor computer requires at least one peripheral, a communications modem. This can be attached on any side. No other peripheral connections are required.
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2e33c890-e29b-46f8-8f2c-3ba8ea74deca">
 
-The supervisor uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator). This can be accessed by running `configure` on the supervisor. It no longer uses a `supervisor/config.lua`, but the configurator supports importing one.
+The Supervisor is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator). This can be accessed by running `configure` on the Supervisor.
 
 Additional context on facility dynamic tank configuration can be found on that configurator page, or you can skim the [legacy config documentation section on this topic](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Legacy-Config#advanced-facility-dynamic-tank-configuration).
 
 ### Coordinator Setup
 
-Your coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs one wireless modem (Ender modem) and one speaker.
+The Coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs one speaker and at least one communications modem.
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0e651fa3-005e-494e-b517-255ea58ce181">
 
-The coordinator uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the coordinator. It no longer uses a `coordinator/config.lua`, but the configurator supports importing one.
+The Coordinator is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the Coordinator.
+
+*** PAGE UPDATE PROGRESS 2025.12.17 ***
 
 ## Initial Startup
 
