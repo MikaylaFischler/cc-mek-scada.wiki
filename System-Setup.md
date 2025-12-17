@@ -3,8 +3,8 @@
 
 # Facility Setup Guide
 
-> [!IMPORTANT]
-> You will need to select 5 channels for use with the communications in this system. Please see [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) for details.
+> [!TIP]
+> Setup guides for the devices can be found in this [YouTube playlist](https://www.youtube.com/playlist?list=PLPTRLQjcSlD1cbCCdECJIZGFbLwicCzFm).
 
 Here you will find detailed information on how to set up your SCADA system. If you want something brief, check out [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Quickstart), then refer back to this page as needed.
 
