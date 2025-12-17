@@ -6,7 +6,7 @@ Here are some terms specific to this application in addition to general good-to-
 
 * **ACK**: Alarm ACKnowledge. This indicates you (the Operator) understand an alarm occured and would like to stop the audio tone(s).
 * **Auto**: Automatic.
-* **CRD**: Coordinator. Abbreviation for the [Coordinator computer](cc-mek-scada/wiki/Coordinator).
+* **CRD**: Coordinator. Abbreviation for the [Coordinator computer](Coordinator).
 * **FP**: Front Panel. See [Terminology](Glossary#terminology).
 * **Hi**: High.
 * **Hi Hi**: Very high.
