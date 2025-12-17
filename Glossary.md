@@ -15,7 +15,7 @@ Here are some terms specific to this application in addition to general good-to-
 * **PID**: A Proportional Integral Derivative closed-loop controller.
 * **PKT**: Pocket. Abbreviation for the pocket computer.
 * **PLC**: [Programmable Logic Controller](https://en.wikipedia.org/wiki/Programmable_logic_controller). A device that not only reports data and controls outputs, but can also make decisions on its own.
-* [**PPM**](PPM): [Protected Peripheral Manager](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM). This is an abstraction layer created specifically for this project that prevents failed peripheral calls from crashing applications, among other management enhancements.
+* [**PPM**](PPM): Protected Peripheral Manager. This is an abstraction layer created specifically for this project that prevents failed peripheral calls from crashing applications, among other management enhancements.
 * **RCP**: Reactor Coolant Pump. This is one of those things that is for real-world terminology with water-cooled reactors, here it just relates to the reactor coolant flow.
 * **RCS**: Reactor Coolant System. This encompasses the whole cooling loop (reactor coolant levels, boilers, and turbines).
 * **RPS**: [Reactor Protection System](https://en.wikipedia.org/wiki/Reactor_protection_system). This is the primary purpose of the Reactor PLC that monitors and protects the reactor from dangerous scenarios.
