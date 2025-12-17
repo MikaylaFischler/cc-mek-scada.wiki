@@ -1,8 +1,5 @@
 # Off-Line Installation
 
-> [!NOTE]
-> This page is a work-in-progress.
-
 When you are unable to have HTTP enabled on a multiplayer server, you will need to revert to other installation methods.
 
 1. Drag-and-drop the released bundle files
