@@ -425,28 +425,28 @@ cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
 │   │   ├── components/                 = Coordinator UI componenets
 │   │   │   ├── boiler.lua              - boiler display for overview
 │   │   │   ├── imatrix.lua             - induction matrix display on main screen
-│   │   │   ├── pkt_entry.lua           - 
-│   │   │   ├── process_ctl.lua         - 
-│   │   │   ├── reactor.lua             - 
-│   │   │   ├── turbine.lua             - 
-│   │   │   ├── unit_detail.lua         - 
-│   │   │   ├── unit_flow.lua           - 
-│   │   │   └── unit_overview.lua       - 
-│   │   ├── layout/                     = 
-│   │   │   ├── flow_view.lua           - 
-│   │   │   ├── front_panel.lua         - 
-│   │   │   ├── main_view.lua           - 
-│   │   │   └── unit_view.lua           - 
-│   │   ├── pgi.lua                     - 
-│   │   └── style.lua                   - 
-│   ├── configure.lua                   - 
-│   ├── coordinator.lua                 - 
-│   ├── iocontrol.lua                   - 
-│   ├── process.lua                     - 
-│   ├── renderer.lua                    - 
-│   ├── sounder.lua                     - 
-│   ├── startup.lua                     - 
-│   └── threads.lua                     - 
+│   │   │   ├── pkt_entry.lua           - pocket computer entry on front panel connections list
+│   │   │   ├── process_ctl.lua         - process control interface on main screen
+│   │   │   ├── reactor.lua             - reactor display for overview
+│   │   │   ├── turbine.lua             - turbine display for overview
+│   │   │   ├── unit_detail.lua         - unit detail display on unit monitors
+│   │   │   ├── unit_flow.lua           - unit display on flow monitor
+│   │   │   └── unit_overview.lua       - unit overview on primary monitor
+│   │   ├── layout/                     = monitor UI layout files
+│   │   │   ├── flow_view.lua           - flow monitor display
+│   │   │   ├── front_panel.lua         - Coordinator front panel UI
+│   │   │   ├── main_view.lua           - main screen on primary monitor
+│   │   │   └── unit_view.lua           - unit screens on unit monitors
+│   │   ├── pgi.lua                     - protected graphics interface for managing list elements
+│   │   └── style.lua                   - styling constants for Coordinator UI
+│   ├── configure.lua                   - Coordinator configurator tool
+│   ├── coordinator.lua                 - Coordinator core functions: comms, monitor configuration, dmesg helpers
+│   ├── iocontrol.lua                   - I/O data and PSIL for unit & facility statuses and build
+│   ├── process.lua                     - process control functions and settings access
+│   ├── renderer.lua                    - GUI renderer control
+│   ├── sounder.lua                     - speaker sounder tone generation and control
+│   ├── startup.lua                     - Coordinator application startup
+│   └── threads.lua                     - Coordinator threads, application core
 ├── graphics/                           = 
 │   ├── elements/                       = 
 │   │   ├── animations/                 = 
