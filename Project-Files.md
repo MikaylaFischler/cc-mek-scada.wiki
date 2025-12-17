@@ -1,6 +1,10 @@
 <!--```
 cc-mek-scada/
   coordinator/
+    config/
+      facility.lua
+      hmi.lua
+      system.lua
     session/
       apisessions.lua
       pocket.lua
@@ -9,7 +13,7 @@ cc-mek-scada/
         boiler.lua
         imatrix.lua
         pkt_entry.lua
-        processctl.lua
+        process_ctl.lua
         reactor.lua
         turbine.lua
         unit_detail.lua
@@ -20,63 +24,66 @@ cc-mek-scada/
         front_panel.lua
         main_view.lua
         unit_view.lua
-      dialog.lua
       pgi.lua
       style.lua
-    config.lua
+    configure.lua
     coordinator.lua
     iocontrol.lua
     process.lua
     renderer.lua
     sounder.lua
     startup.lua
+    threads.lua
   graphics/
     elements/
       animations/
-        waiting.lua
+        Waiting.lua
       controls/
-        app.lua
-        checkbox.lua
-        hazard_button.lua
-        multi_button.lua
-        push_button.lua
-        radio_2d.lua
-        radio_button.lua
-        sidebar.lua
-        spinbox_numeric.lua
-        switch_button.lua
-        tabbar.lua
+        App.lua
+        Checkbox.lua
+        HazardButton.lua
+        MultiButton.lua
+        NumericSpinbox.lua
+        PushButton.lua
+        Radio2D.lua
+        RadioButton.lua
+        Sidebar.lua
+        SwitchButton.lua
+        TabBar.lua
       form/
-        number_field.lua
-        text_field.lua
+        NumberField.lua
+        TextField.lua
       indicators/
-        alight.lua
-        coremap.lua
-        data.lua
-        hbar.lua
-        icon.lua
-        led.lua
-        ledpair.lua
-        ledrgb.lua
-        light.lua
-        power.lua
-        rad.lua
-        state.lua
-        trilight.lua
-        vbar.lua
-      colormap.lua
-      displaybox.lua
-      div.lua
-      listbox.lua
-      multipane.lua
-      pipenet.lua
-      rectangle.lua
-      textbox.lua
-      tiling.lua
+        AlarmLight.lua
+        CoreMap.lua
+        DataIndicator.lua
+        HorizontalBar.lua
+        IconIndicator.lua
+        IndicatorLight.lua
+        LED.lua
+        LEDPair.lua
+        PowerIndicator.lua
+        RGBLED.lua
+        RadIndicator.lua
+        SignalBar.lua
+        StateIndicator.lua
+        TriIndicatorLight.lua
+        VerticalBar.lua
+      AppMultiPane.lua
+      ColorMap.lua
+      DisplayBox.lua
+      Div.lua
+      ListBox.lua
+      MultiPane.lua
+      PipeNetwork.lua
+      Rectangle.lua
+      TextBox.lua
+      Tiling.lua
     core.lua
     element.lua
     events.lua
     flasher.lua
+    themes.lua
   lockbox/
   pocket/
     ui/
@@ -367,4 +374,92 @@ cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
 ├── configure.lua                    - configurator loader program (bootstrap program to open app configurator)
 ├── initenv.lua                      - application environment initialization (for subdirectories)
 └── startup.lua                      - core startup program ("bootloader")
+```
+
+```
+└── cc-mek-scada/
+    ├── coordinator/
+    │   ├── config/
+    │   │   ├── facility.lua
+    │   │   ├── hmi.lua
+    │   │   └── system.lua
+    │   ├── session/
+    │   │   ├── apisessions.lua
+    │   │   └── pocket.lua
+    │   ├── ui/
+    │   │   ├── components/
+    │   │   │   ├── boiler.lua
+    │   │   │   ├── imatrix.lua
+    │   │   │   ├── pkt_entry.lua
+    │   │   │   ├── process_ctl.lua
+    │   │   │   ├── reactor.lua
+    │   │   │   ├── turbine.lua
+    │   │   │   ├── unit_detail.lua
+    │   │   │   ├── unit_flow.lua
+    │   │   │   └── unit_overview.lua
+    │   │   ├── layout/
+    │   │   │   ├── flow_view.lua
+    │   │   │   ├── front_panel.lua
+    │   │   │   ├── main_view.lua
+    │   │   │   └── unit_view.lua
+    │   │   ├── pgi.lua
+    │   │   └── style.lua
+    │   ├── configure.lua
+    │   ├── coordinator.lua
+    │   ├── iocontrol.lua
+    │   ├── process.lua
+    │   ├── renderer.lua
+    │   ├── sounder.lua
+    │   ├── startup.lua
+    │   └── threads.lua
+    ├── graphics/
+    │   ├── elements/
+    │   │   ├── animations/
+    │   │   │   └── Waiting.lua
+    │   │   ├── controls/
+    │   │   │   ├── App.lua
+    │   │   │   ├── Checkbox.lua
+    │   │   │   ├── HazardButton.lua
+    │   │   │   ├── MultiButton.lua
+    │   │   │   ├── NumericSpinbox.lua
+    │   │   │   ├── PushButton.lua
+    │   │   │   ├── Radio2D.lua
+    │   │   │   ├── RadioButton.lua
+    │   │   │   ├── Sidebar.lua
+    │   │   │   ├── SwitchButton.lua
+    │   │   │   └── TabBar.lua
+    │   │   ├── form/
+    │   │   │   ├── NumberField.lua
+    │   │   │   └── TextField.lua
+    │   │   ├── indicators/
+    │   │   │   ├── AlarmLight.lua
+    │   │   │   ├── CoreMap.lua
+    │   │   │   ├── DataIndicator.lua
+    │   │   │   ├── HorizontalBar.lua
+    │   │   │   ├── IconIndicator.lua
+    │   │   │   ├── IndicatorLight.lua
+    │   │   │   ├── LED.lua
+    │   │   │   ├── LEDPair.lua
+    │   │   │   ├── PowerIndicator.lua
+    │   │   │   ├── RGBLED.lua
+    │   │   │   ├── RadIndicator.lua
+    │   │   │   ├── SignalBar.lua
+    │   │   │   ├── StateIndicator.lua
+    │   │   │   ├── TriIndicatorLight.lua
+    │   │   │   └── VerticalBar.lua
+    │   │   ├── AppMultiPane.lua
+    │   │   ├── ColorMap.lua
+    │   │   ├── DisplayBox.lua
+    │   │   ├── Div.lua
+    │   │   ├── ListBox.lua
+    │   │   ├── MultiPane.lua
+    │   │   ├── PipeNetwork.lua
+    │   │   ├── Rectangle.lua
+    │   │   ├── TextBox.lua
+    │   │   └── Tiling.lua
+    │   ├── core.lua
+    │   ├── element.lua
+    │   ├── events.lua
+    │   ├── flasher.lua
+    │   └── themes.lua
 ```
