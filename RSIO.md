@@ -1,6 +1,6 @@
 # Redstone I/O
 
-This component of the common code wraps basic redstone digital and analog input and output. All the currently supported "channels" are listed below. This, and all the other redstone I/O code, can be found in `/scada-common/rsio.lua`.
+This component of the common code wraps basic redstone digital and analog input and output. All the currently supported "channels" are listed below. This, and the other redstone I/O utility code, can be found in [`/scada-common/rsio.lua`](https://github.com/MikaylaFischler/cc-mek-scada/blob/main/scada-common/rsio.lua).
 
 ```lua
 ---@enum IO_PORT redstone I/O logic port
@@ -24,6 +24,8 @@ local IO_PORT = {
     -- facility
     F_ALARM       = 7,  -- active high, facility-wide alarm (any high priority unit alarm)
     F_ALARM_ANY   = 8,  -- active high, any alarm regardless of priority
+    F_MATRIX_LOW  = 27, -- active high, induction matrix charge low
+    F_MATRIX_HIGH = 28, -- active high, induction matrix charge high
 
     -- waste
     WASTE_PU      = 9,  -- active low, waste -> plutonium -> pellets route
@@ -47,10 +49,16 @@ local IO_PORT = {
 
     -- unit outputs
     U_ALARM       = 25, -- active high, unit alarm
-    U_EMER_COOL   = 26  -- active low, emergency coolant control
+    U_EMER_COOL   = 26, -- active low, emergency coolant control
+    U_AUX_COOL    = 30, -- active low, auxiliary coolant control
+
+    -- analog outputs --
+
+    -- facility
+    F_MATRIX_CHG  = 29  -- analog charge level of the induction matrix
 }
 ```
 
-The advantage this component provides is abstracting away the logic levels. For example, checking if an E-Stop is pressed (redstone signal is not present) can be done by checking if the port "is active", rather than having to know that for that particular input, logic LOW is pressed and logic HIGH is unpressed. For an output example, closing a valve is a an active low operation, since applying a redstone valve opens/disconnects a Mekanism redstone-sensitive tube/pipe.
+The advantage this component provides is abstracting away the logic levels. For example, checking if an E-Stop is pressed (redstone signal is not present) can be done by checking if the port "is active", rather than having to know that for that particular input, logic LOW is pressed and logic HIGH is unpressed. For an output example, closing a valve is an active LOW operation, since applying a redstone valve opens/disconnects a Mekanism redstone-sensitive tube/pipe.
 
-This component also provides scaling functions for analog inputs and outputs, but this project currently doesn't use any analog I/O.
+This component also provides scaling functions for analog inputs and outputs, such as mapping the induction matrix 0 - 100% charge to a 0 - 15 redstone signal.
