@@ -190,32 +190,30 @@ Applications can be uninstalled with `ccmsi uninstall`. You may also specify the
 
 Uninstalling deletes all application files, **including the configuration and log files**.
 
-*** PAGE UPDATE PROGRESS 2025.12.16 ***
-
 ## Device Setup and Configuration
 
-> [!NOTE]
-> The migration from legacy `config.lua` files to new `.settings` files is complete. At no point should you create a new `config.lua` file. If it is not present, then that means that application uses the new system and has a `configure` command available for the GUI-based configuration.
-
-Note that any peripheral touching a computer can be on any side. Diagrams below show certain sides purely as an example. I personally think Ender modems look nice as computer hats, but place them however you want.
+Any peripheral touching a computer can be on any side. Diagrams below show certain sides purely as an example. I personally think Ender modems look cute as computer hats.
 
 ### Network Channels
 
-As you set up your system, keep in mind (or write down) the [network channels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) you will be using. The defaults are listed below, and anywhere where their names are used in config files, the same number must be used.
+As you set up your system, keep in mind (even better, write down) the [network channels](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking) you will be using if you stray from the defaults. Anywhere use see these names in configuration, the same number **must** be used.
 
-* `SVR_CHANNEL` : default 16240, channel for supervisor communication (listened on by the supervisor)
-* `PLC_CHANNEL` : default 16241, channel for reactor PLC communication (listened on by all reactor PLCs)
-* `RTU_CHANNEL` : default 16242, channel for RTU gateway communication (listened on by all RTU gateways)
-* `CRD_CHANNEL` : default 16243, channel for coordinator communication (listened on by the coordinator)
-* `PKT_CHANNEL` : default 16244, channel for pocket computer communication (listened on by all pocket computers)
+The defaults are as follows:
+* `SVR_CHANNEL` : default 16240, channel for Supervisor communication (listened on by the Supervisor)
+* `PLC_CHANNEL` : default 16241, channel for Reactor PLC communication (listened on by all Reactor PLCs)
+* `RTU_CHANNEL` : default 16242, channel for RTU Gateway communication (listened on by all RTU Gateways)
+* `CRD_CHANNEL` : default 16243, channel for Coordinator communication (listened on by the Coordinator)
+* `PKT_CHANNEL` : default 16244, channel for Pocket Computer communication (listened on by all Pocket Computers)
 
 ### Reactor PLC Setup
 
-The Reactor PLC computer requires two peripherals, an Ender (or wireless) modem and a Fission Reactor Logic Adapter (NOT a Fission Reactor Port).
+The Reactor PLC computer requires a minimum of two peripherals, a communications modem and a Fission Reactor Logic Adapter (NOT a Fission Reactor Port).
 
 <img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/06c4238f-5e4b-4fc8-ba30-6e6914360e07">
 
-The reactor PLC uses the [new GUI configurator interface](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on a reactor PLC. It no longer uses `reactor-plc/config.lua`, but the configurator supports importing one.
+The Reactor PLC is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on a Reactor PLC.
+
+*** PAGE UPDATE PROGRESS 2025.12.16 ***
 
 ### RTU Gateway Setup
 
