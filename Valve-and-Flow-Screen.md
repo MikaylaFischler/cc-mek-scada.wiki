@@ -23,15 +23,15 @@
 
 ## Examples
 
-### 2 Units With Dynamic Tanks
+### 2 Water Cooled Units With Dynamic Tanks
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3e982515-6162-492b-bcac-b6e6e23a6157">
 
-### 2 Units With Dynamic Tanks & Auxiliary Coolant
+### 2 Sodium Cooled Units With Dynamic Tanks & Auxiliary Coolant
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/2174013f-3983-4e2e-b3c9-229227140b8f" />
 
-### 4 Units Without Dynamic Tanks
+### 4 Sodium Cooled Units Without Dynamic Tanks
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1a97ad9a-a010-45d5-a9c1-966c8d1e7da8">
 
