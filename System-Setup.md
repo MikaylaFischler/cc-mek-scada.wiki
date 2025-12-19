@@ -1,3 +1,6 @@
+> ![INFORMATION]
+> This guide is fully up-to-date as of release v1.10.3-beta. If this is not updated, it should still be accurate for later releases.
+
 # Facility Setup Guide
 
 > [!TIP]
