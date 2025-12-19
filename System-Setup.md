@@ -144,19 +144,16 @@ Due to the size of the applications, a single file installation program is avail
 > If you don't have HTTP enabled, you will not be able to use this installer. It is highly recommended to enable this in the ComputerCraft config. Otherwise, you will need to use [alternative installation strategies](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alternative-Installation-Strategies).
 
 - To download the installer from GitHub using `wget`, use this command: `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
-- To download the installer from pastebin, use this command: `pastebin get sqUN6VUb ccmsi.lua`
+- To download the installer from [pastebin](https://pastebin.com/sqUN6VUb), use this command: `pastebin get sqUN6VUb ccmsi.lua`
 
 `ccmsi`, `ccmsi help`, or an invalid command will display this following help information.
 
-<img width="476" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f5eb23b2-78e0-4d73-9e19-0f65b48cf1f6">
-> TODO: IMAGE REQUIRES UPDATING
+<img width="450" height="520" alt="image" src="https://github.com/user-attachments/assets/0437c193-c1ab-40a8-87f2-4dd88dc3236f" />
 
 Note that the tag/branch should generally be left alone as `main` provides the latest stable release. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Note that running development code has a higher risk of encountering bugs or incomplete features.
 
-<img width="476" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d24e166a-698f-438b-8cc3-67a7756c6ac4">
-> TODO: IMAGE REQUIRES UPDATING
-<img width="479" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d32fdf4a-c0da-4f4a-a3d2-839fc1b59163">
-> TODO: IMAGE REQUIRES UPDATING
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/26343b9d-5b7b-4f24-a55e-0ccfdb557fd9" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/0f9b1d82-ea53-4367-b658-8db448d5d60a" />
 
 ### Storage Requirements
 
