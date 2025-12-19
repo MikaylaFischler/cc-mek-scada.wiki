@@ -226,7 +226,7 @@ cc-mek-scada/
 
 # Project Directory Layout and File Overviews
 
-### Last Updated for v1.8.5-beta
+### Last Updated for v1.10.3-beta
 
 ```
 cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
