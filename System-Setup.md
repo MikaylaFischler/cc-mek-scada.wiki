@@ -261,7 +261,7 @@ The Coordinator shows a `dmesg`-esque output on its main monitor (including a fu
 
 Once everything's booted and connected, you should be ready to go!
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6b8297a4-9607-4462-bcb2-cf085797ecf1)
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/e73c5c97-a3b4-453a-b7f6-32e02deddcdd" />
 
 ### Setup Failures
 
