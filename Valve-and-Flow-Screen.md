@@ -13,6 +13,7 @@
    2. [Dynamic Tanks](#dynamic-tanks)
       1. [Dynamic Tank Status Tags](#dynamic-tank-status-tags)
    3. [Emergency Coolant Valves](#emergency-coolant-valves)
+   4. [Auxiliary Coolant Valves](#auxiliary-coolant-valves)
 3. [Waste Processing](#waste-processing)
    1. [Waste Routing Valves and Flow](#waste-routing-valves-and-flow)
    2. [Solar Neutron Activators](#solar-neutron-activators)
@@ -25,6 +26,10 @@
 ### 2 Units With Dynamic Tanks
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3e982515-6162-492b-bcac-b6e6e23a6157">
+
+### 2 Units With Dynamic Tanks & Auxiliary Coolant
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2174013f-3983-4e2e-b3c9-229227140b8f" />
 
 ### 4 Units Without Dynamic Tanks
 
