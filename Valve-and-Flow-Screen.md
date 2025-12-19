@@ -99,6 +99,12 @@ The dynamic tanks on the screen begin with a status tag, similar to other blocks
 
 Emergency coolant valves enable flow from dynamic tanks to the water supply in a reactor cooling loop. Flow should be entering at the point of water return from the turbine(s), which then routes back into either the reactor or the boiler, depending on cooling type. The valves identifiers are as follows: unit 1 = `PV05-EMC`, unit 2 = `PV10-EMC`, unit 3 = `PV15-EMC`, and unit 4 = `PV20-EMC`.
 
+### Auxiliary Coolant Valves
+
+<img width="301" alt="image" src="https://github.com/user-attachments/assets/1c414be4-7c0e-48f8-bf8c-32b866e29dc7" />
+
+Due to the inertia of the turbines, when they spin up they don't immediately provide water back to the boiler(s)/reactor. To augment the return water feed, you can configure auxiliary coolant valve control that will open that valve when the boiler(s)/reactor water levels drop below 60% fill. This will be held open until the tanks fill to full again. You can provide auxiliary coolant via a pump, kitchen sink, or other supply of your choosing.
+
 ## Waste Processing
 
 ### Waste Routing Valves and Flow
