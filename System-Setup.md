@@ -267,6 +267,8 @@ Once everything's booted and connected, you should be ready to go!
 
 If your devices never connect and network lights stay off, check out [this page](FAQ-and-Common-Problems#my-computers-wont-connect-to-each-other). If you get an orange light (or NT VERSION light) on any devices, make sure everything is up-to-date. If you see a yellow light (or NT COLLISION) on the Reactor PLC, make sure none of your Reactor PLCs have the same unit ID.
 
+If a MODEM light is yellow, that means the Supervisor cannot be reached and you should check that the Supervisor is on the correct channel and running. If you are using a wired communications modem, make sure the wire is connected and intact.
+
 | Wrong Version | Duplicate Unit ID |
 | --- | --- |
 | <img width="350" alt="image" src="https://github.com/user-attachments/assets/a02c1d70-9a2f-40b3-b001-d408d0fe0360" /> | <img width="350" alt="image" src="https://github.com/user-attachments/assets/29bc8615-545f-49ac-8274-0953d7692b24" /> |
