@@ -229,49 +229,6 @@ cc-mek-scada/
 ### Last Updated for v1.8.5-beta
 
 ```
-├── supervisor/                      = supervisor application
-│   ├── panel/                       = supervisor front panel
-│   │   ├── components/              = front panel UI componenets
-│   │   │   ├── pdg_entry.lua        - pocket diagnostics list entry
-│   │   │   └── rtu_entry.lua        - RTU list entry
-│   │   ├── front_panel.lua          - supervisor front panel UI
-│   │   ├── pgi.lua                  - protected graphics interface for managing list elements
-│   │   └── style.lua                - styling constants for supervisor UI
-│   ├── session/                     = supervisor device sessions
-│   │   ├── rtu/                     = RTU session individual unit handlers
-│   │   │   ├── boilerv.lua          - boiler [valve] unit handler
-│   │   │   ├── dynamicv.lua         - dynamic tank [valve] unit handler
-│   │   │   ├── envd.lua             - environement detector unit handler
-│   │   │   ├── imatrix.lua          - induction matrix unit handler
-│   │   │   ├── qtypes.lua           - RTU gateway queue data types
-│   │   │   ├── redstone.lua         - redstone unit handler
-│   │   │   ├── sna.lua              - solar neutron activator unit handler
-│   │   │   ├── sps.lua              - supercritical phase shifter unit handler
-│   │   │   ├── turbinev.lua         - turbine [valve] unit handler
-│   │   │   ├── txnctrl.lua          - MODBUS transaction control handler
-│   │   │   └── unit_session.lua     - RTU unit session generic base class
-│   │   ├── coordinator.lua          - coordinator session handler
-│   │   ├── plc.lua                  - PLC session handler
-│   │   ├── pocket.lua               - pocket diagnostics session handler
-│   │   ├── rsctl.lua                - redstone RTU session I/O controller
-│   │   ├── rtu.lua                  - RTU gateway session handler
-│   │   ├── svqtypes.lua             - supervisor session queue types
-│   │   └── svsessions.lua           - supervisor session manager
-│   ├── config.lua                   - supervisor configuration file
-│   ├── databus.lua                  - front panel PSIL
-│   ├── facility.lua                 - SCADA core facility management
-│   ├── renderer.lua                 - GUI renderer control
-│   ├── startup.lua                  - main supervisor application
-│   ├── supervisor.lua               - supervisor core functions: comms
-│   ├── unit.lua                     - SCADA core reactor unit management
-│   └── unitlogic.lua                - reactor unit management functions (unit.lua would otherwise exceed 1000 lines)
-├── ccmsi.lua                        - cc-mek-scada installer
-├── configure.lua                    - configurator loader program (bootstrap program to open app configurator)
-├── initenv.lua                      - application environment initialization (for subdirectories)
-└── startup.lua                      - core startup program ("bootloader")
-```
-
-```
 cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
 ├── coordinator/                        = Coordinator application
 │   ├── config/                         = Coordinator configurator sections
@@ -448,64 +405,50 @@ cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
 │   ├── tcd.lua                         - TCD - timer callback dispatcher (call functions after a delay)
 │   ├── types.lua                       - common data types and constructors
 │   └── util.lua                        - system utility functions (prints, math, strings, clock & watchdog timers, etc)
-├── scada-common/                       = 
-│   ├── audio.lua                       - 
-│   ├── comms.lua                       - 
-│   ├── constants.lua                   - 
-│   ├── crash.lua                       - 
-│   ├── log.lua                         - 
-│   ├── mqueue.lua                      - 
-│   ├── network.lua                     - 
-│   ├── ppm.lua                         - 
-│   ├── psil.lua                        - 
-│   ├── rsio.lua                        - 
-│   ├── tcd.lua                         - 
-│   ├── types.lua                       - 
-│   └── util.lua                        - 
-├── supervisor/                         = 
-│   ├── config/                         = 
-│   │   ├── facility.lua                - 
-│   │   └── system.lua                  - 
-│   ├── panel/                          = 
-│   │   ├── components/                 = 
-│   │   │   ├── chk_entry.lua           - 
-│   │   │   ├── pdg_entry.lua           - 
-│   │   │   └── rtu_entry.lua           - 
-│   │   ├── front_panel.lua             - 
-│   │   ├── pgi.lua                     - 
-│   │   └── style.lua                   - 
-│   ├── session/                        = 
-│   │   ├── rtu/                        = 
-│   │   │   ├── boilerv.lua             - 
-│   │   │   ├── dynamicv.lua            - 
-│   │   │   ├── envd.lua                - 
-│   │   │   ├── imatrix.lua             - 
-│   │   │   ├── qtypes.lua              - 
-│   │   │   ├── redstone.lua            - 
-│   │   │   ├── sna.lua                 - 
-│   │   │   ├── sps.lua                 - 
-│   │   │   ├── turbinev.lua            - 
-│   │   │   ├── txnctrl.lua             - 
-│   │   │   └── unit_session.lua        - 
-│   │   ├── coordinator.lua             - 
-│   │   ├── plc.lua                     - 
-│   │   ├── pocket.lua                  - 
-│   │   ├── rsctl.lua                   - 
-│   │   ├── rtu.lua                     - 
-│   │   ├── svqtypes.lua                - 
-│   │   └── svsessions.lua              - 
-│   ├── alarm_ctl.lua                   - 
-│   ├── configure.lua                   - 
-│   ├── databus.lua                     - 
-│   ├── facility.lua                    - 
-│   ├── facility_update.lua             - 
-│   ├── renderer.lua                    - 
-│   ├── startup.lua                     - 
-│   ├── supervisor.lua                  - 
-│   ├── unit.lua                        - 
-│   └── unit_logic.lua                  - 
-├── ccmsi.lua                           - 
-├── configure.lua                       - 
-├── initenv.lua                         - 
-└── startup.lua                         - 
+├── supervisor/                         = Supervisor application
+│   ├── config/                         = Supervisor configurator sections
+│   │   ├── facility.lua                - facility configuration management
+│   │   └── system.lua                  - system configuration management
+│   ├── panel/                          = Supervisor front panel
+│   │   ├── components/                 = front panel UI componenets
+│   │   │   ├── chk_entry.lua           - facility check failure entry
+│   │   │   ├── pdg_entry.lua           - Pocket diagnostics list entry
+│   │   │   └── rtu_entry.lua           - RTU Gateway list entry
+│   │   ├── front_panel.lua             - Supervisor front panel UI
+│   │   ├── pgi.lua                     - protected graphics interface for managing list elements
+│   │   └── style.lua                   - styling constants for Supervisor UI
+│   ├── session/                        = Supervisor device sessions
+│   │   ├── rtu/                        = RTU Gateway session individual unit handlers
+│   │   │   ├── boilerv.lua             - boiler [valve] unit handler
+│   │   │   ├── dynamicv.lua            - dynamic tank [valve] unit handler
+│   │   │   ├── envd.lua                - environement detector unit handler
+│   │   │   ├── imatrix.lua             - induction matrix unit handler
+│   │   │   ├── qtypes.lua              - RTU Gateway queue data types
+│   │   │   ├── redstone.lua            - redstone unit handler
+│   │   │   ├── sna.lua                 - solar neutron activator unit handler
+│   │   │   ├── sps.lua                 - supercritical phase shifter unit handler
+│   │   │   ├── turbinev.lua            - turbine [valve] unit handler
+│   │   │   ├── txnctrl.lua             - MODBUS transaction control handler
+│   │   │   └── unit_session.lua        - RTU Gateway unit session generic base class
+│   │   ├── coordinator.lua             - Coordinator session handler
+│   │   ├── plc.lua                     - PLC session handler
+│   │   ├── pocket.lua                  - Pocket diagnostics session handler
+│   │   ├── rsctl.lua                   - Redstone RTU session I/O controller
+│   │   ├── rtu.lua                     - RTU Gateway session handler
+│   │   ├── svqtypes.lua                - Supervisor session queue types
+│   │   └── svsessions.lua              - Supervisor session manager
+│   ├── alarm_ctl.lua                   - alarm state updater
+│   ├── configure.lua                   - Supervisor configurator
+│   ├── databus.lua                     - front panel PSIL
+│   ├── facility.lua                    - SCADA core facility management
+│   ├── facility_update.lua             - facility update routine
+│   ├── renderer.lua                    - GUI renderer control
+│   ├── startup.lua                     - main Supervisor application
+│   ├── supervisor.lua                  - Supervisor core functions: comms
+│   ├── unit.lua                        - SCADA core reactor unit management
+│   └── unit_logic.lua                  - reactor unit management functions
+├── ccmsi.lua                           - cc-mek-scada installer
+├── configure.lua                       - configurator loader program (bootstrap program to open app configurator)
+├── initenv.lua                         - application environment initialization (for subdirectories)
+└── startup.lua                         - core startup program ("bootloader")
 ```
