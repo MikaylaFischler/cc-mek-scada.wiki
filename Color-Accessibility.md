@@ -15,7 +15,7 @@ Various UI changes occur when selecting any colorblind mode.
 - Indicators are black when off instead of gray or a dim color as seen on front panels.
 - The multi-color NETWORK indicators are split up into multiple indicators. NT LINKED indicates if the link to the supervisor was successful, NT VERSION indicates if the communications protocol version of the device matches the supervisor' protocol version, and on the Reactor PLC, NT COLLISION indicates if another PLC with the same unit ID is already connected to the supervisor.
 
-<img width="611" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/754077ae-118e-4410-902d-a01a53454d11">
+<img width="613" height="344" alt="image" src="https://github.com/user-attachments/assets/fec15cbe-d5af-40eb-84a4-b526ff34e4f1" />
 
 > Reactor PLC Basalt theme in the Deuteranopia color mode
 
