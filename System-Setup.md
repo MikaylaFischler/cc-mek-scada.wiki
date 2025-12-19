@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page's screenshots are currently being updated. Written information has been updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680).
-
 # Facility Setup Guide
 
 > [!TIP]
@@ -244,12 +241,11 @@ The Coordinator requires one main display, one flow monitor display, and one uni
 The Coordinator is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the Coordinator.
 
 ## Initial Startup
-> TODO: IMAGES REQUIRE UPDATING
 
 For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTU Gateways perform extensive validation of the configuration, so any errors there will be listed. Please be sure not to duplicate indexes on RTU entries or reactor unit IDs on Reactor PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal, log file, and network light). The successful Reactor PLC and RTU Gateway front panels are shown below.
 
-<img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e85aef2f-1743-4b9e-b566-83dfd9944420">
-<img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/c698f154-7a47-48f8-9fc6-c4dcd6cb578f">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/d3fce623-7e57-43b8-bc02-9058ab4ead84" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/b64d9ae6-ac78-4b7f-8d91-33faadabf359" />
 
 The Supervisor will list out all the connections in scroll boxes or static lists, depending on device type. Tabs and lists allow viewing all the connected types. Computer IDs are included for all devices, which are prefaced with an `@` sign wherever listed (except the coordinator that spells out "COMPUTER". The DEV tab will list issues detected with connected devices, helping you find out what is missing or if there are duplicated entries.
 
