@@ -253,12 +253,15 @@ For all devices, if there is some big issue preventing boot, a reasonably detail
 
 The Supervisor will list out all the connections in scroll boxes or static lists, depending on device type. Tabs and lists allow viewing all the connected types. Computer IDs are included for all devices, which are prefaced with an `@` sign wherever listed (except the coordinator that spells out "COMPUTER". The DEV tab will list issues detected with connected devices, helping you find out what is missing or if there are duplicated entries.
 
-<img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b678e07c-230e-4900-8fbe-75d358e83a10">
-<img width="400" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bac3e17f-ac56-424f-b33a-093093d7654a">
+> [!TIP]
+> The Computer IDs are shown on the front panels of devices as serial numbers (SN) with a zero-padded three digit computer ID followed by the device type.
 
-The Coordinator gives a dmesg-esque output on its main monitor (including a fun little spinny line as it attempts to connect to the Supervisor).
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/4a93a064-7e27-4eda-ade3-5975358066d4" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/a2ecdf1c-9256-4b10-8f72-03b6a49b88dd" />
 
-<img width="830" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3eed32ae-4ba0-430e-a37a-de25baef1138">
+The Coordinator shows a `dmesg`-esque output on its main monitor (including a fun little spinning line as it attempts to connect to the Supervisor).
+
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/fdae8940-ff72-4542-80a7-543238b8cf2d" />
 
 Once everything's booted and connected, you should be ready to go!
 
@@ -270,10 +273,8 @@ If your devices never connect and network lights stay off, check out [this page]
 
 | Wrong Version | Duplicate Unit ID |
 | --- | --- |
-| <img width="350" height="520" alt="image" src="https://github.com/user-attachments/assets/a02c1d70-9a2f-40b3-b001-d408d0fe0360" /> | 
-<img width="350" height="517" alt="image" src="https://github.com/user-attachments/assets/29bc8615-545f-49ac-8274-0953d7692b24" /> |
+| <img width="350" alt="image" src="https://github.com/user-attachments/assets/a02c1d70-9a2f-40b3-b001-d408d0fe0360" /> | <img width="350" alt="image" src="https://github.com/user-attachments/assets/29bc8615-545f-49ac-8274-0953d7692b24" /> |
 
 If your coordinator and supervisor have different settings for how many reactor units you have, you'll see this. You need to make sure both numbers match in their respective configurations.
 
-<img width="830" height="526" alt="image" src="https://github.com/user-attachments/assets/8ad3fc1a-a7a5-4bf3-b375-23625437f2d3" />
-
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/8ad3fc1a-a7a5-4bf3-b375-23625437f2d3" />
