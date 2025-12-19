@@ -148,7 +148,7 @@ Due to the size of the applications, a single file installation program is avail
 
 `ccmsi`, `ccmsi help`, or an invalid command will display this following help information.
 
-<img width="450" height="520" alt="image" src="https://github.com/user-attachments/assets/0437c193-c1ab-40a8-87f2-4dd88dc3236f" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/0437c193-c1ab-40a8-87f2-4dd88dc3236f" />
 
 Note that the tag/branch should generally be left alone as `main` provides the latest stable release. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Note that running development code has a higher risk of encountering bugs or incomplete features.
 
