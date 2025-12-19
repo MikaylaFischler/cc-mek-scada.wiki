@@ -447,57 +447,57 @@ cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
 │   ├── sounder.lua                     - speaker sounder tone generation and control
 │   ├── startup.lua                     - Coordinator application startup
 │   └── threads.lua                     - Coordinator threads, application core
-├── graphics/                           = 
-│   ├── elements/                       = 
-│   │   ├── animations/                 = 
-│   │   │   └── Waiting.lua             - 
-│   │   ├── controls/                   = 
-│   │   │   ├── App.lua                 - 
-│   │   │   ├── Checkbox.lua            - 
-│   │   │   ├── HazardButton.lua        - 
-│   │   │   ├── MultiButton.lua         - 
-│   │   │   ├── NumericSpinbox.lua      - 
-│   │   │   ├── PushButton.lua          - 
-│   │   │   ├── Radio2D.lua             - 
-│   │   │   ├── RadioButton.lua         - 
-│   │   │   ├── Sidebar.lua             - 
-│   │   │   ├── SwitchButton.lua        - 
-│   │   │   └── TabBar.lua              - 
-│   │   ├── form/                       = 
-│   │   │   ├── NumberField.lua         - 
-│   │   │   └── TextField.lua           - 
-│   │   ├── indicators/                 = 
-│   │   │   ├── AlarmLight.lua          - 
-│   │   │   ├── CoreMap.lua             - 
-│   │   │   ├── DataIndicator.lua       - 
-│   │   │   ├── HorizontalBar.lua       - 
-│   │   │   ├── IconIndicator.lua       - 
-│   │   │   ├── IndicatorLight.lua      - 
-│   │   │   ├── LED.lua                 - 
-│   │   │   ├── LEDPair.lua             - 
-│   │   │   ├── PowerIndicator.lua      - 
-│   │   │   ├── RGBLED.lua              - 
-│   │   │   ├── RadIndicator.lua        - 
-│   │   │   ├── SignalBar.lua           - 
-│   │   │   ├── StateIndicator.lua      - 
-│   │   │   ├── TriIndicatorLight.lua   - 
-│   │   │   └── VerticalBar.lua         - 
-│   │   ├── AppMultiPane.lua            - 
-│   │   ├── ColorMap.lua                - 
-│   │   ├── DisplayBox.lua              - 
-│   │   ├── Div.lua                     - 
-│   │   ├── ListBox.lua                 - 
-│   │   ├── MultiPane.lua               - 
-│   │   ├── PipeNetwork.lua             - 
-│   │   ├── Rectangle.lua               - 
-│   │   ├── TextBox.lua                 - 
-│   │   └── Tiling.lua                  - 
-│   ├── core.lua                        - 
-│   ├── element.lua                     - 
-│   ├── events.lua                      - 
-│   ├── flasher.lua                     - 
-│   └── themes.lua                      - 
-├── lockbox/                            = 
+├── graphics/                           = graphics library
+│   ├── elements/                       = all graphics elements
+│   │   ├── animations/                 = animated elements
+│   │   │   └── Waiting.lua             - loading spinning animation
+│   │   ├── controls/                   = control elements
+│   │   │   ├── App.lua                 - app icon button
+│   │   │   ├── Checkbox.lua            - basic checkbox/selectbox
+│   │   │   ├── HazardButton.lua        - button with hazard pattern around it
+│   │   │   ├── MultiButton.lua         - multi-choice button
+│   │   │   ├── NumericSpinbox.lua      - fixed-point number spinbox input
+│   │   │   ├── PushButton.lua          - push button, single press then releases
+│   │   │   ├── Radio2D.lua             - multi-choice matrix layout radio button
+│   │   │   ├── RadioButton.lua         - multi-choice vertical layout radio button
+│   │   │   ├── Sidebar.lua             - sidebar vertical tab selector
+│   │   │   ├── SwitchButton.lua        - switch button, single press toggles state
+│   │   │   └── TabBar.lua              - horizontal tab selector
+│   │   ├── form/                       = user input form fields
+│   │   │   ├── NumberField.lua         - numeric form field input
+│   │   │   └── TextField.lua           - text form field input
+│   │   ├── indicators/                 = indicator elements
+│   │   │   ├── AlarmLight.lua          - alarm light indicator (quad-state)
+│   │   │   ├── CoreMap.lua             - reactor core map
+│   │   │   ├── DataIndicator.lua       - numerical data indicator w/ labels & units
+│   │   │   ├── HorizontalBar.lua       - horizontal percentage bar
+│   │   │   ├── IconIndicator.lua       - single character indicator w/ color
+│   │   │   ├── IndicatorLight.lua      - square light indicator (on/off)
+│   │   │   ├── LED.lua                 - tiny rectangle 'LED' indicator (on/off)
+│   │   │   ├── LEDPair.lua             - tiny rectangle 'LED' indicator (tri-state)
+│   │   │   ├── PowerIndicator.lua      - numerical indicator for power (auto-scaled units)
+│   │   │   ├── RGBLED.lua              - tiny rectangle 'LED' indicator (n-state)
+│   │   │   ├── RadIndicator.lua        - numerical indicator for radiation (auto-scaled units)
+│   │   │   ├── SignalBar.lua           - network signal bar indicator
+│   │   │   ├── StateIndicator.lua      - text + color state indicator
+│   │   │   ├── TriIndicatorLight.lua   - square light indicator (tri-state)
+│   │   │   └── VerticalBar.lua         - vertical percentage bar
+│   │   ├── AppMultiPane.lua            - multi-pane designed as an app home page
+│   │   ├── ColorMap.lua                - color map (for testing, shows all colors in a row)
+│   │   ├── DisplayBox.lua              - container element used as the root of the element tree, uses a window object as parent
+│   │   ├── Div.lua                     - container element, uses a normal element as its parent
+│   │   ├── ListBox.lua                 - scrolling listbox
+│   │   ├── MultiPane.lua               - multi-pane, to be used with a tab control to show multiple views in the same place
+│   │   ├── PipeNetwork.lua             - pipe network, used on main screen (as an example)
+│   │   ├── Rectangle.lua               - container element with an optional boarder, uses a normal element as its parent
+│   │   ├── TextBox.lua                 - text box, supports text alignment and wrapping
+│   │   └── Tiling.lua                  - alternating tiling pattern element
+│   ├── core.lua                        - core graphics utilities
+│   ├── element.lua                     - base 'class' of all graphics elements
+│   ├── events.lua                      - mouse/keyboard event handling
+│   ├── flasher.lua                     - handler for flashing indicators
+│   └── themes.lua                      - color theme management/definitions
+├── lockbox/                            = select lua-lockbox files
 ├── pocket/                             = 
 │   ├── config/                         = 
 │   │   └── system.lua                  - 
