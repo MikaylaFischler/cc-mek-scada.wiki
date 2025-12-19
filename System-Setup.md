@@ -209,8 +209,7 @@ The defaults are as follows:
 
 The Reactor PLC computer requires a minimum of two peripherals, a communications modem and a Fission Reactor Logic Adapter (NOT a Fission Reactor Port).
 
-<img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/06c4238f-5e4b-4fc8-ba30-6e6914360e07">
-> TODO: IMAGE REQUIRES UPDATING
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/a618e0bb-ba8f-4bcf-b51d-623c0e537eb6" />
 
 The Reactor PLC is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on a Reactor PLC.
 
@@ -220,8 +219,7 @@ RTU Gateway computers can connect to many different peripherals. Your machines c
 
 Additionally, redstone can be put on any side of the computer (bundled and not bundled) or via a redstone relay.
 
-<img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fb6e681e-49db-4856-9400-1e5f445a4e73">
-> TODO: IMAGE REQUIRES UPDATING
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/5540e2a1-4f44-4ed1-9630-8f00b8095afe" />
 
 For details on setting up waste control, see [this page](Waste-Setup#valve-setup)!
 
@@ -231,8 +229,7 @@ The RTU Gateway is configured with a [GUI configurator tool](https://github.com/
 
 The Supervisor computer requires at least one peripheral, a communications modem. This can be attached on any side. No other peripheral connections are required.
 
-<img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2e33c890-e29b-46f8-8f2c-3ba8ea74deca">
-> TODO: IMAGE REQUIRES UPDATING
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/5304359f-817e-4717-bc06-9183e80289eb" />
 
 The Supervisor is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator). This can be accessed by running `configure` on the Supervisor.
 
@@ -242,8 +239,7 @@ Additional context on facility dynamic tank configuration can be found on that c
 
 The Coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs one speaker and at least one communications modem.
 
-<img width="831" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0e651fa3-005e-494e-b517-255ea58ce181">
-> TODO: IMAGE REQUIRES UPDATING
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/0feff93f-02b0-4b70-a2e1-469b5a14d3f5" />
 
 The Coordinator is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the Coordinator.
 
