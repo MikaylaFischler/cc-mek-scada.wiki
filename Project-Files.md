@@ -229,50 +229,6 @@ cc-mek-scada/
 ### Last Updated for v1.8.5-beta
 
 ```
-├── reactor-plc/                     = reactor PLC application
-│   ├── panel/                       = reactor PLC front panel
-│   │   ├── front_panel.lua          - reactor PLC front panel UI
-│   │   └── style.lua                - styling constants for PLC UI
-│   ├── configure.lua                - reactor PLC configurator function
-│   ├── databus.lua                  - front panel PSIL
-│   ├── plc.lua                      - reactor PLC core functions: RPS and comms
-│   ├── renderer.lua                 - GUI renderer control
-│   ├── startup.lua                  - reactor PLC startup application
-│   └── threads.lua                  - reactor PLC runtime "threads" (co-routines, main app)
-├── rtu/                             = RTU gateway application
-│   ├── dev/                         = RTU interfaces
-│   │   ├── boilerv_rtu.lua          - boiler [valve] RTU interface
-│   │   ├── dynamicv_rtu.lua         - dynamic tank [valve] RTU interface
-│   │   ├── envd_rtu.lua             - environment detector RTU interface
-│   │   ├── imatrix_rtu.lua          - induction matrix RTU interface
-│   │   ├── redstone_rtu.lua         - redstone RTU interface
-│   │   ├── sna_rtu.lua              - solar neutron activator RTU interface
-│   │   ├── sps_rtu.lua              - supercritical phase shifter RTU interface
-│   │   └── turbinev_rtu.lua         - turbine [valve] RTU interface
-│   ├── panel/                       = RTU gateway front panel
-│   │   ├── front_panel.lua          - RTU gateway front panel UI
-│   │   └── style.lua                - styling constants for RTU gateway UI
-│   ├── configure.lua                - RTU gateway configurator function
-│   ├── databus.lua                  - front panel PSIL
-│   ├── modbus.lua                   - MODBUS comms protocol and I/O control handling
-│   ├── renderer.lua                 - GUI renderer control
-│   ├── rtu.lua                      - RTU gateway core functions: comms and RTU unit init
-│   ├── startup.lua                  - RTU gateway startup application
-│   └── threads.lua                  - RTU gateway runtime "threads" (co-routines, main app)
-├── scada-common/                    = common and system files
-│   ├── audio.lua                    - alarm audio signals and control code
-│   ├── comms.lua                    - system communications protocol and packet constructors
-│   ├── constants.lua                - system-wide constants, safety thresholds, and conversion factors
-│   ├── crash.lua                    - crash message handling
-│   ├── log.lua                      - system logging
-│   ├── mqueue.lua                   - message queue object
-│   ├── network.lua                  - network interface abstraction and cryptography
-│   ├── ppm.lua                      - PPM - protected peripheral manager
-│   ├── psil.lua                     - PSIL - publisher-subscriber interface layer
-│   ├── rsio.lua                     - redstone I/O mappings and helper functions
-│   ├── tcd.lua                      - TCD - timer callback dispatcher (call functions after a delay)
-│   ├── types.lua                    - common data types and constructors
-│   └── util.lua                     - system utility functions (prints, math, strings, clock & watchdog timers, etc)
 ├── supervisor/                      = supervisor application
 │   ├── panel/                       = supervisor front panel
 │   │   ├── components/              = front panel UI componenets
@@ -440,44 +396,58 @@ cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
 │   ├── renderer.lua                    - GUI renderer control
 │   ├── startup.lua                     - Pocket application startup
 │   └── threads.lua                     - Pocket threads, application core
-├── reactor-plc/                        = 
-│   ├── config/                         = 
-│   │   ├── check.lua                   - 
-│   │   └── system.lua                  - 
-│   ├── panel/                          = 
-│   │   ├── front_panel.lua             - 
-│   │   └── style.lua                   - 
-│   ├── configure.lua                   - 
-│   ├── databus.lua                     - 
-│   ├── plc.lua                         - 
-│   ├── renderer.lua                    - 
-│   ├── startup.lua                     - 
-│   └── threads.lua                     - 
-├── rtu/                                = 
-│   ├── config/                         = 
-│   │   ├── check.lua                   - 
-│   │   ├── peripherals.lua             - 
-│   │   ├── redstone.lua                - 
-│   │   └── system.lua                  - 
-│   ├── dev/                            = 
-│   │   ├── boilerv_rtu.lua             - 
-│   │   ├── dynamicv_rtu.lua            - 
-│   │   ├── envd_rtu.lua                - 
-│   │   ├── imatrix_rtu.lua             - 
-│   │   ├── redstone_rtu.lua            - 
-│   │   ├── sna_rtu.lua                 - 
-│   │   ├── sps_rtu.lua                 - 
-│   │   └── turbinev_rtu.lua            - 
-│   ├── panel/                          = 
-│   │   ├── front_panel.lua             - 
-│   │   └── style.lua                   - 
-│   ├── configure.lua                   - 
-│   ├── databus.lua                     - 
-│   ├── modbus.lua                      - 
-│   ├── renderer.lua                    - 
-│   ├── rtu.lua                         - 
-│   ├── startup.lua                     - 
-│   └── threads.lua                     - 
+├── reactor-plc/                        = Reactor PLC application
+│   ├── config/                         = Reactor PLC configurator sections
+│   │   ├── check.lua                   - Reactor PLC self-check tool
+│   │   └── system.lua                  - system configuration management
+│   ├── panel/                          = Reactor PLC front panel
+│   │   ├── front_panel.lua             - Reactor PLC front panel UI
+│   │   └── style.lua                   - styling constants for PLC UI
+│   ├── configure.lua                   - Reactor PLC configurator
+│   ├── databus.lua                     - front panel PSIL
+│   ├── plc.lua                         - Reactor PLC core functions: RPS and comms
+│   ├── renderer.lua                    - GUI renderer control
+│   ├── startup.lua                     - Reactor PLC startup application
+│   └── threads.lua                     - Reactor PLC runtime "threads" (co-routines, main app)
+├── rtu/                                = RTU Gateway application
+│   ├── config/                         = RTU Gateway configurator sections
+│   │   ├── check.lua                   - RTU Gateway self-check tool
+│   │   ├── peripherals.lua             - RTU Gateway peripheral configuration
+│   │   ├── redstone.lua                - RTU Gateway redstone configuration
+│   │   └── system.lua                  - system configuration management
+│   ├── dev/                            = RTU interfaces
+│   │   ├── boilerv_rtu.lua             - boiler [valve] RTU interface
+│   │   ├── dynamicv_rtu.lua            - dynamic tank [valve] RTU interface
+│   │   ├── envd_rtu.lua                - environment detector RTU interface
+│   │   ├── imatrix_rtu.lua             - induction matrix RTU interface
+│   │   ├── redstone_rtu.lua            - redstone RTU interface
+│   │   ├── sna_rtu.lua                 - solar neutron activator RTU interface
+│   │   ├── sps_rtu.lua                 - supercritical phase shifter RTU interface
+│   │   └── turbinev_rtu.lua            - turbine [valve] RTU interface
+│   ├── panel/                          = RTU Gateway front panel
+│   │   ├── front_panel.lua             - RTU Gateway front panel UI
+│   │   └── style.lua                   - styling constants for RTU Gateway UI
+│   ├── configure.lua                   - RTU Gateway configurator
+│   ├── databus.lua                     - front panel PSIL
+│   ├── modbus.lua                      - MODBUS comms protocol and I/O control handling
+│   ├── renderer.lua                    - GUI renderer control
+│   ├── rtu.lua                         - RTU Gateway core functions: comms and RTU unit init
+│   ├── startup.lua                     - RTU Gateway startup application
+│   └── threads.lua                     - RTU Gateway runtime "threads" (co-routines, main app)
+├── scada-common/                       = common and system files
+│   ├── audio.lua                       - alarm audio signals and control code
+│   ├── comms.lua                       - system communications protocol and packet constructors
+│   ├── constants.lua                   - system-wide constants, safety thresholds, and conversion factors
+│   ├── crash.lua                       - crash message handling
+│   ├── log.lua                         - system logging
+│   ├── mqueue.lua                      - message queue object
+│   ├── network.lua                     - network interface abstraction and cryptography
+│   ├── ppm.lua                         - PPM - protected peripheral manager
+│   ├── psil.lua                        - PSIL - publisher-subscriber interface layer
+│   ├── rsio.lua                        - redstone I/O mappings and helper functions
+│   ├── tcd.lua                         - TCD - timer callback dispatcher (call functions after a delay)
+│   ├── types.lua                       - common data types and constructors
+│   └── util.lua                        - system utility functions (prints, math, strings, clock & watchdog timers, etc)
 ├── scada-common/                       = 
 │   ├── audio.lua                       - 
 │   ├── comms.lua                       - 
