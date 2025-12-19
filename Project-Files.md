@@ -229,102 +229,6 @@ cc-mek-scada/
 ### Last Updated for v1.8.5-beta
 
 ```
-cc-mek-scada/                        = ComputerCraft Mekanism SCADA system
-├── coordinator/                     = coordinator application
-│   ├── session/                     = coordinator device sessions
-│   │   ├── apisessions.lua          - session manager for API
-│   │   └── pocket.lua               - pocket API session
-│   ├── ui/                          = coordinator UI definitions
-│   │   ├── components/              = coordinator UI componenets
-│   │   │   ├── boiler.lua           - boiler display for overview
-│   │   │   ├── imatrix.lua          - induction matrix display on main screen
-│   │   │   ├── pkt_entry.lua        - pocket computer entry on front panel connections list
-│   │   │   ├── processctl.lua       - process control interface on main screen
-│   │   │   ├── reactor.lua          - reactor display for overview
-│   │   │   ├── turbine.lua          - turbine display for overview
-│   │   │   ├── unit_detail.lua      - unit detail display on unit monitors
-│   │   │   ├── unit_flow.lua        - unit display on flow monitor
-│   │   │   └── unit_overview.lua    - unit overview on primary monitor
-│   │   ├── layout/                  = monitor UI layout files
-│   │   │   ├── flow_view.lua        - flow monitor display
-│   │   │   ├── front_panel.lua      - coordinator front panel UI
-│   │   │   ├── main_view.lua        - main screen on primary monitor
-│   │   │   └── unit_view.lua        - unit screens on unit monitors
-│   │   ├── dialog.lua               - functions for terminal dialogs
-│   │   ├── pgi.lua                  - protected graphics interface for managing list elements
-│   │   └── style.lua                - styling constants for coordinator UI
-│   ├── config.lua                   - coordinator configuration file
-│   ├── coordinator.lua              - coordinator core functions: comms, monitor configuration, dmesg helpers
-│   ├── iocontrol.lua                - I/O data and PSIL for unit & facility statuses and build
-│   ├── process.lua                  - process control functions and settings access
-│   ├── renderer.lua                 - GUI renderer control
-│   ├── sounder.lua                  - speaker sounder tone generation and control
-│   └── startup.lua                  - main coordinator application
-├── graphics/                        = graphics library
-│   ├── elements/                    = all graphics elements
-│   │   ├── animations/              = animated elements
-│   │   │   └── waiting.lua          - loading spinning animation
-│   │   ├── controls/                = control elements
-│   │   │   ├── app.lua              - app icon button
-│   │   │   ├── checkbox.lua         - basic checkbox/selectbox
-│   │   │   ├── hazard_button.lua    - button with hazard pattern around it
-│   │   │   ├── multi_button.lua     - multi-choice button
-│   │   │   ├── push_button.lua      - push button, single press then releases
-│   │   │   ├── radio_2d.lua         - multi-choice matrix layout radio button
-│   │   │   ├── radio_button.lua     - multi-choice vertical layout radio button
-│   │   │   ├── sidebar.lua          - sidebar vertical tab selector
-│   │   │   ├── spinbox_numeric.lua  - fixed-point number spinbox input
-│   │   │   ├── switch_button.lua    - switch button, single press toggles state
-│   │   │   └── tabbar.lua           - horizontal tab selector
-│   │   ├── form/                    = user input form fields
-│   │   │   ├── number_field.lua     - numeric form field input
-│   │   │   └── text_field.lua       - text form field input
-│   │   ├── indicators/              = indicator elements
-│   │   │   ├── alight.lua           - alarm light indicator (quad-state)
-│   │   │   ├── coremap.lua          - reactor core map
-│   │   │   ├── data.lua             - numerical data indicator w/ labels & units
-│   │   │   ├── hbar.lua             - horizontal percentage bar
-│   │   │   ├── icon.lua             - single character indicator w/ color
-│   │   │   ├── led.lua              - tiny rectangle 'LED' indicator (on/off)
-│   │   │   ├── ledpair.lua          - tiny rectangle 'LED' indicator (tri-state)
-│   │   │   ├── ledrgb.lua           - tiny rectangle 'LED' indicator (n-state)
-│   │   │   ├── light.lua            - square light indicator (on/off)
-│   │   │   ├── power.lua            - numerical indicator for power (auto-scaled units)
-│   │   │   ├── rad.lua              - numerical indicator for radiation (auto-scaled units)
-│   │   │   ├── state.lua            - text + color state indicator
-│   │   │   ├── trilight.lua         - square light indicator (tri-state)
-│   │   │   └── vbar.lua             - vertical percentage bar
-│   │   ├── colormap.lua             - color map (for testing, shows all colors in a row)
-│   │   ├── displaybox.lua           - container element used as the root of the element tree, uses a window object as parent
-│   │   ├── div.lua                  - container element, uses a normal element as its parent
-│   │   ├── listbox.lua              - scrolling listbox
-│   │   ├── multipane.lua            - multi-pane, to be used with a tab control to show multiple views in the same place
-│   │   ├── pipenet.lua              - pipe network, used on main screen (as an example)
-│   │   ├── rectangle.lua            - container element with an optional boarder, uses a normal element as its parent
-│   │   ├── textbox.lua              - text box, supports text alignment and wrapping
-│   │   └── tiling.lua               - alternating tiling pattern element
-│   ├── core.lua                     - core graphics utilities
-│   ├── element.lua                  - base "class" of all graphics elements
-│   ├── events.lua                   - mouse/keyboard event handling
-│   └── flasher.lua                  - handler for flashing indicators
-├── lockbox/                         = select lua-lockbox files
-├── pocket/                          = pocket computer application
-│   ├── ui/                          = pocket UI definitions
-│   │   ├── components/              = pocket UI componenets
-│   │   │   └── conn_waiting.lua     - connection waiting spinners
-│   │   ├── pages/                   = pocket tabbed pages
-│   │   │   ├── boiler_page.lua      - boiler tab page
-│   │   │   ├── home_page.lua        - home tab page
-│   │   │   ├── reactor_page.lua     - reactor tab page
-│   │   │   ├── turbine_page.lua     - turbine tab page
-│   │   │   └── unit_page.lua        - unit overview tab page
-│   │   ├── main.lua                 - main UI display
-│   │   └── style.lua                - styling constants for pocket UI
-│   ├── config.lua                   - pocket configuration file
-│   ├── iocontrol.lua                - pocket I/O (PSIL and data)
-│   ├── pocket.lua                   - pocket core functions: comms
-│   ├── renderer.lua                 - GUI renderer control
-│   └── startup.lua                  - main pocket application
 ├── reactor-plc/                     = reactor PLC application
 │   ├── panel/                       = reactor PLC front panel
 │   │   ├── front_panel.lua          - reactor PLC front panel UI
@@ -498,44 +402,44 @@ cc-mek-scada/                           = ComputerCraft Mekanism SCADA system
 │   ├── flasher.lua                     - handler for flashing indicators
 │   └── themes.lua                      - color theme management/definitions
 ├── lockbox/                            = select lua-lockbox files
-├── pocket/                             = 
-│   ├── config/                         = 
-│   │   └── system.lua                  - 
-│   ├── ui/                             = 
-│   │   ├── apps/                       = 
-│   │   │   ├── about.lua               - 
-│   │   │   ├── alarm.lua               - 
-│   │   │   ├── comps.lua               - 
-│   │   │   ├── control.lua             - 
-│   │   │   ├── facility.lua            - 
-│   │   │   ├── guide.lua               - 
-│   │   │   ├── loader.lua              - 
-│   │   │   ├── process.lua             - 
-│   │   │   ├── radiation.lua           - 
-│   │   │   ├── unit.lua                - 
-│   │   │   └── waste.lua               - 
-│   │   ├── components/                 = 
-│   │   │   └── conn_waiting.lua        - 
-│   │   ├── pages/                      = 
-│   │   │   ├── dynamic_tank.lua        - 
-│   │   │   ├── facility_matrix.lua     - 
-│   │   │   ├── facility_sps.lua        - 
-│   │   │   ├── guide_section.lua       - 
-│   │   │   ├── home_page.lua           - 
-│   │   │   ├── unit_boiler.lua         - 
-│   │   │   ├── unit_reactor.lua        - 
-│   │   │   └── unit_turbine.lua        - 
-│   │   ├── docs.lua                    - 
-│   │   ├── main.lua                    - 
-│   │   └── style.lua                   - 
-│   ├── configure.lua                   - 
-│   ├── iocontrol.lua                   - 
-│   ├── iorx.lua                        - 
-│   ├── pocket.lua                      - 
-│   ├── process.lua                     - 
-│   ├── renderer.lua                    - 
-│   ├── startup.lua                     - 
-│   └── threads.lua                     - 
+├── pocket/                             = Pocket computer application
+│   ├── config/                         = Pocket configurator sections
+│   │   └── system.lua                  - system configuration management
+│   ├── ui/                             = Pocket UI definitions
+│   │   ├── apps/                       = Pocket 'applications'
+│   │   │   ├── about.lua               - system about app
+│   │   │   ├── alarm.lua               - alarm viewing and testing app
+│   │   │   ├── comps.lua               - computer info app
+│   │   │   ├── control.lua             - facility control app
+│   │   │   ├── facility.lua            - facility management app
+│   │   │   ├── guide.lua               - system guide app
+│   │   │   ├── loader.lua              - app loader pseudo-app
+│   │   │   ├── process.lua             - process management app
+│   │   │   ├── radiation.lua           - radiation monitor app
+│   │   │   ├── unit.lua                - unit management app
+│   │   │   └── waste.lua               - waste management app
+│   │   ├── components/                 = Pocket UI componenets
+│   │   │   └── conn_waiting.lua        - connection waiting spinners
+│   │   ├── pages/                      = Pocket tabbed pages and other objects
+│   │   │   ├── dynamic_tank.lua        - dynamic tank page
+│   │   │   ├── facility_matrix.lua     - induction matrix page
+│   │   │   ├── facility_sps.lua        - sps page
+│   │   │   ├── guide_section.lua       - documentation guide section
+│   │   │   ├── home_page.lua           - home tab page
+│   │   │   ├── unit_boiler.lua         - boiler tab page
+│   │   │   ├── unit_reactor.lua        - reactor tab page
+│   │   │   └── unit_turbine.lua        - turbine tab page
+│   │   ├── docs.lua                    - documentation definitions
+│   │   ├── main.lua                    - main UI display
+│   │   └── style.lua                   - styling constants for Pocket UI
+│   ├── configure.lua                   - Pocket configurator
+│   ├── iocontrol.lua                   - Pocket I/O (PSIL and data)
+│   ├── iorx.lua                        - Pocket data receiver
+│   ├── pocket.lua                      - Pocket core functions: comms
+│   ├── process.lua                     - process management coordination
+│   ├── renderer.lua                    - GUI renderer control
+│   ├── startup.lua                     - Pocket application startup
+│   └── threads.lua                     - Pocket threads, application core
 ├── reactor-plc/                        = 
 │   ├── config/                         = 
 │   │   ├── check.lua                   - 
