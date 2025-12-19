@@ -3,7 +3,7 @@
 
 # Reactor Programmable Logic Controller
 
-Unlike the RTU Gateways, this device both provides an interface to a peripheral (the reactor) to the Supervisor, but also takes actions on its own. This application provides:
+Unlike the RTU Gateways, this device both provides an interface to a peripheral (the reactor) for the Supervisor, but also takes actions on its own. This application provides:
 
 * The Reactor Protection System (RPS)
 * Communications interface with the Supervisor for manual and automatic control and reporting of build and status information
@@ -31,7 +31,7 @@ Documentation for the setup/configurator of Reactor PLCs can be found on the pag
 
 <img width="800" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e85aef2f-1743-4b9e-b566-83dfd9944420">
 
-The front panel of the PLC should provide all the information you need to see what it's up to. This front panel is designed to look industrial, not a beautiful modern display screen. It uses "LEDs" to indicate states, and is color themed to look like an industrial automation device.
+The front panel of the Reactor PLC provide system status information, designed to match industrial hardware designs using "LEDs" to indicate state.
 
 ### System Status
 - STATUS: green if initialized OK, red otherwise
