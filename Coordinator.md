@@ -39,9 +39,9 @@ This provides overview information of the status of the coordinator computer.
 
 * STATUS: green, currently nothing can turn it red
 * HEARTBEAT: 0.5s on 0.5s off if all timings are exact (unlikely): indicates the main loop is running OK
-- MODEM: green off if disconnected, yellow if no link is detected, green on if connected
-  - WD MODEM: if using wired and wireless, this is the wired modem status
-  - WL MODEM: if using wired and wireless, this is the wireless modem status
+* MODEM: green off if disconnected, yellow if no link is detected, green on if connected
+  * WD MODEM: if using wired and wireless, this is the wired modem status
+  * WL MODEM: if using wired and wireless, this is the wireless modem status
 * NETWORK: gray for no connection (always gray if networking is disabled), red if supervisor connection denied generically, yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor
 
 #### Additional Peripherals
