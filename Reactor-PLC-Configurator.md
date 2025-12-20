@@ -14,6 +14,7 @@ General Tips:
 1. [Main Menu](#main-menu)
 1. [Change Log](#change-log)
 1. [View Configuration](#view-configuration)
+1. [Self-Check](#self-check)
 1. [Import Legacy `config.lua`](#import-legacy-configlua)
 1. [Configure System](#configure-system)
    1. [PLC Configuration Options](#plc-configuration-options)
@@ -45,6 +46,12 @@ There is an embedded configuration file change log that will show what fields ha
 This option shows the currently active configuration of the device. Facility authentication keys will be censored via asterisks, but can be shown via the unhide button.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e1e9bac3-26d5-48d6-ab89-9d8a3646670e">
+
+## Self-Check
+
+The Reactor PLC configurator includes a self-check routine that can check your configuration and connections, providing instructions on how to fix various issues.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c7671cb8-b43f-48a5-815a-1a235fa621fa" />
 
 ## Import Legacy `config.lua`
 
