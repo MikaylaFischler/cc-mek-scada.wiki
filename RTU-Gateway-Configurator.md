@@ -102,23 +102,34 @@ The first and only gateway specific setting is the volume to use with the connec
 
 ### Network Configuration
 
+You can configure a wired and/or wireless modem for networking. If you select both, you can chose if the wireless modem should be preferred, otherwise the wired one will be. The preferred interface is the connection that will be maintained when available, only using the other when it is not.
+
+> [!WARNING]
+> Do not select a wired modem connected to anything except a communications network. If you share peripherals across multiple devices, you may incorrectly configure the same peripheral for multiple devices.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8d0c1055-7943-46a6-bc1a-5a1fffdb833d" />
+
 You will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5a96a194-0b7d-4b87-acab-9ddc83048e3f">
 
 Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the supervisor is no longer available. If your server is very laggy, you may need to increase this, but be wary of the RTTs that the supervisor shows on its front panel screens.
 
-Second, for a very basic level of security/utility there is the connection range, which prevents the PLC from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
+Second, for a very basic level of security/utility there is the connection range, which prevents the PLC from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. This is only applied on wireless connections, not wired ones.
 
+> [!NOTE]
 > This may be changed in the future to block packets with nil distance if a max range is configured.
 
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/68a3eed4-e546-4ea4-ab8b-dfb621c05cfe">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/75ee1b0f-0dd8-4eee-be37-944580676db9" />
 
-Finally for network configuration is a more solid security feature (solid enough for a block game). You can provide a passkey as a facility key (same for every device on your network) that will be used to perform an HMAC-MD5 message authentication hash on each packet. This verifies packets received are authentic and from one of your devices. It does NOT encrypt your data (that takes far too long), but there should be no need for it to do so. This feature prevents others from connecting to or even controlling your system.
+Finally for network configuration is a more solid security feature (solid enough for a block game). You can provide a passkey as a facility key (same for every device on your network) that will be used to perform an HMAC-MD5 message authentication hash on each packet transmitted and received over a wireless network. This verifies packets received are authentic and from one of your devices. It does NOT encrypt your data (that takes far too long), but there should be no need for it to do so. This feature prevents others from connecting to or even controlling your system.
 
 Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintext (human readable), so anyone who has access to that computer or the server's filesystem (like admins) can see it.
 
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8f8c5db3-9724-43a7-a19b-479c98a9b4bc">
+> [!TIP]
+> Wired communications do not use the authentication, so they have less overhead. If you select them as preferred, the wireless network would only be used on failure of the wired one, allowing you to minimize performance impacts while maintaining security.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8c4c0646-870d-4aac-93ad-a3ccb2f5f081" />
 
 ### Logging Configuration
 
