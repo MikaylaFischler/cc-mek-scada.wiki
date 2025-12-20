@@ -77,7 +77,11 @@ Next you will set the Unit ID. If you have a networked reactor, you are currentl
 Next you have the option to configure emergency coolant control. This is distinct from the supervisor's emergency coolant control that operates through RTUs. This is recommended for non-networked PLCs, but you can also set it up with networked ones to. Just make sure that emergency coolant pipes allow flow with either this signal or a signal from the RTU, not both in sequence (since that would require both to be active, not providing any safety redundancy). For example, one water pipe could be controlled by the PLC and a separate pipe could be controlled by an RTU.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cb219b06-7d49-459f-bf32-ba115a9c4444">
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cc7d2518-778a-4ec7-b669-b1b78a821500">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8711f93b-c6c0-428d-a31e-4a6a02e139f7" />
+
+If you have a non-standard connection, you may chose the advanced option of inverting this redstone output. Normally, pipes are closed with a redstone signal, so you should not invert this. If you have intermediate redstone components and need to invert it, you may do so here.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f34d3e37-cf8e-4d8e-9169-3f19974b3ebf" />
 
 ### Network Configuration
 
