@@ -233,11 +233,23 @@ You can then confirm the input and will be sent back to the main peripheral conf
 
 ## Redstone Connections
 
-Here you can configure all the RTU redstone connections you have. First, you will see a list of your currently configured inputs and outputs (I/O). From here, you can edit an entry or delete an entry. Editing will bring up the same prompt as was used to initially create the I/O entry.
+Here you can configure all the RTU redstone connections you have. You can configure redstone both on the RTU Gateway computer itself and on any number of redstone relay peripherals.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/cc75925c-453a-4442-bea9-ece4914aa24c" />
+
+If a redstone relay you previously configured can't be found, you can still configure it, but it won't work until reconnected.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8881356e-d1c5-45f3-89db-40aa8d07b5d4" />
+
+If a redstone relay you connected isn't showing up, you can click "I don't see my relay!" for tips on connecting it.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0fe6074b-8298-4c20-8a99-1c205e63b5af" />
+
+After selecting the computer (local) or redstone relay CONFIG button, you will see a list of your currently configured inputs and outputs (I/O). From here, you can edit an entry or delete an entry. Editing will bring up the same prompt as was used to initially create the I/O entry.
 
 Changes, BEFORE being applied, can be reverted with the `Revert Changes` button to the last redstone configuration that was applied. Changes can be applied by using the `Apply` button.
 
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/17ca0e2d-0983-4499-8d64-26bc2d925cd1">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2fbcc8d0-15d7-46ec-8063-0e473413a3c6" />
 
 If settings save successfully, you will see this first screen. If it fails, you will see this second screen.
 
