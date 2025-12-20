@@ -39,6 +39,9 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
 1. [SCADA Network](#scada-network)
    1. [Network Channels](#network-channels)
    1. [Network Connectivity](#network-connectivity)
+      1. [Wireless Network](#wireless-connectivity)
+      1. [Wired Network](#wired-connectivity)
+      1. [Redundant/Dual Connections](#redundant-dual-connections)
 1. [Device Setup and Configuration](#device-setup-and-configuration)
    1. [Reactor PLC Setup](#reactor-plc-setup)
    1. [RTU Gateway Setup](#rtu-gateway-setup)
@@ -206,9 +209,9 @@ The defaults are as follows:
 
 Each computer in the SCADA system needs to be connected to the Supervisor (and additionally the Coordinator for the Pocket computer) via a ComputerCraft network connection. This can be done both with wired and wireless connections, except in the case of the Pocket computer that can only be used wirelessly.
 
-#### Wireless Connectivity
+#### Wireless Network
 
-#### Wired Connectivity
+#### Wired Network
 
 #### Redundant/Dual Connections
 
