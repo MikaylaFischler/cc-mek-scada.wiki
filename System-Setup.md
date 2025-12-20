@@ -222,6 +222,11 @@ Each device would get one wireless modem attached in order to connect it. Pocket
 
 #### Wired Network
 
+The Reactor PLC, RTU Gateway, and Coordinator may be connected to the Supervisor via wired modems and network cables. Do caution that if the wire breaks, the connection will be lost unless you also have wireless modems (see the next section). You do not need to right click the modems to turn them red like you need to for peripherals.
+
+> [!CAUTION]
+> It is important to only connect computers to each other on that network cable/network. Also including peripherals will make them show up on all devices and this could cause misconfiguration. In the case of the Reactor PLC, it is designed for only one reactor connection, so connecting multiple may leave the others unprotected as multiple Reactor PLCs may connect to the same reactor, leaving others unmanaged.
+
 #### Redundant/Dual Connections
 
 ## Device Setup and Configuration
