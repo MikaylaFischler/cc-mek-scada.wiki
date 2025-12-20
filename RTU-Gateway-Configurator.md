@@ -36,7 +36,7 @@ Below are two examples of the main menu. If the configurator is started by the R
 If a legacy config.lua file is present, the import option will be shown as seen below.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/84f42b01-dac9-4c63-a6b4-1db1421fb577">
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2459c556-7140-4cf8-91f9-d91c55efcaef">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6d0adee4-a3dd-4668-b35b-6a116164a3a2" />
 
 ## Change Log
 
@@ -49,6 +49,13 @@ There is an embedded configuration file change log that will show what fields ha
 Here you can view the current configuration of the RTU gateway itself. This does not include configurations of the peripherals connected.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b23a5193-a1ec-46e5-bb73-bdc7bd05d6c1">
+
+## Self-Check
+
+The RTU Gateway configurator includes a self-check routine that can check your configuration and connections, providing instructions on how to fix various issues.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/3ed10638-8ed2-4f79-ad25-396be4205ad2" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f106f470-34a2-4d18-9659-876debb56eb4" />
 
 ## Import Legacy `config.lua`
 
