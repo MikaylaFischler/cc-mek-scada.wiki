@@ -202,6 +202,16 @@ The defaults are as follows:
 * `CRD_CHANNEL` : default 16243, channel for Coordinator communication (listened on by the Coordinator)
 * `PKT_CHANNEL` : default 16244, channel for Pocket Computer communication (listened on by all Pocket Computers)
 
+### Network Connectivity
+
+Each computer in the SCADA system needs to be connected to the Supervisor (and additionally the Coordinator for the Pocket computer) via a ComputerCraft network connection. This can be done both with wired and wireless connections, except in the case of the Pocket computer that can only be used wirelessly.
+
+#### Wireless Connectivity
+
+#### Wired Connectivity
+
+#### Redundant/Dual Connections
+
 ## Device Setup and Configuration
 
 Any peripheral touching a computer can be on any side. Diagrams below show certain sides purely as an example. I personally think Ender modems look cute as computer hats.
