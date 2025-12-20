@@ -211,6 +211,15 @@ Each computer in the SCADA system needs to be connected to the Supervisor (and a
 
 #### Wireless Network
 
+The most common setup of the system is to use Ender modems to connect all devices. These have infinite range and can cross dimenisions, allowing you to place your control room and reactors anywhere. You may also use basic wireless modems, but these have range impacted by things like walls and weather, so this is not recommended.
+
+> [!IMPORTANT]
+> When documentation refers to a "wireless" modem elsewhere, this refers to an Ender modem OR basic wireless modem. Ender modems are always the recommended wireless modem option.
+
+Each device would get one wireless modem attached in order to connect it. Pocket computers need to be crafted with the modem to attach it.
+
+<img width="381" height="197" alt="image" src="https://github.com/user-attachments/assets/8a0892e3-8b4e-478a-babd-84483e4766b5" />
+
 #### Wired Network
 
 #### Redundant/Dual Connections
