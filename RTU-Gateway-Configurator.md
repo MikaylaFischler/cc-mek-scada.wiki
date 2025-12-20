@@ -1,6 +1,6 @@
 # RTU Gateway Configurator Tool
 
-The RTU gateway configurator tool can be brought up any time from the terminal by running `configure` on an RTU gateway. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
+The RTU Gateway configurator tool can be brought up any time from the terminal by running `configure` on an RTU Gateway. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
 - You can paste values into number/text fields
@@ -32,7 +32,7 @@ General Tips:
 
 ## Main Menu
 
-Below are two examples of the main menu. If the configurator is started by the RTU gateway app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view gateway configuration, peripheral connections, redstone connections, and color options buttons will be enabled (unlike in the first example).
+Below are two examples of the main menu. If the configurator is started by the RTU Gateway app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view gateway configuration, peripheral connections, redstone connections, and color options buttons will be enabled (unlike in the first example).
 
 If a legacy config.lua file is present, the import option will be shown as seen below.
 
@@ -47,7 +47,7 @@ There is an embedded configuration file change log that will show what fields ha
 
 ## View Gateway Configuration
 
-Here you can view the current configuration of the RTU gateway itself. This does not include configurations of the peripherals connected.
+Here you can view the current configuration of the RTU Gateway itself. This does not include configurations of the peripherals connected.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b23a5193-a1ec-46e5-bb73-bdc7bd05d6c1">
 
@@ -66,7 +66,7 @@ It is strongly encouraged to only do this while all your peripherals are connect
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/50f5ef4c-34ab-4087-a04a-5e98b440df37">
 
-If you choose to continue or you have all your devices connected, you will next see this screen summarizing the basic RTU gateway configurations.
+If you choose to continue or you have all your devices connected, you will next see this screen summarizing the basic RTU Gateway configurations.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4dec4469-83df-4e4c-9461-fde10e227edf">
 
@@ -92,7 +92,7 @@ Or this one if there was somehow a problem saving the settings.
 
 ## Configure System
 
-This option will walk you through configuring the RTU gateway. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
+This option will walk you through configuring the RTU Gateway. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
 
 ### RTU Gateway Configuration Options
 
@@ -113,9 +113,9 @@ You will need to provide channel information next. These are the channels you ha
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5a96a194-0b7d-4b87-acab-9ddc83048e3f">
 
-Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the supervisor is no longer available. If your server is very laggy, you may need to increase this, but be wary of the RTTs that the supervisor shows on its front panel screens.
+Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the Supervisor is no longer available. If your server is very laggy, you may need to increase this, but be wary of the RTTs that the Supervisor shows on its front panel screens.
 
-Second, for a very basic level of security/utility there is the connection range, which prevents the PLC from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. This is only applied on wireless connections, not wired ones.
+Second, for a very basic level of security/utility there is the connection range, which prevents the RTU Gateway from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. This is only applied on wireless connections, not wired ones.
 
 > [!NOTE]
 > This may be changed in the future to block packets with nil distance if a max range is configured.
@@ -135,7 +135,7 @@ Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintex
 
 Before reaching the summary page, you will configure logging. This is likely to be unmodified, unless you want to store log files on a separate disk in-game for storage size reasons. That would allow for larger log files.
 
-- Log file modes are either "replace the log file each time the main RTU gateway program starts" (not recommended) or "append to the log file each time the main RTU gateway program starts" (recommended)
+- Log file modes are either "replace the log file each time the main RTU Gateway program starts" (not recommended) or "append to the log file each time the main RTU Gateway program starts" (recommended)
 - Log path should be a valid path to somewhere that a file can be created, otherwise the system will error on start
 - Debug messages are only really valuable for finding bugs of course, so if you have a problem and can send more detailed logs by reproducing the problem with debug messages enabled, that's ideal. If you are out to break the program, you might as well enable debug messages before you attempt to do so so the logs are already there. Do be aware this results in significantly larger log files, which may cause them to be recycled (cleared and restarted) more often if there are space problems.
 
@@ -143,7 +143,7 @@ Before reaching the summary page, you will configure logging. This is likely to 
 
 ### Color Options
 
-With color options, you can customize themes and color accessibility options. The RTU gateway has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
+With color options, you can customize themes and color accessibility options. The RTU Gateway has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/a23420d4-5882-4cbf-94a3-8be746262cf1">
 
