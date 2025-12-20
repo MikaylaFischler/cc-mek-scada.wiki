@@ -43,7 +43,9 @@ This is supervisor information, which is not much.
 
 * STATUS: green, currently nothing can turn it red
 * HEARTBEAT: 0.3s on 0.3s off if all timings are exact (unlikely): indicates the main loop is running OK
-* MODEM: green off if disconnected, green on if connected (in gray, the computer ID is shown next to this indicator)
+* MODEM: green off if disconnected, green on if connected
+  * WD MODEM: if using wired and wireless, this is the wired modem status
+  * WL MODEM: if using wired and wireless, this is the wireless modem status
 
 ### PLC Tab
 
