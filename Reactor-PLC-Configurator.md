@@ -1,6 +1,6 @@
 # Reactor PLC Configurator Tool
 
-The reactor PLC configurator tool can be brought up any time from the terminal by running `configure` on a reactor PLC. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
+The Reactor PLC configurator tool can be brought up any time from the terminal by running `configure` on a Reactor PLC. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
 - You can paste values into number/text fields
@@ -27,7 +27,7 @@ General Tips:
 
 ## Main Menu
 
-Below are two examples of the main menu. If the configurator is started by the reactor PLC app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option and color options button will be enabled (unlike in the first example).
+Below are two examples of the main menu. If the configurator is started by the Reactor PLC app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option and color options button will be enabled (unlike in the first example).
 
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
@@ -62,7 +62,7 @@ Or this one if there was somehow a problem saving the settings.
 
 ## Configure System
 
-This option will walk you through configuring the reactor PLC. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
+This option will walk you through configuring the Reactor PLC. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
 
 ### PLC Configuration Options
 
@@ -74,7 +74,7 @@ Next you will set the Unit ID. If you have a networked reactor, you are currentl
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3e1fe21a-0cfa-46e2-aa75-16ecab2ab95b">
 
-Next you have the option to configure emergency coolant control. This is distinct from the supervisor's emergency coolant control that operates through RTUs. This is recommended for non-networked PLCs, but you can also set it up with networked ones to. Just make sure that emergency coolant pipes allow flow with either this signal or a signal from the RTU, not both in sequence (since that would require both to be active, not providing any safety redundancy). For example, one water pipe could be controlled by the PLC and a separate pipe could be controlled by an RTU.
+Next you have the option to configure emergency coolant control. This is distinct from the Supervisor's emergency coolant control that operates through RTUs. This is recommended for non-networked PLCs, but you can also set it up with networked ones to. Just make sure that emergency coolant pipes allow flow with either this signal or a signal from the RTU Gateway, not both in sequence (since that would require both to be active, not providing any safety redundancy). For example, one water pipe could be controlled by the PLC and a separate pipe could be controlled by an RTU.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cb219b06-7d49-459f-bf32-ba115a9c4444">
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/8711f93b-c6c0-428d-a31e-4a6a02e139f7" />
@@ -89,7 +89,7 @@ For networked reactor PLCs, you will need to provide channel information next. T
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d42d62cc-e32c-4a91-92ce-759aea0f30de">
 
-Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the supervisor is no longer available (resulting in a SCRAM if the reactor was running). If your server is very laggy, you may need to increase this, but be wary of the RTTs that the supervisor shows on its front panel screens.
+Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the Supervisor is no longer available (resulting in a SCRAM if the reactor was running). If your server is very laggy, you may need to increase this, but be wary of the RTTs that the Supervisor shows on its front panel screens.
 
 Second, for a very basic level of security/utility there is the connection range, which prevents the PLC from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
 
@@ -116,7 +116,7 @@ Before reaching the summary page, you will configure logging. This is likely to 
 
 ### Color Options
 
-With color options, you can customize themes and color accessibility options. The reactor PLC has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
+With color options, you can customize themes and color accessibility options. The Reactor PLC has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0d42b689-3076-4fa2-99bb-961ff83e1dd1">
 
