@@ -210,9 +210,6 @@ The defaults are as follows:
 
 Each computer in the SCADA system needs to be connected to the Supervisor (and additionally the Coordinator for the Pocket computer) via a ComputerCraft network connection. This can be done both with wired and wireless connections, except in the case of the Pocket computer that can only be used wirelessly.
 
-> [!TIP]
-> Wired communications do not use the facility authentication key, so they have less computational overhead. If you select them as preferred, the wireless network would only be used on failure of the wired one, allowing you to minimize performance impacts while maintaining security.
-
 #### Wireless Network
 
 The most common setup of the system is to use Ender modems to connect all devices. These have infinite range and can cross dimenisions, allowing you to place your control room and reactors anywhere. You may also use basic wireless modems, but these have range impacted by things like walls and weather, so this is not recommended.
@@ -234,6 +231,9 @@ The Reactor PLC, RTU Gateway, and Coordinator may be connected to the Supervisor
 #### Redundant/Dual Connections
 
 To provide added network redundancy, you can add a wireless modem to computers using wired network modems. You may configure each device to "prefer" wired or wireless, which will always be used as long as it is available, including if it comes back online after the devices failed over to the secondary interface.
+
+> [!TIP]
+> Wired communications do not use the facility authentication key, so they have less computational overhead. If you select them as preferred, the wireless network would only be used on failure of the wired one, allowing you to minimize performance impacts while maintaining security.
 
 The Supervisor needs to be configured to allow both wired and wireless connections for the types of devices you intend to have redundant connections on.
 
