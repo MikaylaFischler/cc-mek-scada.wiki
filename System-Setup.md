@@ -233,8 +233,17 @@ To provide added network redundancy, you can add a wireless modem to computers u
 
 The Supervisor needs to be configured to allow both wired and wireless connections for the types of devices you intend to have redundant connections on.
 
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/84cbc72b-7a98-4290-bc29-a4ef1e2d3d00" />
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/36154a2e-6eca-46fe-92fc-cbc115de5928" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/84cbc72b-7a98-4290-bc29-a4ef1e2d3d00" /><img width="450" alt="image" src="https://github.com/user-attachments/assets/36154a2e-6eca-46fe-92fc-cbc115de5928" />
+
+#### Link Detection
+
+Primarily to facilitate connection failover discussed in the prior section, client devices (not the Supervisor) check if a modem interface likely has a network link. These devices will only attempt to establish a connection with the Supervisor if the link is detected as up. This check happens more often when the link is down for faster re-connects.
+
+When the link is down, the MODEM light will turn yellow rather than green. This is different than off, which indicates the modem is physically disconnected from the computer.
+
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/0e847d9e-d054-4972-ad7e-bceb1147c0c4" />
+
+Link discovery allows for detecting broken wired modem network cables and switching to wireless networking, if configured as such.
 
 ## Device Setup and Configuration
 
