@@ -13,7 +13,7 @@ The current list of supported peripherals is below. All peripherals are from Mek
 - Up to 2 **Thermoelectric Boilers** per reactor (referred to as 'boilers')
 - Up to 3 **Industrial Turbines** per reactor (referred to as 'turbines')
 - Up to 4 **Dynamic Tanks** (referred to as a 'tank' or 'dynamic tank')
-- Up to 1 **Induction Matrix** (referred to as a 'matrix' or 'imatrix')
+- Up to 1 **Induction Matrix** (referred to as a 'matrix' or 'imatrix') or **Reinforced Induction Matrix**
 - Up to 1 **Super-critical Phase Shifter** (referred to as an 'SPS')
 - Any number of **Solar Neutron Activators** (referred to as 'SNA's)
 - Any number of **Environment Detectors** (from the Advanced Peripherals mod) (referred to as 'radiation monitors')
@@ -37,7 +37,9 @@ The current list of supported peripherals is below. All peripherals are from Mek
 
 - `POWER`: decorative, always should be on
 - `HEARTBEAT`: 0.5 Hz blink, 1s on 1s off if all timings are accurate (unlikely): indicates the main loop is running OK
-- `MODEM`: green off if disconnected, green on if connected (in gray, the computer ID is shown next to this indicator)
+- MODEM: green off if disconnected, yellow if no link is detected, green on if connected
+  - WD MODEM: if using wired and wireless, this is the wired modem status
+  - WL MODEM: if using wired and wireless, this is the wireless modem status
 - `NETWORK`: gray for no connection acknowledged yet, red if supervisor connection denied generically, orange for version mismatch, green for successful link with supervisor.
 - `RT ...`: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
