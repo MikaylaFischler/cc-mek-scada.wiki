@@ -234,7 +234,7 @@ To provide added network redundancy, you can add a wireless modem to computers u
 
 The Supervisor needs to be configured to allow both wired and wireless connections for the types of devices you intend to have redundant connections on.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/84cbc72b-7a98-4290-bc29-a4ef1e2d3d00" /><img width="400" alt="image" src="https://github.com/user-attachments/assets/36154a2e-6eca-46fe-92fc-cbc115de5928" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/84cbc72b-7a98-4290-bc29-a4ef1e2d3d00" /> <img width="400" alt="image" src="https://github.com/user-attachments/assets/36154a2e-6eca-46fe-92fc-cbc115de5928" />
 
 #### Link Detection
 
