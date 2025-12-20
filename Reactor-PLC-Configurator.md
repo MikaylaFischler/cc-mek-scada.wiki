@@ -85,9 +85,16 @@ If you have a non-standard connection, you may chose the advanced option of inve
 
 ### Network Configuration
 
-For networked reactor PLCs, you will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
+For networked Reactor PLCs, you will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d42d62cc-e32c-4a91-92ce-759aea0f30de">
+
+You can configure a wired and/or wireless modem for networking. If you select both, you can chose if the wireless modem should be preferred, otherwise the wired one will be. The preferred interface is the connection that will be maintained when available, only using the other when it is not.
+
+> [!CAUTION]
+> Do not select a wired modem connected to anything except a communications network. If you connect it to a cable with other fission reactors, the Reactor PLC may pick another one even if that one is used by another Reactor PLC, leaving some unprotected.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/a408c490-2d31-4b51-a51b-f04165b37f20" />
 
 Next, continuing network configuration, there are some more options. There is the connection timeout, which decides how many seconds to wait before assuming the Supervisor is no longer available (resulting in a SCRAM if the reactor was running). If your server is very laggy, you may need to increase this, but be wary of the RTTs that the Supervisor shows on its front panel screens.
 
