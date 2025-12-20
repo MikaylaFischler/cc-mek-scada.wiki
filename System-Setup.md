@@ -42,6 +42,7 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
       1. [Wireless Network](#wireless-network)
       1. [Wired Network](#wired-network)
       1. [Redundant/Dual Connections](#redundantdual-connections)
+      1. [Link Detection](#link-detection)
 1. [Device Setup and Configuration](#device-setup-and-configuration)
    1. [Reactor PLC Setup](#reactor-plc-setup)
    1. [RTU Gateway Setup](#rtu-gateway-setup)
