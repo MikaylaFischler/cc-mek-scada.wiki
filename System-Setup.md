@@ -36,8 +36,10 @@ For all setup, you should know how to [connect CC: Tweaked peripherals](https://
    1. [Installation](#installation)
    1. [Updating](#updating)
    1. [Uninstalling](#uninstalling)
-1. [Device Setup and Configuration](#device-setup-and-configuration)
+1. [SCADA Network](#scada-network)
    1. [Network Channels](#network-channels)
+   1. [Network Connectivity](#network-connectivity)
+1. [Device Setup and Configuration](#device-setup-and-configuration)
    1. [Reactor PLC Setup](#reactor-plc-setup)
    1. [RTU Gateway Setup](#rtu-gateway-setup)
    1. [Supervisor Setup](#supervisor-setup)
@@ -187,9 +189,7 @@ Applications can be uninstalled with `ccmsi uninstall`. You may also specify the
 
 Uninstalling deletes all application files, **including the configuration and log files**.
 
-## Device Setup and Configuration
-
-Any peripheral touching a computer can be on any side. Diagrams below show certain sides purely as an example. I personally think Ender modems look cute as computer hats.
+## SCADA Network
 
 ### Network Channels
 
@@ -201,6 +201,10 @@ The defaults are as follows:
 * `RTU_CHANNEL` : default 16242, channel for RTU Gateway communication (listened on by all RTU Gateways)
 * `CRD_CHANNEL` : default 16243, channel for Coordinator communication (listened on by the Coordinator)
 * `PKT_CHANNEL` : default 16244, channel for Pocket Computer communication (listened on by all Pocket Computers)
+
+## Device Setup and Configuration
+
+Any peripheral touching a computer can be on any side. Diagrams below show certain sides purely as an example. I personally think Ender modems look cute as computer hats.
 
 ### Reactor PLC Setup
 
