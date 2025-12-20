@@ -38,8 +38,8 @@ The front panel of the Reactor PLC provide system status information, designed t
 - HEARTBEAT: 1 Hz blink, 0.5s on 0.5s off if all timings are accurate (unlikely): indicates the main loop is running OK
 - REACTOR: red if reactor is not connected, yellow if it is not formed, green if it is formed & connected
 - MODEM: green off if disconnected, yellow if no link is detected, green on if connected
-  - WL MODEM: if using wired and wireless, this is the wired modem status
-  - WD MODEM: if using wired and wireless, this is the wireless modem status
+  - WD MODEM: if using wired and wireless, this is the wired modem status
+  - WL MODEM: if using wired and wireless, this is the wireless modem status
 - NETWORK: gray for no connection (always gray if networking is disabled), red if supervisor connection denied generically, yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor.
 - RT ...: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
