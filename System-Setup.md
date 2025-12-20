@@ -229,6 +229,13 @@ The Reactor PLC, RTU Gateway, and Coordinator may be connected to the Supervisor
 
 #### Redundant/Dual Connections
 
+To provide added network redundancy, you can add a wireless modem to computers using wired network modems. You may configure each device to "prefer" wired or wireless, which will always be used as long as it is available, including if it comes back online after the devices failed over to the secondary interface.
+
+The Supervisor needs to be configured to allow both wired and wireless connections for the types of devices you intend to have redundant connections on.
+
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/84cbc72b-7a98-4290-bc29-a4ef1e2d3d00" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/36154a2e-6eca-46fe-92fc-cbc115de5928" />
+
 ## Device Setup and Configuration
 
 Any peripheral touching a computer can be on any side. Diagrams below show certain sides purely as an example. I personally think Ender modems look cute as computer hats.
