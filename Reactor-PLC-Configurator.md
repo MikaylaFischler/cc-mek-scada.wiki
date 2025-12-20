@@ -32,7 +32,7 @@ Below are two examples of the main menu. If the configurator is started by the R
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9d9ae292-7124-435d-ac20-de7e44f5f74e">
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/344f47fc-adb4-4ac9-a24c-13cbaf5b1ccd">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/9f6b5afa-bd8c-4618-ad4e-a2c86f4fbdac" />
 
 ## Change Log
 
