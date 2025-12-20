@@ -15,6 +15,7 @@ General Tips:
 1. [Main Menu](#main-menu)
 1. [Change Log](#change-log)
 1. [View Gateway Configuration](#view-gateway-configuration)
+1. [Self-Check](#self-check)
 1. [Import Legacy `config.lua`](#import-legacy-configlua)
 1. [Configure System](#configure-system)
    1. [RTU Gateway Configuration Options](#rtu-gateway-configuration-options)
