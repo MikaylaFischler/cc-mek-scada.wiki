@@ -13,7 +13,7 @@ The current list of supported peripherals is below. All peripherals are from Mek
 - Up to 2 **Thermoelectric Boilers** per reactor (referred to as 'boilers')
 - Up to 3 **Industrial Turbines** per reactor (referred to as 'turbines')
 - Up to 4 **Dynamic Tanks** (referred to as a 'tank' or 'dynamic tank')
-- Up to 1 **Induction Matrix** (referred to as a 'matrix' or 'imatrix') or **Reinforced Induction Matrix**
+- Up to 1 **Induction Matrix** or **Reinforced Induction Matrix** (referred to as a 'matrix' or 'imatrix')
 - Up to 1 **Super-critical Phase Shifter** (referred to as an 'SPS')
 - Any number of **Solar Neutron Activators** (referred to as 'SNA's)
 - Any number of **Environment Detectors** (from the Advanced Peripherals mod) (referred to as 'radiation monitors')
