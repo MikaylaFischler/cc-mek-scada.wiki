@@ -256,7 +256,7 @@ If settings save successfully, you will see this first screen. If it fails, you 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2adf3df1-b240-4096-927c-2c2140406ca1">
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0d4c5a3a-8a47-4704-8e69-98e38c575de7">
 
-Back to talking about that main menu. From there, you can add new redstone entries with `New +`. On the creation page shown below, you can select the shortcut (in green) ALL_WASTE to create 4 new entries for each waste control output, one of the inputs denoted by `[in]` and colored yellow, or one of the outputs denoted by `[out]` and colored blue.
+On the config menu of an interface, you can add new redstone entries with `New +`. On the creation page shown below, you can select the shortcut (in green) ALL_WASTE to create 4 new entries for each waste control output, one of the inputs denoted by `[in]` and colored yellow, or one of the outputs denoted by `[out]` and colored blue.
 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e1ddbd6f-6867-4925-bc6f-c23fcdb300f2">
 
@@ -264,9 +264,9 @@ If you choose to use the `ALL_WASTE` shortcut, you will see the following screen
 
 Additionally, you need to set which reactor unit ID this waste processing is for.
 
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/647fc604-7ac6-488c-a5b3-b96bf5480c2b">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/da13f101-171a-4025-8657-b4b6df5ad111" />
 
 Below is an example of an input, `F_SCRAM`, being configured as a bundled input from the top with the color magenta. Since this is a facility input, the Unit ID field is not present. If it was a unit input, then a Unit ID field would be present. This is shown in the second example below, `R_ACTIVE`, configured as an output to the bottom side.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e9997284-c8c3-4917-858e-f84b85d5f465">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/efdde393-8d7f-412a-9fca-0a87b2a55848" />
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5757fbaa-575d-434e-bdab-b0d12299938e">
