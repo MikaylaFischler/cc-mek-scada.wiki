@@ -16,6 +16,8 @@ General Tips:
 
 ## Work In Progress
 
+<img width="478" height="549" alt="image" src="https://github.com/user-attachments/assets/1c4bd3d9-f3ff-43fd-9a42-ff6d4b97c182" />
+
 <img width="477" height="549" alt="image" src="https://github.com/user-attachments/assets/f9cbd42e-0ca9-4d06-9bfb-9b1143baff99" />
 
 <img width="478" height="548" alt="image" src="https://github.com/user-attachments/assets/387e5314-2ddc-4d68-85ce-67064055704d" />
@@ -39,3 +41,5 @@ General Tips:
 <img width="479" height="549" alt="image" src="https://github.com/user-attachments/assets/6e68232e-7572-47ca-b078-9fce9342f9e5" />
 
 <img width="479" height="551" alt="image" src="https://github.com/user-attachments/assets/bcab5e4f-104b-45f0-bd82-69bc3e363f57" />
+
+<img width="478" height="552" alt="image" src="https://github.com/user-attachments/assets/40040f91-6849-4da4-ae05-0b1cda4bdc17" />
