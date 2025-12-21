@@ -269,4 +269,4 @@ Additionally, you need to set which reactor unit ID this waste processing is for
 Below is an example of an input, `F_SCRAM`, being configured as a bundled input from the top with the color magenta. Since this is a facility input, the Unit ID field is not present. If it was a unit input, then a Unit ID field would be present. This is shown in the second example below, `R_ACTIVE`, configured as an output to the bottom side.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/efdde393-8d7f-412a-9fca-0a87b2a55848" />
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5757fbaa-575d-434e-bdab-b0d12299938e">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6ebf1df5-bd19-4d23-891b-23bedabb3271" />
