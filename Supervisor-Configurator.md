@@ -129,6 +129,16 @@ Below are the previews of all 8 of the different facility tank modes when using 
 
 ### Network Configuration
 
+You can configure a wired and/or wireless modem for networking. If you select both, you can chose which devices can connect to which interfaces. Wireless networking is required for Pocket support.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f3df0451-b6c5-4dd5-8ac5-733054165d9c" />
+
+If you select multiple interfaces, you need to specify on which different devices should be listened for. If you have devices connected only in one way, select the matching connection type, otherwise if you have them connected with both (or some one way and some another), select both.
+
+For Pocket access, you need to enable that, and separate enable testing controls if you would like. Note that this allows arbitrary alarm tones to be played when the system is idle, so only enable this without a facility authentication key in single player or in a multiplayer world if you trust others to not mess with your system.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/769d1f36-517e-4f8c-b773-aa93f06e297d" />
+
 You will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cdc311f2-36cb-400c-9c81-de16f3da0bb2">
