@@ -84,6 +84,16 @@ If you choose to not use facility tanks, which is generally the path to take if 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/64dedc7d-e77f-4030-a917-419118a5b899">
 
+More information about facility tank configuration can be found in the [Facility Tanks](#facility-tanks) section after the remainder of the facility configuration page discussion.
+
+Depending on how you have tanks assigned, you can select if the tank is for sodium or water emergency coolant. Sodium emergency coolant is always supplied to the reactor, and you may need to remove excess sodium after activation of this safety feature. Water emergency coolant will go to the boiler or a water cooled reactor, and no excess draining will be necessary. You can only select sodium if all connected reactors to that unit/facility tank are sodium cooled, otherwise water will be the default and the option will be disabled.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ad74a57a-21f5-4735-8824-f073a780bea0" />
+
+Some users requested an option to minimize reactors flickering on/off when charge control is close to or reached the target charge level. You can configure behavior as described below.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f75bbcaf-b6df-418b-bbaa-5c3308af30c6" />
+
 #### Facility Tanks
 
 When using dynamic tanks for emergency coolant, you have the option to assign them as facility devices rather than unit devices. Below, I have selected all four units as being connected to tanks in order to show the modes in full. If fewer than 4 tanks are selected, some modes will appear the same. If they appear the same, they will function the same.
@@ -116,7 +126,6 @@ Below are the previews of all 8 of the different facility tank modes when using 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8f195c52-de4c-4b91-916b-76353e729663">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f0d37f4d-28de-4a3a-a2d5-69eb6e5f575c">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b4a7fe48-9bad-4efa-90da-d5382d95d963">
-
 
 ### Network Configuration
 
