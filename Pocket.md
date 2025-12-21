@@ -3,11 +3,43 @@
 
 # Pocket Computer
 
+<img width="481" height="551" alt="image" src="https://github.com/user-attachments/assets/2ada1b43-a9cc-4a3b-b373-fb8271487f37" />
+<img width="480" height="549" alt="image" src="https://github.com/user-attachments/assets/62717a7d-149a-4e3a-bf29-23de9564b3c3" />
+<img width="479" height="549" alt="image" src="https://github.com/user-attachments/assets/19addcbe-9db9-46ee-abb6-36f7b2a0152b" />
+<img width="479" height="550" alt="image" src="https://github.com/user-attachments/assets/e56b017b-e7be-4603-8d41-6a807dec6295" />
+
+
+
 ## Main Applications
 
 There are numerous sub-applications present within the pocket application, providing access to the functionality of the coordinator, but with much more. Some apps are dependent on being connected to the supervisor and/or coordinator while others (like the guide app) can be launched without having set anything up. This is important for the guide app, as it will provide instructions for setup.
 
 ### Units App
+
+<img width="479" height="551" alt="image" src="https://github.com/user-attachments/assets/bfac6d43-da27-4a68-8ecf-ac1b2a0c591c" />
+<img width="479" height="547" alt="image" src="https://github.com/user-attachments/assets/311375ac-7973-4d22-84fb-c7a31e4ce083" />
+<img width="481" height="551" alt="image" src="https://github.com/user-attachments/assets/8bc97a6c-a812-4d21-b750-eaa520d5ccab" />
+
+<img width="477" height="548" alt="image" src="https://github.com/user-attachments/assets/7c972b3a-efa6-4af5-9f93-352a5769c4a8" />
+<img width="480" height="553" alt="image" src="https://github.com/user-attachments/assets/f787133f-1db4-454a-ae26-d5c14774fcc0" />
+
+<img width="480" height="551" alt="image" src="https://github.com/user-attachments/assets/5a7d1e72-5f42-4d1e-b73e-8782940071c8" />
+
+<img width="481" height="554" alt="image" src="https://github.com/user-attachments/assets/3bc1472a-748b-4e2e-9db2-f52d21d036ac" />
+<img width="480" height="551" alt="image" src="https://github.com/user-attachments/assets/24f19098-ee19-4061-9b22-a390b16e7058" />
+
+<img width="480" height="551" alt="image" src="https://github.com/user-attachments/assets/7007fb7c-3725-40dc-a3b6-d8ef51cb1899" />
+<img width="480" height="551" alt="image" src="https://github.com/user-attachments/assets/ad6b6564-fb58-4019-94d8-67356645cf61" />
+<img width="479" height="552" alt="image" src="https://github.com/user-attachments/assets/029eb250-da24-46ae-8e36-ddd51cdb3751" />
+
+<img width="480" height="551" alt="image" src="https://github.com/user-attachments/assets/0033c591-84bc-466a-a4a6-9a47a5fc7beb" />
+<img width="479" height="551" alt="image" src="https://github.com/user-attachments/assets/5e109bff-06d7-4344-a59b-3dbdb9d8f952" />
+
+<img width="479" height="551" alt="image" src="https://github.com/user-attachments/assets/ecc011ff-41c8-4499-989b-a180adea3b67" />
+<img width="479" height="550" alt="image" src="https://github.com/user-attachments/assets/a0448439-8bb0-4bb2-ad74-ca2d5917f96f" />
+
+<img width="482" height="553" alt="image" src="https://github.com/user-attachments/assets/4133c599-5117-456e-a24f-72a37f554681" />
+
 
 This app provides access to the unit-specific information. This encompasses the information present on the coordinator's unit monitors and adds additional details from the unit diagrams on the coordinator's main view screen. Within the tabs in this app, you can find more detailed status information about the multiblocks belonging to the selected unit, along with a helpful diagnostics display listing the current status and any actions to fix problems.
 
