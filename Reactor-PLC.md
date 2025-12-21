@@ -29,7 +29,7 @@ Documentation for the setup/configurator of Reactor PLCs can be found on the pag
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-<img width="800" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e85aef2f-1743-4b9e-b566-83dfd9944420">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/68efbded-32cf-4caa-8d85-134741133344" />
 
 The front panel of the Reactor PLC provide system status information, designed to match industrial hardware designs using "LEDs" to indicate state.
 
@@ -91,12 +91,12 @@ Excess waste is defined in `scada-common/constants.lua` as > 95% waste fill.
 
 ## Emergency Coolant Control
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/dfb5ca88-eb04-4133-8cc7-3e0030f25e52)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5d633512-f583-48e7-be10-3c8677ad586a" />
 
 The reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. When configured, a new LED will appear on the front panel below the reactor active indicator. Yellow off indicates emergency coolant is not opened, yellow on indicates emergency coolant has been opened.
 
 > [!IMPORTANT]
-> This feature is only enabled if enabled via the reactor PLC configurator app.
+> This feature is only enabled if enabled via the Reactor PLC configurator app and the EMER COOLANT LED is shown.
 
 Functionality is:
 - Redstone active = valve closed
