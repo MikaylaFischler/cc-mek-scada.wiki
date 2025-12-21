@@ -28,7 +28,7 @@ This app provides access to the unit-specific information. This encompasses the 
 ## Debug/Testing Applications
 
 > [!IMPORTANT]
-> In order to use any debug/testing application __controls__ (generally, indicators will still update without authentication), Pocket Testing must be enabled in the Supervisor configuration in addition to Pocket Access.
+> In order to use any debug/testing application __controls__ (indicators will still update), Pocket Testing must be enabled in the Supervisor configuration in addition to Pocket Access.
 
 ### Alarm Testing Tool
 
