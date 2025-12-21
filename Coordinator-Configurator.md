@@ -173,9 +173,9 @@ Here you can adjust the volume of the speaker used to play alarms. It is recomme
 
 ### Coordinator UI Configuration
 
-On this page you can choose between various UI format preferences. First is the clock format used on the main and flow monitors, then next is the temperature scale to be used on the main and unit display monitors. All scales except for Kelvin will label units with a degree symbol, as per proper standards.
+On this page you can choose between various UI format preferences. First is the clock format used on the main and flow monitors, then next is the temperature scale to be used on the main and unit display monitors. All scales except for Kelvin will label units with a degree symbol, as per standards.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e333d4ae-d411-4a81-86a3-226cf127dd61">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/84d05548-f1f8-4223-a9eb-e6a5c91fbe37" />
 
 ### Logging Configuration
 
