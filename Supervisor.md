@@ -26,6 +26,8 @@ Documentation for the setup/configurator of the Supervisor be found on the page 
    1. [RTU Tab](#rtu-tab)
    1. [CRD Tab](#crd-tab)
    1. [PKT Tab](#pkt-tab)
+   1. [DEV Tab](#dev-tab)
+   1. [INF Tab](#inf-tab)
 
 ## Front Panel
 
@@ -39,7 +41,7 @@ The supervisor front panel utilizes a tabbed display due to the large amount of 
 
 This is supervisor information, which is not much.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8db6f357-c9f5-48e9-81fc-d488cfeae8d3)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/09d4b68a-48a4-478d-808f-648e4b1ed3d5" />
 
 * STATUS: green, currently nothing can turn it red
 * HEARTBEAT: 0.3s on 0.3s off if all timings are exact (unlikely): indicates the main loop is running OK
@@ -51,7 +53,7 @@ This is supervisor information, which is not much.
 
 This tab lists all the PLCs connected. The number of units is used to determine how many entries are present. There will always be that number of entries present regardless of what is connected, unlike the RTU and PKT tabs.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9a001ceb-69aa-4c23-b87f-b921085939e5)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9d0b7e6e-4e16-4763-84d1-8bf1f1693c4d" />
 
 * UNIT X: indicates which reactor unit this PLC is for
 * LINK: green on if PLC is connected, off if not
@@ -63,7 +65,7 @@ This tab lists all the PLCs connected. The number of units is used to determine 
 
 This lists all currently connected RTUs, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/dc0fea10-debb-4e39-94d7-9e46c56a71c1)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d6f7ae8e-e16c-403d-9082-3c4128b679a0" />
 
 * @ C ___: RTU computer ID
 * UNITS: number of (non-virtual, aka successfully initialized) RTU units on the connected RTU gateway
@@ -74,7 +76,7 @@ This lists all currently connected RTUs, utilizing a scroll box to go through th
 
 This gives information for the coordinator. There can only be one of these, so one entry is always present. A 'CONNECTED' indicator indicates if it is connected.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/20ccaddc-97ef-497c-bcf2-8c1d39d79f66)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/4eccd4f5-ba95-46f3-b1a2-a95192f33483" />
 
 * COMPUTER ___: coordinator computer ID or '---' if disconnected
 * FW: coordinator's firmware version
@@ -84,8 +86,24 @@ This gives information for the coordinator. There can only be one of these, so o
 
 This lists all currently connected pocket computers, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0fbc335e-7dc4-42aa-8d56-1f77e465523b)
+<img width="927" height="522" alt="image" src="https://github.com/user-attachments/assets/a9dcbb5e-dd49-4a8a-864e-f12d177b1ba3" />
 
 * @ C ___: pocket computer ID
 * FW: pocket computer's firmware version
 * RTT: round trip time between the supervisor and the pocket computer
+
+### DEV Tab
+
+TODO
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f9b0f6e6-2996-4c37-b721-99abe66fc091" />
+
+If everything is connected and configured correctly, this tab should be blank.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2d1def5c-6d21-4cc5-828e-104619e98c59" />
+
+### INF Tab
+
+TODO
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/02024686-bec0-4200-9c7b-af322bab94ba" />
