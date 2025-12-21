@@ -24,6 +24,7 @@
       1. [Coordinator Configurator](Coordinator-Configurator)
       1. [Reactor PLC Configurator](Reactor-PLC-Configurator)
       1. [RTU Gateway Configurator](RTU-Gateway-Configurator)
+      1. [Pocket Configurator](Pocket-Configurator)
    1. [Redstone Waste Setup Guide](Waste-Setup)
    1. [TL;DR Quickstart](Quickstart)
    1. [FAQ and Common Problems](FAQ-and-Common-Problems)
