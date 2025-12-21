@@ -37,13 +37,13 @@ Below are two examples of the main menu. If the configurator is started by the c
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/dc596c70-614d-422e-95bf-1235e551981d">
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/32210127-91fd-4438-b46b-98f4091e7d10">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b61ee3e2-d098-4a3c-980f-821214b63518" />
 
 You can jump directly to the color options using the Color Options button.
 
-The coordinator app can also detect some monitor misconfigurations. If it does, it will launch the configurator and include a message within the red text, like below.
+The Coordinator can also detect some monitor misconfigurations. If it does, it will launch the configurator and include a message within the red text, like below.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3085c072-444f-42ae-8485-b5c6e71805ba">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/572b2976-8b52-4e14-a57c-b759db68415f" />
 
 ## Change Log
 
