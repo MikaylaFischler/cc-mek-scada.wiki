@@ -150,15 +150,18 @@ Next, continuing network configuration, there are some more options. There are t
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/58bce7ac-148d-4aca-9312-06a0d10d9032">
 
-After that, for a very basic level of security/utility there is the connection range, which prevents the Supervisor from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
+After that, for a very basic level of security/utility there is the connection range, which prevents the Supervisor from receiving any network packets that are beyond this distance away. A value of 0 disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. This is only applied on wireless connections, not wired ones.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/75ad16c8-75ac-4ec3-bb28-d4328dd29fb2">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/468a3cfd-2cbf-46dd-800a-81b3d2449ee2" />
 
-Finally for network configuration is a more solid security feature (solid enough for a block game). You can provide a passkey as a facility key (same for every device on your network) that will be used to perform an HMAC-MD5 message authentication hash on each packet. This verifies packets received are authentic and from one of your devices. It does NOT encrypt your data (that takes far too long), but there should be no need for it to do so. This feature prevents others from connecting to or even controlling your system.
+Finally for network configuration is a more solid security feature (solid enough for a block game). You can provide a passkey as a facility key (same for every device on your network) that will be used to perform an HMAC-MD5 message authentication hash on each packet transmitted and received over a wireless network. This verifies packets received are authentic and from one of your devices. It does NOT encrypt your data (that takes far too long), but there should be no need for it to do so. This feature prevents others from connecting to or even controlling your system.
 
 Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintext (human readable), so anyone who has access to that computer or the server's filesystem (like admins) can see it.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4a6b43d6-3b2c-4b47-b96e-4d05973d10eb">
+> [!TIP]
+> Wired communications do not use the authentication, so they have less overhead. If you select them as preferred, the wireless network would only be used on failure of the wired one, allowing you to minimize performance impacts while maintaining security.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fa967bb7-a356-436f-ac87-7aaacdf18ec9" />
 
 ### Logging Configuration
 
