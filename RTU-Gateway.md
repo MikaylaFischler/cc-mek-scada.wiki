@@ -30,8 +30,8 @@ The current list of supported peripherals is below. All peripherals are from Mek
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8b7c97de-1f7f-440a-8abe-a5b3384a3ddf)
-![image](https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f5bd7635-9539-43a8-bde7-a4c7cc9e7968)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/54bb25c8-6947-420d-a2ed-0dfb8b8ce009" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/8037a674-e423-445b-9b57-51838ade167a" />
 
 ### System Status
 
