@@ -82,10 +82,10 @@ You can configure a wired and/or wireless modem for networking. If you select bo
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/35950b70-5bbb-4dfc-b57f-34e9a8ad99b3" />
 
-If you chose both wired and wireless, you can select preference on the next page. The preferred interface is the connection that will be maintained when available, only using the other when it is not.
-
 > [!WARNING]
 > Do not select a wired modem connected to anything except a communications network. If you share peripherals across multiple devices, you may incorrectly configure the same peripheral for multiple devices.
+
+If you chose both wired and wireless, you can select preference on the next page. The preferred interface is the connection that will be maintained when available, only using the other when it is not.
 
 You may also chose to enable Pocket computer access, which will allow any Pocket computer connecting to the network to view information and change the system state (start/stop, edit setpoints, etc).
 
