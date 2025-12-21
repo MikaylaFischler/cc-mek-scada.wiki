@@ -1,6 +1,6 @@
 # Supervisor Configurator Tool
 
-The supervisor configurator tool can be brought up any time from the terminal by running `configure` on a supervisor. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
+The Supervisor configurator tool can be brought up any time from the terminal by running `configure` on a Supervisor. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
 - You can paste values into number/text fields
@@ -29,12 +29,12 @@ General Tips:
 
 ## Main Menu
 
-Below are two examples of the main menu. If the configurator is started by the supervisor app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option and color options button will be enabled (unlike in the first example).
+Below are two examples of the main menu. If the configurator is started by the Supervisor app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option and color options button will be enabled (unlike in the first example).
 
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/4adbdabf-46a1-48b4-ab9b-194e1c9732d7">
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bc301a8f-0307-4091-b7a3-4ea41f9a252c">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f73a591f-e82f-490e-8959-27d58df9a1dc" />
 
 ## Change Log
 
@@ -52,7 +52,7 @@ This option shows the currently active configuration of the device. Facility aut
 
 ## Import Legacy `config.lua`
 
-This option is only available if `supervisor/config.lua` is found. Those settings will be attempted to be imported and then a summary will be shown before the settings are saved.
+This option is only available if `Supervisor/config.lua` is found. Those settings will be attempted to be imported and then a summary will be shown before the settings are saved.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3459c901-d763-4118-9d2c-0f56ff54646f">
 
@@ -66,7 +66,7 @@ Or this one if there was somehow a problem saving the settings.
 
 ## Configure System
 
-This option will walk you through configuring the supervisor. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
+This option will walk you through configuring the Supervisor. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
 
 ### Facility Configuration
 
@@ -124,11 +124,11 @@ You will need to provide channel information next. These are the channels you ha
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cdc311f2-36cb-400c-9c81-de16f3da0bb2">
 
-Next, continuing network configuration, there are some more options. There are the connection timeouts, which decides how many seconds to wait before assuming the connected devices are no longer available. If your server is very laggy, you may need to increase this, but be wary of the RTTs that the supervisor shows on its front panel screens.
+Next, continuing network configuration, there are some more options. There are the connection timeouts, which decides how many seconds to wait before assuming the connected devices are no longer available. If your server is very laggy, you may need to increase this, but be wary of the RTTs that the Supervisor shows on its front panel screens.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/58bce7ac-148d-4aca-9312-06a0d10d9032">
 
-After that, for a very basic level of security/utility there is the connection range, which prevents the supervisor from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
+After that, for a very basic level of security/utility there is the connection range, which prevents the Supervisor from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/75ad16c8-75ac-4ec3-bb28-d4328dd29fb2">
 
@@ -142,7 +142,7 @@ Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintex
 
 Before reaching the summary page, you will configure logging. This is likely to be unmodified, unless you want to store log files on a separate disk in-game for storage size reasons. That would allow for larger log files.
 
-- Log file modes are either "replace the log file each time the main supervisor program starts" (not recommended) or "append to the log file each time the main supervisor program starts" (recommended)
+- Log file modes are either "replace the log file each time the main Supervisor program starts" (not recommended) or "append to the log file each time the main Supervisor program starts" (recommended)
 - Log path should be a valid path to somewhere that a file can be created, otherwise the system will error on start
 - Debug messages are only really valuable for finding bugs of course, so if you have a problem and can send more detailed logs by reproducing the problem with debug messages enabled, that's ideal. If you are out to break the program, you might as well enable debug messages before you attempt to do so so the logs are already there. Do be aware this results in significantly larger log files, which may cause them to be recycled (cleared and restarted) more often if there are space problems.
 
@@ -150,7 +150,7 @@ Before reaching the summary page, you will configure logging. This is likely to 
 
 ### Color Options
 
-With color options, you can customize themes and color accessibility options. The supervisor has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
+With color options, you can customize themes and color accessibility options. The Supervisor has one theme option, which is for its front panel. Sandstone is the "light" theme (default), and Basalt is the "dark" theme.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f9bfe820-db16-470c-be20-a3d074080627">
 
