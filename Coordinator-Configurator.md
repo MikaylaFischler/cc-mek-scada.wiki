@@ -1,6 +1,6 @@
 # Coordinator Configurator Tool
 
-The coordinator configurator tool can be brought up any time from the terminal by running `configure` on a coordinator. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
+The Coordinator configurator tool can be brought up any time from the terminal by running `configure` on a Coordinator. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
 - You can paste values into number/text fields
@@ -22,7 +22,7 @@ General Tips:
       1. [Monitor Requirements](#monitor-requirements)
       1. [Legacy Options](#legacy-options)
       1. [Monitor Assignment](#monitor-assignment)
-   1. [Coordinator UI Configuration](#coordinator-ui-configuration)
+   1. [Coordinator UI Configuration](#Coordinator-ui-configuration)
    1. [Logging Configuration](#logging-configuration)
    1. [Color Options](#color-options)
       1. [Color Accessibility](#color-accessibility)
@@ -32,7 +32,7 @@ General Tips:
 
 ## Main Menu
 
-Below are two examples of the main menu. If the configurator is started by the coordinator app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option and color options button will be enabled (unlike in the first example).
+Below are two examples of the main menu. If the configurator is started by the Coordinator app itself due to a lack of configuration, the red warning text in the first example will be present. If a configuration is present, the view option and color options button will be enabled (unlike in the first example).
 
 If a legacy `config.lua` file is present, the import option will be shown as seen below. 
 
@@ -60,11 +60,11 @@ This option shows the currently active configuration of the device. Facility aut
 
 ## Import Legacy `config.lua`
 
-This option is only available if `coordinator/config.lua` is found. Those settings will be attempted to be imported and then a summary will be shown before the settings are saved.
+This option is only available if `Coordinator/config.lua` is found. Those settings will be attempted to be imported and then a summary will be shown before the settings are saved.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/cb9fc439-3012-4552-92b5-042776e6e48a">
 
-Afterwards you will see this prompt. You may notice the `coord.settings` file is not previously mentioned here. It was [previously used](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Coordinator-Settings-File) to remember burn rate targets, limits, modes, waste configurations, etc that the user makes while using the system. This information is automatically brought into the new settings file `coordinator.settings`.
+Afterwards you will see this prompt. You may notice the `coord.settings` file is not previously mentioned here. It was [previously used](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Legacy-Coordinator-Settings-File) to remember burn rate targets, limits, modes, waste configurations, etc that the user makes while using the system. This information is automatically brought into the new settings file `Coordinator.settings`.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f9912dce-c1a1-4ef5-b595-a8f03d6848fc">
 
@@ -74,7 +74,7 @@ Or this one if there was somehow a problem saving the settings.
 
 ## Configure System
 
-This option will walk you through configuring the coordinator. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
+This option will walk you through configuring the Coordinator. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
 
 ### Network Configuration
 
@@ -82,11 +82,11 @@ You will need to provide channel information next. These are the channels you ha
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bb83f3f5-3b40-4bdc-8437-547dd998b165">
 
-Next, continuing network configuration, there are some more options. There are the connection timeouts, which decides how many seconds to wait before assuming the connected devices are no longer available. If your server is very laggy, you may need to increase this, but be wary of the RTTs that the supervisor shows on its front panel screens.
+Next, continuing network configuration, there are some more options. There are the connection timeouts, which decides how many seconds to wait before assuming the connected devices are no longer available. If your server is very laggy, you may need to increase this, but be wary of the RTTs that the Supervisor shows on its front panel screens.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/04dccf4d-a371-4ed8-8125-13387971cd92">
 
-After that, for a very basic level of security/utility there is the connection range, which prevents the coordinator from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
+After that, for a very basic level of security/utility there is the connection range, which prevents the Coordinator from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f202025d-9852-4422-9e14-a6c6047ba24e">
 
@@ -98,7 +98,7 @@ Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintex
 
 ### Facility Configuration
 
-You have the option of loading reactor unit count and cooling configuration (number of boilers and turbines in this case) information from the supervisor. This allows this configurator to accurately calculate monitor requirements. If you choose to skip (skip button enables after a short delay), you'll need to enter the unit count manually, and the computed monitor requirements will have to estimate dimensions rather than give specifics. Estimations will be denoted with an asterisk (*).
+You have the option of loading reactor unit count and cooling configuration (number of boilers and turbines in this case) information from the Supervisor. This allows this configurator to accurately calculate monitor requirements. If you choose to skip (skip button enables after a short delay), you'll need to enter the unit count manually, and the computed monitor requirements will have to estimate dimensions rather than give specifics. Estimations will be denoted with an asterisk (*).
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/aa929722-91ec-46e8-93ce-f4d2c4a5b7cf">
 
@@ -107,11 +107,11 @@ When you connect, you'll see this if it succeeds. If there was a problem, there 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/92b23655-c252-448f-b850-7a8720a06de2">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/6ebc6554-ad42-4b0c-8189-da8709b71d40">
 
-After connecting and clicking 'Next', you will be shown the summary of the recorded data received from the supervisor. 
+After connecting and clicking 'Next', you will be shown the summary of the recorded data received from the Supervisor. 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7da18f9d-2886-4e90-a7ad-2423c40ceae4">
 
-If you skip the connection, you'll need to manually enter the number of reactor units in the system. If this does not match the supervisor, the coordinator won't connect when you start up. By manually entering this rather than connecting to the supervisor, the cooling configuration won't be shared with the coordinator, so monitor size requirements on the next screen will be estimations rather than exact requirements.
+If you skip the connection, you'll need to manually enter the number of reactor units in the system. If this does not match the Supervisor, the Coordinator won't connect when you start up. By manually entering this rather than connecting to the Supervisor, the cooling configuration won't be shared with the Coordinator, so monitor size requirements on the next screen will be estimations rather than exact requirements.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2ddc2714-bdac-42b1-ada9-d3a27994e959">
 
@@ -119,7 +119,7 @@ If you skip the connection, you'll need to manually enter the number of reactor 
 
 #### Monitor Requirements
 
-Based on prior selections and supervisor cooling information, the coordinator configurator tool will attempt to calculate monitor requirements. If you manually entered your reactor unit count, the main view monitor calculation could be inaccurate, at which point an asterisk (*) would appear next to it.
+Based on prior selections and Supervisor cooling information, the Coordinator configurator tool will attempt to calculate monitor requirements. If you manually entered your reactor unit count, the main view monitor calculation could be inaccurate, at which point an asterisk (*) would appear next to it.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/69f75e67-d70f-454b-9640-d45ce41099cc">
 
@@ -181,7 +181,7 @@ On this page you can choose between various UI format preferences. First is the 
 
 Before reaching the summary page, you will configure logging. This is likely to be unmodified, unless you want to store log files on a separate disk in-game for storage size reasons. That would allow for larger log files.
 
-- Log file modes are either "replace the log file each time the main coordinator program starts" (not recommended) or "append to the log file each time the main coordinator program starts" (recommended)
+- Log file modes are either "replace the log file each time the main Coordinator program starts" (not recommended) or "append to the log file each time the main Coordinator program starts" (recommended)
 - Log path should be a valid path to somewhere that a file can be created, otherwise the system will error on start
 - Debug messages are only really valuable for finding bugs of course, so if you have a problem and can send more detailed logs by reproducing the problem with debug messages enabled, that's ideal. If you are out to break the program, you might as well enable debug messages before you attempt to do so so the logs are already there. Do be aware this results in significantly larger log files, which may cause them to be recycled (cleared and restarted) more often if there are space problems.
 
@@ -189,7 +189,7 @@ Before reaching the summary page, you will configure logging. This is likely to 
 
 ### Color Options
 
-With color options, you can customize themes and color accessibility options. The coordinator has two different themes it uses. The main UI theme is used for the main, flow, and unit display monitors. The front panel theme is used for the coordinator's front panel. The top options, Smooth Stone and Sandstone, are the "light" themes (default). The bottom options, Deepslate and Basalt, are the "dark" themes.
+With color options, you can customize themes and color accessibility options. The Coordinator has two different themes it uses. The main UI theme is used for the main, flow, and unit display monitors. The front panel theme is used for the Coordinator's front panel. The top options, Smooth Stone and Sandstone, are the "light" themes (default). The bottom options, Deepslate and Basalt, are the "dark" themes.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/5dfba6b1-468b-41b8-a7fe-dadb5fd83213">
 
@@ -197,7 +197,7 @@ With color options, you can customize themes and color accessibility options. Th
 
 Clicking "Accessibility" will bring up the color accessibility options. Here you will find a set of color modes intended to help with different types of colorblindness, plus options to change indicators to be black when off\* or change greens to be blues. The three colorblindness modes always set indicators to be black when off\* and green indicators to be blue, in addition to shifting the other colors used for indicators. For all modes, a preview of what the indicators will look like is shown. Note that exact colors vary by the theme you have selected since contrast needs to be maintained.
 
-Non-standard color modes split up the NETWORK light on the front panel for clarity. Note that front panel LEDs have color tinted backgrounds while indicators on the coordinator displays use gray or black.
+Non-standard color modes split up the NETWORK light on the front panel for clarity. Note that front panel LEDs have color tinted backgrounds while indicators on the Coordinator displays use gray or black.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/355a0049-7ab6-4269-a24c-b8848dfa3386">
 
