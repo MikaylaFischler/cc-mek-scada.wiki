@@ -78,6 +78,19 @@ This option will walk you through configuring the Coordinator. Fields will be pr
 
 ### Network Configuration
 
+You can configure a wired and/or wireless modem for networking. If you select both, you can chose if the wireless modem should be preferred, otherwise the wired one will be. The preferred interface is the connection that will be maintained when available, only using the other when it is not. Wireless networking is required for Pocket support.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/35950b70-5bbb-4dfc-b57f-34e9a8ad99b3" />
+
+If you chose both wired and wireless, you can select preference on the next page. The preferred interface is the connection that will be maintained when available, only using the other when it is not.
+
+> [!WARNING]
+> Do not select a wired modem connected to anything except a communications network. If you share peripherals across multiple devices, you may incorrectly configure the same peripheral for multiple devices.
+
+You may also chose to enable Pocket computer access, which will allow any Pocket computer connecting to the network to view information and change the system state (start/stop, edit setpoints, etc).
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ca410320-b784-4989-938e-ce5b559bb827" />
+
 You will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bb83f3f5-3b40-4bdc-8437-547dd998b165">
@@ -86,15 +99,18 @@ Next, continuing network configuration, there are some more options. There are t
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/04dccf4d-a371-4ed8-8125-13387971cd92">
 
-After that, for a very basic level of security/utility there is the connection range, which prevents the Coordinator from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. 
+After that, for a very basic level of security/utility there is the connection range, which prevents the Coordinator from receiving any network packets that are beyond this distance away. A value of `0` disables this feature, allowing packets from any distance. Note, cross-dimensional packets (such as nether to overworld) have a nil distance, so with this feature enabled they will always be ignored. This is only applied on wireless connections, not wired ones.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f202025d-9852-4422-9e14-a6c6047ba24e">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/3e235ad0-d97d-4bc9-a6cd-93e4c0a03db7" />
 
-Finally for network configuration is a more solid security feature (solid enough for a block game). You can provide a passkey as a facility key (same for every device on your network) that will be used to perform an HMAC-MD5 message authentication hash on each packet. This verifies packets received are authentic and from one of your devices. It does NOT encrypt your data (that takes far too long), but there should be no need for it to do so. This feature prevents others from connecting to or even controlling your system.
+Finally for network configuration is a more solid security feature (solid enough for a block game). You can provide a passkey as a facility key (same for every device on your network) that will be used to perform an HMAC-MD5 message authentication hash on each packet transmitted and received over a wireless network. This verifies packets received are authentic and from one of your devices. It does NOT encrypt your data (that takes far too long), but there should be no need for it to do so. This feature prevents others from connecting to or even controlling your system.
 
 Please **DO NOT USE ONE OF YOUR REAL PASSWORDS**. This key is stored in plaintext (human readable), so anyone who has access to that computer or the server's filesystem (like admins) can see it.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9ab52fda-eec2-4067-a05d-1aff9036cc52">
+> [!TIP]
+> Wired communications do not use the authentication, so they have less overhead. If you select them as preferred, the wireless network would only be used on failure of the wired one, allowing you to minimize performance impacts while maintaining security.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4fce6902-ddf3-4f69-9198-064283e7f42b" />
 
 ### Facility Configuration
 
