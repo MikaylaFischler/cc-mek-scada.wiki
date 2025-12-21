@@ -28,7 +28,7 @@ This app provides access to the unit-specific information. This encompasses the 
 ## Debug/Testing Applications
 
 > [!IMPORTANT]
-> In order to use any debug/testing application __controls__ (generally, indicators will still update without authentication), HMAC message authentication must be enabled on your system. This is intended to protect your system from the meddling of outsiders with pocket computers.
+> In order to use any debug/testing application __controls__ (generally, indicators will still update without authentication), Pocket Testing must be enabled in the Supervisor configuration in addition to Pocket Access.
 
 ### Alarm Testing Tool
 
