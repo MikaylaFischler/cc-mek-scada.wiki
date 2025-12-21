@@ -33,7 +33,7 @@ Documentation for the setup/configurator of the Coordinator be found on the page
 
 This provides overview information of the status of the coordinator computer.
 
-<img width="475" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f862ea45-2ea0-45ee-b35d-08f90a9d2de6">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b834fed6-9ee5-4da8-b173-757c1a24c316" />
 
 #### Status
 
@@ -55,7 +55,7 @@ This provides overview information of the status of the coordinator computer.
 
 This lists all currently connected pocket computers, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
 
-<img width="475" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1024c194-2a9f-4ccf-a93d-6c48d7da2f4f">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d21b05a2-dc40-416d-86e4-39933a2725c0" />
 
 * @ C ___: pocket computer ID
 * FW: pocket computer's firmware version
