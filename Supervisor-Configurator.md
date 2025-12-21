@@ -133,6 +133,9 @@ You can configure a wired and/or wireless modem for networking. If you select bo
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/f3df0451-b6c5-4dd5-8ac5-733054165d9c" />
 
+> [!WARNING]
+> Do not select a wired modem connected to anything except a communications network. If you share peripherals across multiple devices, you may incorrectly configure the same peripheral for multiple devices.
+
 If you select multiple interfaces, you need to specify on which different devices should be listened for. If you have devices connected only in one way, select the matching connection type, otherwise if you have them connected with both (or some one way and some another), select both.
 
 For Pocket access, you need to enable that, and separate enable testing controls if you would like. Note that this allows arbitrary alarm tones to be played when the system is idle, so only enable this without a facility authentication key in single player or in a multiplayer world if you trust others to not mess with your system.
