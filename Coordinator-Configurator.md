@@ -91,6 +91,10 @@ You may also chose to enable Pocket computer access, which will allow any Pocket
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/ca410320-b784-4989-938e-ce5b559bb827" />
 
+If you selected wired networking only, that is automatically the preference and Pocket access is not possible.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d5f1591c-667b-43dc-aad8-b0896ebb3271" />
+
 You will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bb83f3f5-3b40-4bdc-8437-547dd998b165">
