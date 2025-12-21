@@ -173,7 +173,7 @@ Here you can adjust the volume of the speaker used to play alarms. It is recomme
 
 ### Coordinator UI Configuration
 
-On this page you can choose between various UI format preferences. First is the clock format used on the main and flow monitors, then next is the temperature scale to be used on the main and unit display monitors. All scales except for Kelvin will label units with a degree symbol, as per standards.
+On this page you can choose between various UI format preferences. You can customize the clock format used on the main and flow monitors, the temperature and energy scales, and the color of plutonium and polonium pellet representations. The pellet colors changed after Mekanism 10.4+, so the waste coloring can be selected to match that.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/84d05548-f1f8-4223-a9eb-e6a5c91fbe37" />
 
