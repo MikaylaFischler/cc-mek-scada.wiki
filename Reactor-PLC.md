@@ -105,6 +105,8 @@ Thresholds are defined in [`scada-common/constants.lua`](https://github.com/Mika
 
 The Reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. When configured, a new LED will appear on the front panel below the reactor active indicator. Yellow off indicates emergency coolant is not opened, yellow on indicates emergency coolant has been opened.
 
+If you need non-standard inverted redstone behavior, this can be selected in the configurator 'Advanced' options button when configuring emergency coolant.
+
 > [!IMPORTANT]
 > This feature is only enabled if enabled via the Reactor PLC configurator app and the EMER COOLANT LED is shown.
 
