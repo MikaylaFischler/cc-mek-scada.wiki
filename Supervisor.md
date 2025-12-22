@@ -38,7 +38,7 @@ Documentation for the setup/configurator of the Supervisor be found on the page 
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-The Supervisor front panel utilizes a tabbed display due to the large amount of devices that connect to the supervisor.
+The Supervisor front panel utilizes a tabbed display due to the large amount of devices that connect to the Supervisor.
 
 > [!NOTE]
 > For round trip times (RTTs), the largest delay component is the 150ms loop timing of the Supervisor that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 150ms or less. On loaded multiplayer servers, it can be more. ≤300ms is green, ≤500ms is yellow, and greater than that is red.
@@ -63,46 +63,47 @@ This is Supervisor system information, which is currently not much.
 
 ### PLC Tab
 
-This tab lists all the PLCs connected. The number of units is used to determine how many entries are present. There will always be that number of entries present regardless of what is connected, unlike the RTU and PKT tabs.
+This tab lists all the Reactor PLCs connected. The number of units is used to determine how many entries are present. There will always be that number of entries present regardless of what is connected, unlike the RTU and PKT tabs.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/9d0b7e6e-4e16-4763-84d1-8bf1f1693c4d" />
 
-* UNIT X: indicates which reactor unit this PLC is for
-* LINK: green on if PLC is connected, off if not
-* @ ___: PLC computer ID or '---' if disconnected
-* FW: PLC's firmware version
-* RTT: round trip time between the supervisor and the PLC
+- `UNIT X`: indicates which reactor unit this PLC is for
+- `LINK`: green on if PLC is connected, off if not
+- `@ ___`: PLC computer ID or '---' if disconnected
+- `FW`: PLC's firmware version
+- `RTT`: round trip time between the Supervisor and the PLC
 
 ### RTU Tab
 
-This lists all currently connected RTUs, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
+This lists all currently connected RTU Gateways, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/d6f7ae8e-e16c-403d-9082-3c4128b679a0" />
 
-* @ C ___: RTU computer ID
-* UNITS: number of (non-virtual, aka successfully initialized) RTU units on the connected RTU gateway
-* FW: RTU's firmware version
-* RTT: round trip time between the supervisor and the RTU
+- `@ C ___`: RTU Gateway computer ID
+- `UNITS`: number of (non-virtual, aka successfully initialized) RTU units on the connected RTU Gateway
+- `FW`: RTU Gateway's firmware version
+- `RTT`: round trip time between the Supervisor and the RTU Gateway
 
 ### CRD Tab
 
-This gives information for the coordinator. There can only be one of these, so one entry is always present. A 'CONNECTED' indicator indicates if it is connected.
+This gives information for the Coordinator. There can only be one of these, so one entry is always present. A 'CONNECTED' indicator indicates if it is connected.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/4eccd4f5-ba95-46f3-b1a2-a95192f33483" />
 
-* COMPUTER ___: coordinator computer ID or '---' if disconnected
-* FW: coordinator's firmware version
-* RTT: round trip time between the supervisor and the coordinator
+- `CONNECTED`: green on if the Coordinator is connected, off if not
+- `COMPUTER ___`: Coordinator computer ID or '---' if disconnected
+- `FW`: Coordinator's firmware version
+- `RTT`: round trip time between the supervisor and the Coordinator
 
 ### PKT Tab
 
-This lists all currently connected pocket computers, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
+This lists all currently connected Pocket computers, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
 
 <img width="927" height="522" alt="image" src="https://github.com/user-attachments/assets/a9dcbb5e-dd49-4a8a-864e-f12d177b1ba3" />
 
-* @ C ___: pocket computer ID
-* FW: pocket computer's firmware version
-* RTT: round trip time between the supervisor and the pocket computer
+- `@ C ___`: Pocket computer ID
+- `FW`: Pocket computer's firmware version
+- `RTT`: round trip time between the Supervisor and the Pocket computer
 
 ### DEV Tab
 
