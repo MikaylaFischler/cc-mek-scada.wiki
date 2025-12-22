@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page's documentation is currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Some information may be inaccurate.
-
 # Coordinator Computer
 
 The Coordinator computer provides the main GUIs to coordinate control of the fission reactor facility. It utilizes a multitude of monitors, the setup of which are described in the [Coordinator displays](System-Setup#coordinator-displays) section of the setup guide.
@@ -40,12 +37,15 @@ This provides overview information of the status of the Coordinator computer.
 
 #### System Status
 
-- `STATUS`: green, currently nothing can turn it red
+- `STATUS`: green if the monitors, speakers, and comms modem(s) are connected and all co-routines are running, red otherwise
 - `HEARTBEAT`: 0.5s on 0.5s off if all timings are exact (unlikely): indicates the main loop is running OK
 - `MODEM`: green off if disconnected, yellow if no link is detected, green on if connected
   - `WD MODEM`: if using wired and wireless, this is the wired modem status
   - `WL MODEM`: if using wired and wireless, this is the wireless modem status
 - `NETWORK`: gray for no connection (always gray if networking is disabled), red if Supervisor connection denied generically, yellow if Supervisor connection denied for collision, orange for version mismatch, green for successful link with the Supervisor
+- `RT ...`: [co]routine thread statuses. green on if running, green off if not (thread stopped)
+  - `RT MAIN`: main loop event handling thread
+  - `RT RENDER`: main render task handling thread
 
 #### Additional Peripherals
 
