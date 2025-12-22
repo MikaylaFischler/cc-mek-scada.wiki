@@ -57,9 +57,9 @@ This is Supervisor system information, which is currently not much.
   - `WL MODEM`: if using wired and wireless, this is the wireless modem status
 
 #### Hardware Labels
-- `FW`: PLC firmware version
+- `FW`: Supervisor firmware version
 - `NT`: [network] communication protocol version
-- `SN`: "serial number", the 3 digit computer ID followed by the "-PLC" device type identifier
+- `SN`: "serial number", the 3 digit computer ID followed by the "-SVR" device type identifier
 
 ### PLC Tab
 
