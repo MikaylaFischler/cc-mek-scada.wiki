@@ -7,16 +7,16 @@ Documentation for the setup/configurator of the Supervisor be found on the page 
 
 ## Main Features
 
-* Open and closed loop controllers for automatic facility process control
-* Induction matrix integration: automatic control mode safeties to SCRAM on high charge and restore once charge gets below the threshold
-* Automatic SCRAM both at a facility and unit level based on alarm conditions
-* Emergency coolant valve control
-* [Turbin' trip](https://www.youtube.com/watch?v=nemYBeT4aQY) handling; one of the most common problems you'll run into
-* Waste routing with redstone control of Mekanism tubes
-* Estimation of time until 100% damage is reached once a reactor starts taking damage
-* Numerous safety alarms to identify system problems
-* Extensive annunciator panels reflecting data from the reactors, turbines, boilers and more
-* Radiation monitoring with environment detectors
+- Open and closed loop controllers for automatic facility process control
+- Induction matrix integration: automatic control mode safeties to SCRAM on high charge and restore once charge gets below the threshold
+- Automatic SCRAM both at a facility and unit level based on alarm conditions
+- Emergency coolant valve control
+- [Turbin' trip](https://www.youtube.com/watch?v=nemYBeT4aQY) handling; one of the most common problems you'll run into
+- Waste routing with redstone control of Mekanism tubes
+- Estimation of time until 100% damage is reached once a reactor starts taking damage
+- Numerous safety alarms to identify system problems
+- Extensive annunciator panels reflecting data from the reactors, turbines, boilers and more
+- Radiation monitoring with environment detectors
 
 ## Table of Contents
 
@@ -43,11 +43,11 @@ This is supervisor information, which is not much.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/09d4b68a-48a4-478d-808f-648e4b1ed3d5" />
 
-* STATUS: green, currently nothing can turn it red
-* HEARTBEAT: 0.3s on 0.3s off if all timings are exact (unlikely): indicates the main loop is running OK
-* MODEM: green off if disconnected, green on if connected
-  * WD MODEM: if using wired and wireless, this is the wired modem status
-  * WL MODEM: if using wired and wireless, this is the wireless modem status
+- `STATUS`: green, currently nothing can turn it red
+- `HEARTBEAT`: 0.3s on 0.3s off if all timings are exact (unlikely): indicates the main loop is running OK
+- `MODEM`: green off if disconnected, green on if connected
+  - `WD MODEM`: if using wired and wireless, this is the wired modem status
+  - `WL MODEM`: if using wired and wireless, this is the wireless modem status
 
 ### PLC Tab
 
