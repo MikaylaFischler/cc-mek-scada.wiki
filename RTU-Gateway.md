@@ -3,7 +3,7 @@
 
 # Remote Terminal Unit Gateways
 
-RTU gateways provide an interface to redstone and non-reactor peripherals for the SCADA system. Configurations are more complex for these devices, and the details can be found in the documentation for the GUI-based [RTU Gateway Configurator](RTU-Gateway-Configurator) tool.
+RTU Gateway computers provide an interface to redstone and non-reactor peripherals in the SCADA system. Configurations are more complex for these devices, and the details can be found in the documentation for the GUI-based [RTU Gateway Configurator](RTU-Gateway-Configurator) tool.
 
 The current list of supported peripherals is below. All peripherals are from Mekanism unless otherwise noted.
 
@@ -13,10 +13,13 @@ The current list of supported peripherals is below. All peripherals are from Mek
 - Up to 2 **Thermoelectric Boilers** per reactor (referred to as 'boilers')
 - Up to 3 **Industrial Turbines** per reactor (referred to as 'turbines')
 - Up to 4 **Dynamic Tanks** (referred to as a 'tank' or 'dynamic tank')
-- Up to 1 **Induction Matrix** or **Reinforced Induction Matrix** (referred to as a 'matrix' or 'imatrix')
+- Up to 1 **Induction Matrix** or **Reinforced Induction Matrix**[^1] (referred to as a 'matrix' or 'imatrix')
 - Up to 1 **Super-critical Phase Shifter** (referred to as an 'SPS')
 - Any number of **Solar Neutron Activators** (referred to as 'SNA's)
-- Any number of **Environment Detectors** (from the Advanced Peripherals mod) (referred to as 'radiation monitors')
+- Any number of **Environment Detectors**[^2] (referred to as 'radiation monitors')
+
+[^1]: The Reinforced Induction Matrix is from the Mekanism Extras mod. Non-Mekanism devices may or may not work depending on how up-to-date your version is. Only Mekanism devices are guaranteed to work in Mekanism 10.1+, nothing else.
+[^2]: The Environment Detector is from the Advanced Peripherals mod. Non-Mekanism devices may or may not work depending on how up-to-date your version is. Only Mekanism devices are guaranteed to work in Mekanism 10.1+, nothing else.
 
 ## Table of Contents
 
