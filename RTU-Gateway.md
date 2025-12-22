@@ -41,10 +41,10 @@ All listed peripherals are from Mekanism except for the following ones. Non-Meka
 
 - `STATUS`: green if the comms modem(s) are connected and all co-routines are running, red otherwise
 - `HEARTBEAT`: 0.5 Hz blink, 1s on 1s off if all timings are accurate (unlikely): indicates the main loop is running OK
-- MODEM: green off if disconnected, yellow if no link is detected, green on if connected
-  - WD MODEM: if using wired and wireless, this is the wired modem status
-  - WL MODEM: if using wired and wireless, this is the wireless modem status
-- `NETWORK`: gray for no connection acknowledged yet, red if supervisor connection denied generically, orange for version mismatch, green for successful link with supervisor.
+- `MODEM`: green off if disconnected, yellow if no link is detected, green on if connected
+  - `WD MODEM`: if using wired and wireless, this is the wired modem status
+  - `WL MODEM`: if using wired and wireless, this is the wireless modem status
+- `NETWORK`: gray for no connection acknowledged yet, red if Supervisor connection denied generically, orange for version mismatch, green for successful link with the Supervisor.
 - `RT ...`: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
 ### RTU Statuses
