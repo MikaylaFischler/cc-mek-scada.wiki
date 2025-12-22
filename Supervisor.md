@@ -86,11 +86,11 @@ This lists all currently connected RTU Gateways, utilizing a scroll box to go th
 
 ### CRD Tab
 
-This gives information for the Coordinator. There can only be one of these, so one entry is always present. A 'CONNECTED' indicator indicates if it is connected.
+This gives information for the Coordinator. There can only be one of these, so one entry is always present. A 'CONNECTION' indicator indicates if it is connected.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/4eccd4f5-ba95-46f3-b1a2-a95192f33483" />
 
-- `CONNECTED`: green on if the Coordinator is connected, off if not
+- `CONNECTION`: green on if the Coordinator is connected, off if not
 - `COMPUTER ___`: Coordinator computer ID or '---' if disconnected
 - `FW`: Coordinator's firmware version
 - `RTT`: round trip time between the supervisor and the Coordinator
@@ -107,6 +107,8 @@ This lists all currently connected Pocket computers, utilizing a scroll box to g
 
 ### DEV Tab
 
+This tab is used to list device issues with the SCADA system. This includes missing and misconfigured devices. Possibly key phrases are listed below:
+
 TODO
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/f9b0f6e6-2996-4c37-b721-99abe66fc091" />
@@ -117,6 +119,6 @@ If everything is connected and configured correctly, this tab should be blank.
 
 ### INF Tab
 
-TODO
+This tab provides information describing the meanings of the tab names and the phrases used in the [DEV tab](#dev-tab).
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/02024686-bec0-4200-9c7b-af322bab94ba" />
