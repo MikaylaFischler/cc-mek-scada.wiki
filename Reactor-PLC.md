@@ -1,8 +1,4 @@
-> [!WARNING]
-> This page's documentation and screenshots are currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Some information may be inaccurate.
-
 # Reactor Programmable Logic Controller
-
 
 The Reactor PLC computer provides a peripheral interface to the Supervisor for the reactor, but unlike an RTU, it also performs actions on its own. This application provides:
 
