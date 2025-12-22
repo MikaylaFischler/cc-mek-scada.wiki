@@ -3,6 +3,8 @@
 
 # Supervisory Computer
 
+The Supervisory computer (referred to as the Supervisor) is the heart of the SCADA system, Supervising plant operation and executing requests from the Coordinator.
+
 Documentation for the setup/configurator of the Supervisor be found on the page for the GUI-based [Supervisor Configurator](Supervisor-Configurator) tool.
 
 ## Main Features
@@ -33,17 +35,17 @@ Documentation for the setup/configurator of the Supervisor be found on the page 
 
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-The supervisor front panel utilizes a tabbed display due to the large amount of devices that connect to the supervisor.
+The Supervisor front panel utilizes a tabbed display due to the large amount of devices that connect to the supervisor.
 
 > Note on RTTs below: The largest delay here is the 150ms loop timing of the supervisor that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 150ms or less. On loaded multiplayer servers, it can be more. ≤300ms is green, ≤500ms is yellow, and greater than that is red.
 
 ### SVR Tab
 
-This is supervisor information, which is not much.
+This is Supervisor information, which is not much.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/09d4b68a-48a4-478d-808f-648e4b1ed3d5" />
 
-- `STATUS`: green, currently nothing can turn it red
+- `STATUS`: green if the comms modem(s) are connected and all co-routines are running, red otherwise
 - `HEARTBEAT`: 0.3s on 0.3s off if all timings are exact (unlikely): indicates the main loop is running OK
 - `MODEM`: green off if disconnected, green on if connected
   - `WD MODEM`: if using wired and wireless, this is the wired modem status
