@@ -40,9 +40,13 @@
    1. [Glossary](Glossary)
 2. **Computer Applications**
    1. [Reactor PLC](Reactor-PLC)
+      1. [Front Panel](Reactor-PLC#front-panel)
    1. [RTU Gateway](RTU-Gateway)
+      1. [Front Panel](RTU-Gateway#front-panel)
    1. [Supervisory Computer](Supervisor)
+      1. [Front Panel](Supervisor#front-panel)
    1. [Coordinator Computer](Coordinator)
+      1. [Front Panel](Coordinator#front-panel)
    1. [Pocket](Pocket)
 3. **Notable System Components**
    1. [Co-routine Threading](Co‐routine-Threading)
