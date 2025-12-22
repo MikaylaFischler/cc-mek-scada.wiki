@@ -50,54 +50,54 @@ The front panel of the Reactor PLC provide system status information, designed t
 ### Reactor Status
 - RCT ACTIVE: reactor running (green on for on, green off for off)
 - RPS TRIP: RPS trip status, red flashing if tripped, red off for not tripped
-- RPS trip conditions shown on the right, red on if tripped, red off if not
+- RPS trip conditions shown on the right, red on if tripped, red off if not (see #RPS-SCRAM-Conditions)
 
 ### Controls
 - SCRAM: SCRAM the reactor (manual trip)
 - RESET: reset the RPS
 
-### Versions
+### Hardware Labels
 - FW: PLC firmware version
 - NT: [network] communication protocol version
+- SN: "serial number", the 3 digit computer ID followed by the "-PLC" device type identifier
 
 ## Standalone vs Networked Mode
 
-Unlike every other application, the reactor PLC can be valuable by itself. While in standalone (non-networked) mode, the RPS can still function as a safety system without having a full facility set up. To do this, instead of continuously holding the reactor in SCRAM on a safety problem, the RPS SCRAMs the reactor ONCE, then resets the RPS. The user is now able to use the start button in the reactor's GUI (Mekanism) unlike in networked mode where the supervisor has to send the RESET RPS command.
+Unlike the other applications, the Reactor PLC can perform functions by itself. While in standalone (non-networked) mode, the RPS can still function as a safety system without having a full facility set up with a Supervisor. Checks still operate normally, except a Supervisor timeout check is not performed due to not being networked. The user needs to press the RESET button on the front panel to RESET the RPS before trying to enable again.
 
-In standalone mode, the system will also boot successfully (not in a degraded state) if the wireless modem is not present.
+> [!NOTE]
+> If the front panel failed to initialize, instead of continuously keeping the reactor SCRAM'd when the RPS is tripped, it SCRAMs the reactor **once**, then resets the RPS so the user can enable the reactor again.
 
 ## Reactor Protection System
 
-The RPS checks for unsafe conditions and then SCRAMs the reactor if those conditions are met. Even if someone tries to re-enable the reactor through the Mekanism interface, it will re-SCRAM the reactor until it is RESET (unless it is in manual mode).
+The RPS checks for unsafe conditions and then SCRAMs the reactor if those conditions are detected. Even if someone tries to re-enable the reactor through the Mekanism interface, it will re-SCRAM the reactor until it is RESET.
 
 ### RPS SCRAM Conditions
 
-* High Reactor Damage
-* High Core Temperature
-* Low Coolant
-* Excess Waste
-* Excess Heated Coolant
-* No Fuel
-* PPM Fault
-* Supervisor Connection Timeout (if in networked mode)
-* Manual SCRAM via Supervisor (if in networked mode)
-* Automatic SCRAM via Supervisor (if in networked mode)
-* PLC System Failure (reactor not formed)
-* Force Disabled (reactor force disabled by Mekanism itself due to having "melted down" on a server with meltdowns disabled)
+- `MANUAL` Manual SCRAM
+- `AUTOMATIC` Automatic SCRAM via Supervisor (if in networked mode)
+- `TIMEOUT` Supervisor Connection Timeout (if in networked mode)
+- `PLC FAULT` PPM Fault
+- `RCT FAULT` PLC System Failure (reactor not formed)
+- `HI DAMAGE` High Reactor Damage
+- `HI TEMP` High Core Temperature
+- `LO FUEL` No Fuel
+- `HI WASTE` Excess Waste
+- `LO CCOOLANT` Low Coolant
+- `HI HCOOLANT` Excess Heated Coolant
+- Force Disabled (reactor force disabled by Mekanism itself due to having "melted down" on a server with meltdowns disabled)
 
-High damage is defined in `scada-common/constants.lua` as 90% damage.
-
-High core temperature is defined in `scada-common/constants.lua` as 1200K.
-
-Low coolant (Coolant Level Low Low on annuncaitor) is defined in `scada-common/constants.lua` as <10% coolant fill.
-
-Excess waste is defined in `scada-common/constants.lua` as > 95% waste fill.
+Thresholds are defined in [`scada-common/constants.lua`](https://github.com/MikaylaFischler/cc-mek-scada/blob/main/scada-common/constants.lua). Review that file for the most up-to-date values. Below are values that may or may not be current:
+- High damage is defined as 90% damage.
+- High core temperature is defined as 1200K.
+- Low coolant (Coolant Level Low Low on annunciator) is defined as <10% coolant fill.
+- Excess waste is defined as > 95% waste fill.
 
 ## Emergency Coolant Control
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/5d633512-f583-48e7-be10-3c8677ad586a" />
 
-The reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. When configured, a new LED will appear on the front panel below the reactor active indicator. Yellow off indicates emergency coolant is not opened, yellow on indicates emergency coolant has been opened.
+The Reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. When configured, a new LED will appear on the front panel below the reactor active indicator. Yellow off indicates emergency coolant is not opened, yellow on indicates emergency coolant has been opened.
 
 > [!IMPORTANT]
 > This feature is only enabled if enabled via the Reactor PLC configurator app and the EMER COOLANT LED is shown.
