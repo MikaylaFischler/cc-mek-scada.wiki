@@ -46,6 +46,8 @@ All listed peripherals are from Mekanism except for the following ones. Non-Meka
   - `WL MODEM`: if using wired and wireless, this is the wireless modem status
 - `NETWORK`: gray for no connection acknowledged yet, red if Supervisor connection denied generically, orange for version mismatch, green for successful link with the Supervisor.
 - `RT ...`: [co]routine thread statuses. green on if running, green off if not (thread stopped)
+  - `RT MAIN`: main loop event handling thread
+  - `RT COMMS`: communications queue handling thread
 
 ### RTU Statuses
 
