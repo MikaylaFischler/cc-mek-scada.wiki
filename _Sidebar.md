@@ -41,7 +41,7 @@
 2. **Computer Applications**
    1. [Reactor PLC](Reactor-PLC)
       1. [Front Panel](Reactor-PLC#front-panel)
-      1. [Non-Networked](Reactor-PLC#standalone-vs-networked-mode)
+      1. [Non-Networked Mode](Reactor-PLC#standalone-vs-networked-mode)
       1. [RPS](Reactor-PLC#reactor-protection-system)
       1. [PLC Emergency Coolant](Reactor-PLC#emergency-coolant-control)
    1. [RTU Gateway](RTU-Gateway)
