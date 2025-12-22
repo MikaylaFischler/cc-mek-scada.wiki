@@ -24,7 +24,7 @@ Documentation for the setup/configurator of the Supervisor be found on the page 
 
 1. [Front Panel](#front-panel)
    1. [SVR Tab](#svr-tab)
-      1. [Status Indicators](#status-indicators)
+      1. [System Status](#system-status)
       1. [Hardware Labels](#hardware-labels)
    1. [PLC Tab](#plc-tab)
    1. [RTU Tab](#rtu-tab)
@@ -49,7 +49,7 @@ This is Supervisor system information, which is currently not much.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/09d4b68a-48a4-478d-808f-648e4b1ed3d5" />
 
-#### Status Indicators
+#### System Status
 - `STATUS`: green if the comms modem(s) are connected and all co-routines are running, red otherwise
 - `HEARTBEAT`: 0.3s on 0.3s off if all timings are exact (unlikely): indicates the main loop is running OK
 - `MODEM`: green off if disconnected, green on if connected
