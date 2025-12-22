@@ -21,6 +21,7 @@ Documentation for the setup/configurator of the Coordinator be found on the page
    1. [CRD Tab](#crd-tab)
       1. [System Status](#system-status)
       1. [Additional Peripherals](#additional-peripherals)
+      1. [Hardware Labels](#hardware-labels)
    1. [PKT Tab](#pkt-tab)
 
 ## Front Panel
@@ -52,6 +53,12 @@ This provides overview information of the status of the Coordinator computer.
 - `MAIN MONITOR`: green off if main monitor is disconnected, red if the display isn't rendered, green on if it is connected
 - `FLOW MONITOR`: green off if flow monitor is disconnected, red if the display isn't rendered, green on if it is connected
 - `UNIT X MONITOR`: green off if unit #X monitor is disconnected, red if the display isn't rendered, green on if it is connected
+
+#### Hardware Labels
+
+- `FW`: PLC firmware version
+- `NT`: [network] communication protocol version
+- `SN`: "serial number", the 3 digit computer ID followed by the "-PLC" device type identifier
 
 ### PKT Tab
 
