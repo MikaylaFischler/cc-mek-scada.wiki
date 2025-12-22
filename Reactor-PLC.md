@@ -3,12 +3,16 @@
 
 # Reactor Programmable Logic Controller
 
-Unlike the RTU Gateways, this device both provides an interface to a peripheral (the reactor) for the Supervisor, but also takes actions on its own. This application provides:
 
-* The Reactor Protection System (RPS)
-* Communications interface with the Supervisor for manual and automatic control and reporting of build and status information
-* Burn rate setpoint ramping
-* [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
+The Reactor PLC computer provides a peripheral interface to the Supervisor for the reactor, but unlike an RTU, it also performs actions on its own. This application provides:
+
+- The Reactor Protection System (RPS)
+- Communications interface with the Supervisor
+  - Manual and automatic control
+  - Reporting of reactor multiblock details and status information
+  - Reporting of the RPS status and allowing for a remote RPS reset or SCRAM
+- Burn rate setpoint ramping
+- [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
 
 Documentation for the setup/configurator of Reactor PLCs can be found on the page for the GUI-based [Reactor PLC Configurator](Reactor-PLC-Configurator) tool.
 
@@ -34,13 +38,13 @@ Documentation for the setup/configurator of Reactor PLCs can be found on the pag
 The front panel of the Reactor PLC provide system status information, designed to match industrial hardware designs using "LEDs" to indicate state.
 
 ### System Status
-- STATUS: green if initialized OK, red otherwise
+- STATUS: green if the reactor and modem(s) are connected and all co-routines are running, red otherwise
 - HEARTBEAT: 1 Hz blink, 0.5s on 0.5s off if all timings are accurate (unlikely): indicates the main loop is running OK
 - REACTOR: red if reactor is not connected, yellow if it is not formed, green if it is formed & connected
 - MODEM: green off if disconnected, yellow if no link is detected, green on if connected
   - WD MODEM: if using wired and wireless, this is the wired modem status
   - WL MODEM: if using wired and wireless, this is the wireless modem status
-- NETWORK: gray for no connection (always gray if networking is disabled), red if supervisor connection denied generically, yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor.
+- NETWORK: gray for no connection (always gray if networking is disabled), red if the Supervisor connection denied generically, yellow if the Supervisor connection denied for collision, orange for version mismatch, green for successful link with the Supervisor.
 - RT ...: [co]routine thread statuses. green on if running, green off if not (thread stopped)
 
 ### Reactor Status
