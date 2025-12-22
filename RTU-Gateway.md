@@ -39,7 +39,7 @@ All listed peripherals are from Mekanism except for the following ones. Non-Meka
 
 ### System Status
 
-- `POWER`: decorative, always should be on
+- `STATUS`: decorative, always should be on
 - `HEARTBEAT`: 0.5 Hz blink, 1s on 1s off if all timings are accurate (unlikely): indicates the main loop is running OK
 - MODEM: green off if disconnected, yellow if no link is detected, green on if connected
   - WD MODEM: if using wired and wireless, this is the wired modem status
