@@ -40,7 +40,7 @@ The front panel of the Reactor PLC provide system status information, designed t
 - `MODEM`: green off if disconnected, yellow if no link is detected, green on if connected
   - `WD MODEM`: if using wired and wireless, this is the wired modem status
   - `WL MODEM`: if using wired and wireless, this is the wireless modem status
-- `NETWORK`: gray for no connection (always gray if networking is disabled), red if the Supervisor connection denied generically, yellow if the Supervisor connection denied for collision, orange for version mismatch, green for successful link with the Supervisor.
+- `NETWORK`: gray for no connection (always gray if networking is disabled), red if Supervisor connection denied generically, yellow if the Supervisor connection denied for collision, orange for version mismatch, green for successful link with the Supervisor.
 - `RT ...`: [co]routine thread statuses. green on if running, green off if not (thread stopped)
   - `RT MAIN`: main loop event handling thread
   - `RT RPS`: reactor protection system thread
