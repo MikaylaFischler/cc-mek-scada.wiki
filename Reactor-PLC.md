@@ -54,7 +54,7 @@ The front panel of the Reactor PLC provide system status information, designed t
 
 ### Reactor Status
 - `RCT ACTIVE`: reactor running (green on for on, green off for off)
-- `EMER COOLANT`: yellow off if configured but not activated, yellow on if activated (not shown if not configured, see Emergency Coolant Control)
+- `EMER COOLANT`: yellow off if configured but not activated, yellow on if activated (not shown if not configured, see [Emergency Coolant Control](emergency-coolant-control))
 - `RPS TRIP`: RPS trip status, red flashing if tripped, red off for not tripped
 - RPS trip conditions shown on the right, red on if tripped, red off if not (see [RPS SCRAM Conditions](#rps-scram-conditions))
 
