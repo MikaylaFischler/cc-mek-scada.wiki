@@ -28,36 +28,37 @@ Documentation for the setup/configurator of the Coordinator be found on the page
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-> Note on RTTs below: The largest delay here is the 500ms loop timing of the coordinator that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 500ms or less. On loaded multiplayer servers, it can be more. ≤1000ms is green, ≤1500ms is yellow, and greater than that is red.
+> [!NOTE]
+> For round trip times (RTTs), the largest delay component is the 500ms loop timing of the Coordinator that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 500ms or less. On loaded multiplayer servers, it can be more. ≤1000ms is green, ≤1500ms is yellow, and greater than that is red.
 
 ### CRD Tab
 
-This provides overview information of the status of the coordinator computer.
+This provides overview information of the status of the Coordinator computer.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/b834fed6-9ee5-4da8-b173-757c1a24c316" />
 
 #### System Status
 
-* STATUS: green, currently nothing can turn it red
-* HEARTBEAT: 0.5s on 0.5s off if all timings are exact (unlikely): indicates the main loop is running OK
-* MODEM: green off if disconnected, yellow if no link is detected, green on if connected
-  * WD MODEM: if using wired and wireless, this is the wired modem status
-  * WL MODEM: if using wired and wireless, this is the wireless modem status
-* NETWORK: gray for no connection (always gray if networking is disabled), red if supervisor connection denied generically, yellow if supervisor connection denied for collision, orange for version mismatch, green for successful link with supervisor
+- `STATUS`: green, currently nothing can turn it red
+- `HEARTBEAT`: 0.5s on 0.5s off if all timings are exact (unlikely): indicates the main loop is running OK
+- `MODEM`: green off if disconnected, yellow if no link is detected, green on if connected
+  - `WD MODEM`: if using wired and wireless, this is the wired modem status
+  - `WL MODEM`: if using wired and wireless, this is the wireless modem status
+- `NETWORK`: gray for no connection (always gray if networking is disabled), red if Supervisor connection denied generically, yellow if Supervisor connection denied for collision, orange for version mismatch, green for successful link with the Supervisor
 
 #### Additional Peripherals
 
-* SPEAKER: green off if the speaker is disconnected, green on if it is connected
-* MAIN MONITOR: green off if main monitor is disconnected, green on if it is connected
-* FLOW MONITOR: green off if flow monitor is disconnected, green on if it is connected
-* UNIT X MONITOR: green off if unit #X monitor is disconnected, green on if it is connected
+- `SPEAKER`: green off if the speaker is disconnected, green on if it is connected
+- `MAIN MONITOR`: green off if main monitor is disconnected, red if the display isn't rendered, green on if it is connected
+- `FLOW MONITOR`: green off if flow monitor is disconnected, red if the display isn't rendered, green on if it is connected
+- `UNIT X MONITOR`: green off if unit #X monitor is disconnected, red if the display isn't rendered, green on if it is connected
 
 ### PKT Tab
 
-This lists all currently connected pocket computers, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
+This lists all currently connected Pocket computers, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/d21b05a2-dc40-416d-86e4-39933a2725c0" />
 
-* @ C ___: pocket computer ID
-* FW: pocket computer's firmware version
-* RTT: round trip time between the coordinator and the pocket computer
+- `@ C ___`: pocket computer ID
+- `FW`: pocket computer's firmware version
+- `RTT`: round trip time between the coordinator and the pocket computer
