@@ -1,5 +1,5 @@
 > [!WARNING]
-> This page's documentation is currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Some information may be inaccurate.
+> This page's documentation is currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). All information except the DEV Tab section is up-to-date now.
 
 # Supervisory Computer
 
