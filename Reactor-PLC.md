@@ -34,7 +34,7 @@ Documentation for the setup/configurator of Reactor PLCs can be found on the pag
 The front panel of the Reactor PLC provide system status information, designed to match industrial hardware designs using "LEDs" to indicate state.
 
 ### System Status
-- `STATUS`: green if the reactor and modem(s) are connected and all co-routines are running, red otherwise
+- `STATUS`: green if the reactor and comms modem(s) are connected and all co-routines are running, red otherwise
 - `HEARTBEAT`: 1 Hz blink, 0.5s on 0.5s off if all timings are accurate (unlikely): indicates the main loop is running OK
 - `REACTOR`: red if reactor is not connected, yellow if it is not formed, green if it is formed & connected
 - `MODEM`: green off if disconnected, yellow if no link is detected, green on if connected
