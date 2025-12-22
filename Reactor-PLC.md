@@ -18,7 +18,7 @@ Documentation for the setup/configurator of Reactor PLCs can be found on the pag
    1. [System Status](#system-status)
    1. [Reactor Status](#reactor-status)
    1. [Controls](#controls)
-   1. [Versions](#versions)
+   1. [Hardware Labels](#hardware-labels)
 1. [Standalone vs Networked Mode](#standalone-vs-networked-mode)
 1. [Reactor Protection System](#reactor-protection-system)
    1. [RPS SCRAM Conditions](#rps-scram-conditions)
