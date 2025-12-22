@@ -50,7 +50,7 @@ The front panel of the Reactor PLC provide system status information, designed t
 ### Reactor Status
 - RCT ACTIVE: reactor running (green on for on, green off for off)
 - RPS TRIP: RPS trip status, red flashing if tripped, red off for not tripped
-- RPS trip conditions shown on the right, red on if tripped, red off if not (see #RPS-SCRAM-Conditions)
+- RPS trip conditions shown on the right, red on if tripped, red off if not (see [RPS SCRAM Conditions](#rps-scram-conditions))
 
 ### Controls
 - SCRAM: SCRAM the reactor (manual trip)
