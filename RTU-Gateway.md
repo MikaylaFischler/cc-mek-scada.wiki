@@ -5,12 +5,10 @@
 
 RTU Gateway computers provide an interface to redstone and non-reactor peripherals in the SCADA system. Configurations are more complex for these devices, and the details can be found in the documentation for the GUI-based [RTU Gateway Configurator](RTU-Gateway-Configurator) tool.
 
-The current list of supported peripherals is below. All peripherals are from Mekanism unless otherwise noted. Non-Mekanism devices may or may not work depending on how up-to-date your mod is. Only Mekanism devices are guaranteed to work in Mekanism 10.1+, nothing else.
-- The Reinforced Induction Matrix is from the Mekanism Extras mod
-- The Environment Detector is from the Advanced Peripherals mod
+The current list of supported peripherals is below.
 
 > [!WARNING]
-> Quantities of a particular peripheral are per facility, NOT per RTU gateway. RTU gateways are technically capable of displaying up to 16 RTU entries (peripherals and redstone), but heavily loaded RTU gateways on moderately to heavily loaded multiplayer servers may start to get behind on responding to supervisor polls and commands. This would be indicated by spiking RTT values per the supervisor's front panel.
+> Quantities of a particular peripheral are per facility, NOT per RTU Gateway. RTU Gateways are technically capable of displaying up to 16 RTU entries (peripherals and redstone), but heavily loaded RTU Gateways on moderately to heavily loaded multiplayer servers may start to get behind on responding to Supervisor polls and commands. This would be indicated by spiking RTTs on the Supervisor's front panel or otherwise sluggish performance.
 
 - Up to 2 **Thermoelectric Boilers** per reactor (referred to as 'boilers')
 - Up to 3 **Industrial Turbines** per reactor (referred to as 'turbines')
@@ -19,6 +17,10 @@ The current list of supported peripherals is below. All peripherals are from Mek
 - Up to 1 **Super-critical Phase Shifter** (referred to as an 'SPS')
 - Any number of **Solar Neutron Activators** (referred to as 'SNA's)
 - Any number of **Environment Detectors** (referred to as 'radiation monitors')
+
+All listed peripherals are from Mekanism except for the following ones. Non-Mekanism devices may or may not work depending on how up-to-date your mod is. Only Mekanism devices are guaranteed to work for the [supported versions of Mekanism](FAQ-and-Common-Problems#what-version-of-minecraft-do-i-need). I am not tracking support for other mods.
+- The Reinforced Induction Matrix is from the Mekanism Extras mod
+- The Environment Detector is from the Advanced Peripherals mod
 
 ## Table of Contents
 
