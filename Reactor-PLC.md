@@ -58,13 +58,13 @@ The front panel of the Reactor PLC provide system status information, designed t
 - RPS trip conditions shown on the right, red on if tripped, red off if not (see [RPS SCRAM Conditions](#rps-scram-conditions))
 
 ### Controls
-- SCRAM: SCRAM the reactor (manual trip)
-- RESET: reset the RPS
+- `SCRAM`: SCRAM the reactor (manual trip)
+- `RESET`: reset the RPS
 
 ### Hardware Labels
-- FW: PLC firmware version
-- NT: [network] communication protocol version
-- SN: "serial number", the 3 digit computer ID followed by the "-PLC" device type identifier
+- `FW`: PLC firmware version
+- `NT`: [network] communication protocol version
+- `SN`: "serial number", the 3 digit computer ID followed by the "-PLC" device type identifier
 
 ## Standalone vs Networked Mode
 
