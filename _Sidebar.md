@@ -45,7 +45,7 @@
    1. [Coordinator Computer](Coordinator)
    1. [Pocket](Pocket)
 3. **Notable System Components**
-   1. [Co-routine Threading](Co-Routine-Threading)
+   1. [Co-routine Threading](Co‐routine-Threading)
    1. [Project File Layout/Overview](Project-Files)
    1. [PPM - Protected Peripherals Manager](PPM)
    1. [RSIO - Redstone I/O](RSIO)
