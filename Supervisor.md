@@ -3,7 +3,7 @@
 
 # Supervisory Computer
 
-The Supervisory computer (referred to as the Supervisor) is the heart of the SCADA system, Supervising plant operation and executing requests from the Coordinator.
+The Supervisory computer (referred to as the Supervisor) is the heart of the SCADA system, supervising plant operation and executing requests from the Coordinator.
 
 Documentation for the setup/configurator of the Supervisor be found on the page for the GUI-based [Supervisor Configurator](Supervisor-Configurator) tool.
 
