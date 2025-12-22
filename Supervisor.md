@@ -24,6 +24,8 @@ Documentation for the setup/configurator of the Supervisor be found on the page 
 
 1. [Front Panel](#front-panel)
    1. [SVR Tab](#svr-tab)
+      1. [Status Indicators](#status-indicators)
+      1. [Hardware Labels](#hardware-labels)
    1. [PLC Tab](#plc-tab)
    1. [RTU Tab](#rtu-tab)
    1. [CRD Tab](#crd-tab)
@@ -47,11 +49,17 @@ This is Supervisor system information, which is currently not much.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/09d4b68a-48a4-478d-808f-648e4b1ed3d5" />
 
+#### Status Indicators
 - `STATUS`: green if the comms modem(s) are connected and all co-routines are running, red otherwise
 - `HEARTBEAT`: 0.3s on 0.3s off if all timings are exact (unlikely): indicates the main loop is running OK
 - `MODEM`: green off if disconnected, green on if connected
   - `WD MODEM`: if using wired and wireless, this is the wired modem status
   - `WL MODEM`: if using wired and wireless, this is the wireless modem status
+
+#### Hardware Labels
+- `FW`: PLC firmware version
+- `NT`: [network] communication protocol version
+- `SN`: "serial number", the 3 digit computer ID followed by the "-PLC" device type identifier
 
 ### PLC Tab
 
