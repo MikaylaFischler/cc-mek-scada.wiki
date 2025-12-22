@@ -23,6 +23,7 @@ All listed peripherals are from Mekanism except for the following ones. Non-Meka
 
 1. [Front Panel](#front-panel)
    1. [System Status](#system-status)
+   1. [Hardware Labels](#hardware-labels)
    1. [RTU Statuses](#rtu-statuses)
       1. [LED States](#led-states)
 
@@ -45,6 +46,11 @@ All listed peripherals are from Mekanism except for the following ones. Non-Meka
 - `RT ...`: [co]routine thread statuses. green on if running, green off if not (thread stopped)
   - `RT MAIN`: main loop event handling thread
   - `RT COMMS`: communications queue handling thread
+
+### Hardware Labels
+- `FW`: RTU Gateway firmware version
+- `NT`: [network] communication protocol version
+- `SN`: "serial number", the 3 digit computer ID followed by the "-RTU" device type identifier
 
 ### RTU Statuses
 
