@@ -3,7 +3,7 @@
 
 # Coordinator Computer
 
-The coordinator computer provides the main GUIs to coordinate control of the fission reactor facility. It utilizes a multitude of monitors, the setup of which are described in the [coordinator displays](System-Setup#coordinator-displays) section of the setup guide.
+The Coordinator computer provides the main GUIs to coordinate control of the fission reactor facility. It utilizes a multitude of monitors, the setup of which are described in the [Coordinator displays](System-Setup#coordinator-displays) section of the setup guide.
 
 Documentation for the setup/configurator of the Coordinator be found on the page for the GUI-based [Coordinator Configurator](Coordinator-Configurator) tool.
 
@@ -11,7 +11,7 @@ Documentation for the setup/configurator of the Coordinator be found on the page
 
 * View status of all connected reactors and other supported machines
 * Provide a diagram of coolant and waste flows in addition to production rates
-* Provide a centralized interface to command the supervisor's operations for either manual system control or automatic system control
+* Provide a centralized interface to command the Supervisor's operations for either manual system control or automatic system control
 * Play alarm audio tones and provide an interface to acknowledge (silence) alarms
 * Show an extensive set of status indicators to quickly identify transients in the system, color coded for severity
 
@@ -19,12 +19,13 @@ Documentation for the setup/configurator of the Coordinator be found on the page
 
 1. [Front Panel](#front-panel)
    1. [CRD Tab](#crd-tab)
-      1. [Status](#status)
+      1. [System Status](#system-status)
       1. [Additional Peripherals](#additional-peripherals)
    1. [PKT Tab](#pkt-tab)
 
 ## Front Panel
 
+> [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
 > Note on RTTs below: The largest delay here is the 500ms loop timing of the coordinator that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 500ms or less. On loaded multiplayer servers, it can be more. ≤1000ms is green, ≤1500ms is yellow, and greater than that is red.
@@ -35,7 +36,7 @@ This provides overview information of the status of the coordinator computer.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/b834fed6-9ee5-4da8-b173-757c1a24c316" />
 
-#### Status
+#### System Status
 
 * STATUS: green, currently nothing can turn it red
 * HEARTBEAT: 0.5s on 0.5s off if all timings are exact (unlikely): indicates the main loop is running OK
