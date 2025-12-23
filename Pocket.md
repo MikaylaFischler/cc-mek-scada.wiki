@@ -15,13 +15,13 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
 
 1. [Main Applications](#main-applications)
    1. [Units App](#units-app)
+1. [System Details and Testing Applications](#system-details-and-testing-applications)
+   1. [Alarm Status/Testing App](#units-app)
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2ada1b43-a9cc-4a3b-b373-fb8271487f37" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/62717a7d-149a-4e3a-bf29-23de9564b3c3" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/19addcbe-9db9-46ee-abb6-36f7b2a0152b" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/e56b017b-e7be-4603-8d41-6a807dec6295" />
-
-
 
 ## Main Applications
 
@@ -70,17 +70,17 @@ This app provides access to the unit-specific information. This encompasses the 
 
 ### About App
 
-## Debug/Testing Applications
+## System Details and Testing Applications
 
 > [!IMPORTANT]
-> In order to use any debug/testing application __controls__ (indicators will still update), Pocket Testing must be enabled in the Supervisor configuration in addition to Pocket Access.
+> In order to use any testing application __controls__ (indicators will still update), Pocket Testing must be enabled in the Supervisor configuration in addition to Pocket Access.
 
-### Alarm Testing Tool
+### Alarm Status/Testing App
 
 This tool provides the ability to simulate audio alarms. Indicators on the coordinator displays will not show these simulated alarms, and no actions will be taken as a result of them. Specific tones can be played, or specific alarms can be played. Layering alarms will still be subject to the [preemption](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#preemption) rules of alarm tones, but layering tones manually will not (careful what you wish for, be ready to press the stop button).
 
 > [!IMPORTANT]
-> In order to set tones or alarms using this interface, the system must be in a safe idle state. This means all units must have their reactor PLCs connected, their reactors have to be stopped, the RPS cannot be tripped, and all of the unit alarms must be inactive.
+> In order to set tones or alarms using this interface, the system must be in a safe idle state. This means all units must have their Reactor PLCs connected, their reactors have to be stopped, the RPS cannot be tripped, and all of the unit alarms must be inactive.
 
 ```lua
 -- check if the reactor is connected, is stopped, the RPS is not tripped, and no alarms are active
