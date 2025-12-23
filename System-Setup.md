@@ -293,7 +293,9 @@ The Coordinator is configured with a [GUI configurator tool](https://github.com/
 
 ## Initial Startup
 
-For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTU Gateways perform extensive validation of the configuration, so any errors there will be listed. Please be sure not to duplicate indexes on RTU entries or reactor unit IDs on Reactor PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal, log file, and network light). The successful Reactor PLC and RTU Gateway front panels are shown below.
+For all devices, if there is some big issue preventing boot, a reasonably detailed message will either be shown on the terminal or put into the log file. RTU Gateways perform extensive validation of the configuration, so any errors there will be listed. Please be sure not to duplicate indexes on RTU entries or reactor unit IDs on Reactor PLCs. The former cannot always be detected, but the latter will result in collision replies to establish requests (which will be shown in the terminal, log file, and network light). 
+
+All non-Pocket computers have front panels that provide status information, with documentation you can find linked [on this page](Computer-Applications). The successful Reactor PLC and RTU Gateway front panels are shown below.
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/d3fce623-7e57-43b8-bc02-9058ab4ead84" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/b64d9ae6-ac78-4b7f-8d91-33faadabf359" />
