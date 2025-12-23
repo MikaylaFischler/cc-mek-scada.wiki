@@ -3,6 +3,19 @@
 
 # Pocket Computer
 
+The Pocket computer application provides portable Coordinator-style functionality, along with added detail views and testing tools.
+
+Documentation for the setup/configurator of the Pocket be found on the page for the GUI-based [Pocket Configurator](Pocket-Configurator) tool.
+
+## Main Features
+
+- TODO
+
+## Table of Contents
+
+1. [Main Applications](#main-applications)
+   1. [Units App](#units-app)
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2ada1b43-a9cc-4a3b-b373-fb8271487f37" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/62717a7d-149a-4e3a-bf29-23de9564b3c3" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/19addcbe-9db9-46ee-abb6-36f7b2a0152b" />
