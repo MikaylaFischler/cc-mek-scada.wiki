@@ -27,6 +27,7 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
    1. [Radiation App](#about-app)
 1. [System Details and Testing Applications](#system-details-and-testing-applications)
    1. [Alarm App](#alarm-app)
+      1. [Alarm Testing](#alarm-testing)
    1. [Computers App](#computers-app)
 
 ## Home Page and Connectivity
@@ -126,7 +127,7 @@ function public.is_safe_idle()
 end
 ```
 
-#### Alarm Testing Interface
+#### Alarm Testing
 
 <img width="300" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fc3819e2-6a10-4244-889f-cff432f52b49">
 
