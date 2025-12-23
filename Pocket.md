@@ -39,6 +39,7 @@ The Pocket launches to an app home page like a smartphone or tablet regardless o
 The two screenshots below show the two app pages in the main home view. The pages can be switched between by dragging the mouse left or right a bit, as though you are swiping on a smartphone home page. You may also use the scroll wheel or press one of the page dots at the bottom. The current page dot is highlighted in white vs the gray other pages.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2ada1b43-a9cc-4a3b-b373-fb8271487f37" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/7fb094a9-6043-46bc-8e92-df322b756312" />
 
 ### Connecting and Connection Status
 
