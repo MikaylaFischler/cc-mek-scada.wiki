@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page's documentation is currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). All information except the DEV Tab section is up-to-date now.
-
 # Supervisory Computer
 
 The Supervisory computer (referred to as the Supervisor) is the heart of the SCADA system, supervising plant operation and executing requests from the Coordinator.
