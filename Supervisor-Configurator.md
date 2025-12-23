@@ -1,6 +1,6 @@
 # Supervisor Configurator Tool
 
-The Supervisor configurator tool can be brought up any time from the terminal by running `configure` on a Supervisor after installing the `supervisor` application. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
+The Supervisor configurator tool can be brought up any time from the terminal by running `configure` on a Supervisor after installing the `supervisor` application. It will automatically come up on application startup if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
 - You can paste values into number/text fields
