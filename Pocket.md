@@ -63,34 +63,58 @@ A colored set of spinning squares are used on the connection loading views. You'
 
 There are numerous sub-applications present within the Pocket application, providing access to the functionality of the Coordinator, but with much more detail. Some apps are dependent on being connected to the Supervisor and/or Coordinator while others (like the guide app) can be launched without having set anything up. This is important for the guide app, as it will provide instructions for setup.
 
+> [!NOTE]
+> All apps only stream data while actively in view, and some only stream a subset of data when certain pages are visible. This reduces network traffic to the Supervisor and/or Coordinator. You may have to wait a moment before data refreshes upon re-opening an app.
+
 ### Units App
+
+The Units app contains a vast detailed set of information about reactor units and their cooling systems. Controls are not found here, instead they are in the Process and Control apps.
+
+This encompasses the information present on the Coordinator's unit monitors and adds additional details from the unit diagrams on the Coordinator's main view screen. Within the tabs in this app, you can find more detailed status information about the multiblocks belonging to the selected unit, along with a helpful diagnostics display listing the current status and any actions to fix problems.
+
+#### Overviews
+
+The unit overviews can be navigated between with yellow arrows if you have multiple units. These overviews show the current status of the reactor and its associated systems.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/bfac6d43-da27-4a68-8ecf-ac1b2a0c591c" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/311375ac-7973-4d22-84fb-c7a31e4ce083" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/8bc97a6c-a812-4d21-b750-eaa520d5ccab" />
 
+#### Status Info Display
+
+The status info display gives status information and more detailed info on problems when they occur. If you see a `?` next to an entry, you can click that to open the Guide app and show help information for that line item.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/7c972b3a-efa6-4af5-9f93-352a5769c4a8" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/f787133f-1db4-454a-ae26-d5c14774fcc0" />
 
+#### Reactor Protection System
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/5a7d1e72-5f42-4d1e-b73e-8782940071c8" />
+
+#### Reactor Details
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/3bc1472a-748b-4e2e-9db2-f52d21d036ac" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/24f19098-ee19-4061-9b22-a390b16e7058" />
+
+#### Reactor Coolant System
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/7007fb7c-3725-40dc-a3b6-d8ef51cb1899" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/ad6b6564-fb58-4019-94d8-67356645cf61" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/029eb250-da24-46ae-8e36-ddd51cdb3751" />
 
+#### Boilers
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/0033c591-84bc-466a-a4a6-9a47a5fc7beb" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/5e109bff-06d7-4344-a59b-3dbdb9d8f952" />
+
+#### Turbines
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/ecc011ff-41c8-4499-989b-a180adea3b67" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/a0448439-8bb0-4bb2-ad74-ca2d5917f96f" />
 
+#### Unit Dynamic Tank
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/4133c599-5117-456e-a24f-72a37f554681" />
-
-
-This app provides access to the unit-specific information. This encompasses the information present on the coordinator's unit monitors and adds additional details from the unit diagrams on the coordinator's main view screen. Within the tabs in this app, you can find more detailed status information about the multiblocks belonging to the selected unit, along with a helpful diagnostics display listing the current status and any actions to fix problems.
 
 ### Facility App
 
