@@ -38,7 +38,7 @@
    1. [Operating Procedure](Operating-Procedure)
    1. [Status Messages](Status-Messages)
    1. [Glossary](Glossary)
-2. **Computer Applications**
+2. [**Computer Applications**](Computer-Applications)
    1. [Reactor PLC](Reactor-PLC)
       1. [Front Panel](Reactor-PLC#front-panel)
       1. [Non-Networked Mode](Reactor-PLC#standalone-vs-networked-mode)
