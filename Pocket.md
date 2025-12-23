@@ -44,7 +44,7 @@ The two screenshots below show the two app pages in the main home view. The page
 
 ### Navigation
 
-There is always a back arrow in the bottom left of the screen that lets you go back to the prior page, or the home page. The green # tab will always take you back to the home page.
+There is always a back arrow in the bottom left of the screen that lets you go back to the prior page, or the home page. The green `#` tab button will always take you back to the home page.
 
 ## Connecting and Connection Status
 
