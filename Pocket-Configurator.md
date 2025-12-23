@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page's documentation and screenshots are currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Most information here is incomplete.
-
 # Pocket Configurator Tool
 
 The Pocket configurator tool can be brought up any time from the terminal by running `configure` on a Pocket computer after installing the `pocket` application. It will automatically come up on application startup if there is no valid configuration present, as shown in the first screenshot below.
