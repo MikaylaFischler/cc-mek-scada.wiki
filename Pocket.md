@@ -46,6 +46,8 @@ The two screenshots below show the two app pages in the main home view. The page
 
 There is always a back arrow in the bottom left of the screen that lets you go back to the prior page, or the home page. The green `#` tab button will always take you back to the home page.
 
+The specific "back" implementation is generally more of an "up" navigation, where it goes to the parent pages all the way back to home, rather than tracking each page you open and going back to that.
+
 ## Connecting and Connection Status
 
 A colored set of spinning squares are used on the connection loading views. You'll see the `S` at the top right indicate the Supervisor connection status and the `C` indicate the Coordinator connection status (`x` is disconnected, a bar is connected). The "signal" bar indicates RTT with the associated device, not actual connection "signal", since that isn't measurable. If things get a bit slow it'll go yellow or red just like RTT lists on the Coordinator and Supervisor.
