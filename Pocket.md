@@ -1,5 +1,5 @@
 > [!WARNING]
-> This page's documentation and screenshots are currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Most information here is inaccurate or incomplete.
+> This page's documentation and screenshots are currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Most information here is incomplete.
 
 # Pocket Computer
 
@@ -18,8 +18,16 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
    1. [Connecting and Connection Status](#connecting-and-connection-status)
 1. [Main Applications](#main-applications)
    1. [Units App](#units-app)
+   1. [Facility App](#facility-app)
+   1. [Control App](#control-app)
+   1. [Process App](#process-app)
+   1. [Waste App](#waste-app)
+   1. [Guide App](#guide-app)
+   1. [About App](#about-app)
+   1. [Radiation App](#about-app)
 1. [System Details and Testing Applications](#system-details-and-testing-applications)
-   1. [Alarm Status/Testing App](#alarm-statustesting-app)
+   1. [Alarm App](#alarm-app)
+   1. [Computers App](#computers-app)
 
 ## Home Page and Connectivity
 
@@ -27,23 +35,24 @@ The Pocket launches to an app home page like a smartphone or tablet regardless o
 
 ### App Pages
 
-The two screenshots below show the main home page with the Supervisor and Coordinator connected (green bars) and disconnected in the other (gray `x`s).
-
-The pages can be switched between by dragging the mouse left or right a bit, as though you are swiping on a smartphone home page. You may also use the scroll wheel or press one of the page dots at the bottom. The current page dot is highlighted in white vs the gray other pages.
+The two screenshots below show the two app pages in the main home view. The pages can be switched between by dragging the mouse left or right a bit, as though you are swiping on a smartphone home page. You may also use the scroll wheel or press one of the page dots at the bottom. The current page dot is highlighted in white vs the gray other pages.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2ada1b43-a9cc-4a3b-b373-fb8271487f37" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/62717a7d-149a-4e3a-bf29-23de9564b3c3" />
 
 ### Connecting and Connection Status
 
 A colored set of spinning squares are used on the connection loading views. You'll see the `S` at the top right indicate the Supervisor connection status and the `C` indicate the Coordinator connection status (`x` is disconnected, a bar is connected). The "signal" bar indicates RTT with the associated device, not actual connection "signal", since that isn't measurable. If things get a bit slow it'll go yellow or red just like RTT lists on the Coordinator and Supervisor.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/19addcbe-9db9-46ee-abb6-36f7b2a0152b" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/e56b017b-e7be-4603-8d41-6a807dec6295" />
+> [!NOTE]
+> "API" refers to the Coordinator's API, which currently only serves Pocket computers but may be expanded in the future.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/62717a7d-149a-4e3a-bf29-23de9564b3c3" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/19addcbe-9db9-46ee-abb6-36f7b2a0152b" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/e56b017b-e7be-4603-8d41-6a807dec6295" />
 
 ## Main Applications
 
-There are numerous sub-applications present within the pocket application, providing access to the functionality of the coordinator, but with much more. Some apps are dependent on being connected to the supervisor and/or coordinator while others (like the guide app) can be launched without having set anything up. This is important for the guide app, as it will provide instructions for setup.
+There are numerous sub-applications present within the Pocket application, providing access to the functionality of the Coordinator, but with much more detail. Some apps are dependent on being connected to the Supervisor and/or Coordinator while others (like the guide app) can be launched without having set anything up. This is important for the guide app, as it will provide instructions for setup.
 
 ### Units App
 
@@ -82,8 +91,6 @@ This app provides access to the unit-specific information. This encompasses the 
 
 ### Waste App
 
-### Devices App
-
 ### Guide App
 
 ### About App
@@ -93,9 +100,9 @@ This app provides access to the unit-specific information. This encompasses the 
 > [!IMPORTANT]
 > In order to use any testing application __controls__ (indicators will still update), Pocket Testing must be enabled in the Supervisor configuration in addition to Pocket Access.
 
-### Alarm Status/Testing App
+### Alarm App
 
-This tool provides the ability to simulate audio alarms. Indicators on the coordinator displays will not show these simulated alarms, and no actions will be taken as a result of them. Specific tones can be played, or specific alarms can be played. Layering alarms will still be subject to the [preemption](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#preemption) rules of alarm tones, but layering tones manually will not (careful what you wish for, be ready to press the stop button).
+This app provides the ability to simulate audio alarms. Indicators on the coordinator displays will not show these simulated alarms, and no actions will be taken as a result of them. Specific tones can be played, or specific alarms can be played. Layering alarms will still be subject to the [preemption](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alarms#preemption) rules of alarm tones, but layering tones manually will not (careful what you wish for, be ready to press the stop button).
 
 > [!IMPORTANT]
 > In order to set tones or alarms using this interface, the system must be in a safe idle state. This means all units must have their Reactor PLCs connected, their reactors have to be stopped, the RPS cannot be tripped, and all of the unit alarms must be inactive.
@@ -126,3 +133,5 @@ end
 Each of the 8 tones can manually be enabled in the "Tones" list via the `TEST 1` through `TEST 8` buttons, then stopped with the `STOP` button (or the test button can be un-pressed). "States" indicates the state of each of the 8 tones.
 
 "Alarms" allows enabling particular alarms, which is described more in the above section. They can be stopped with the `STOP !!` button.
+
+### Computers App
