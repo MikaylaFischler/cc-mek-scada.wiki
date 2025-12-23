@@ -1,6 +1,6 @@
 # Coordinator Configurator Tool
 
-The Coordinator configurator tool can be brought up any time from the terminal by running `configure` on a Coordinator after installing the `coordinator` application. It will automatically come up if there is no valid configuration present, as shown in the first screenshot below.
+The Coordinator configurator tool can be brought up any time from the terminal by running `configure` on a Coordinator after installing the `coordinator` application. It will automatically come up on application startup if there is no valid configuration present, as shown in the first screenshot below.
 
 General Tips:
 - You can paste values into number/text fields
