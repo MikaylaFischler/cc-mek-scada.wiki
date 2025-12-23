@@ -6,7 +6,7 @@
 This system contains a main view, a valve & flow view, and 1 to 4 unit view monitors. See the below linked respective pages for these 3 screen types.
 
 > [!NOTE]
-> Front panel documentation can be found in '2. Computer Applications' sections in the side bar of the wiki.
+> Front panel documentation can be found in '[2. Computer Applications](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Computer-Applications)' sections in the side bar of the wiki.
 
 ## [Main View](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Main-View-Screen)
 
