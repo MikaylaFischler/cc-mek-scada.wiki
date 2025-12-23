@@ -13,13 +13,27 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
 
 ## Table of Contents
 
+1. [Home Page and Connectivity](#home-page-and-connectivity)
+   1. [App Pages](#app-pages)
+   1. [Connecting and Connection Status](#connecting-and-connection-status)
 1. [Main Applications](#main-applications)
    1. [Units App](#units-app)
 1. [System Details and Testing Applications](#system-details-and-testing-applications)
-   1. [Alarm Status/Testing App](#units-app)
+   1. [Alarm Status/Testing App](#alarm-statustesting-app)
+
+## Home Page and Connectivity
+
+The Pocket launches to an app home page like a smartphone or tablet regardless of connections. When you start an app that requires a Coordinator and/or Supervisor connection, you will see a loading screen for that connection. Some apps do not require a connection, most importantly the Guide app that lets you read information that might help you fix connection issues.
+
+### App Pages
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2ada1b43-a9cc-4a3b-b373-fb8271487f37" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/62717a7d-149a-4e3a-bf29-23de9564b3c3" />
+
+### Connecting and Connection Status
+
+A colored set of spinning squares are used on the connection loading views. You'll see the `S` at the top right indicate the Supervisor connection status and the `C` indicate the Coordinator connection status (`x` is disconnected, a bar is connected). The "signal" bar indicates RTT with the associated device, not actual connection "signal", since that isn't measurable. If things get a bit slow it'll go yellow or red just like RTT lists on the Coordinator and Supervisor.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/19addcbe-9db9-46ee-abb6-36f7b2a0152b" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/e56b017b-e7be-4603-8d41-6a807dec6295" />
 
