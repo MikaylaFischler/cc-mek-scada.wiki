@@ -27,6 +27,10 @@ The Pocket launches to an app home page like a smartphone or tablet regardless o
 
 ### App Pages
 
+The two screenshots below show the main home page with the Supervisor and Coordinator connected (green bars) and disconnected in the other (gray `x`s).
+
+The pages can be switched between by dragging the mouse left or right a bit, as though you are swiping on a smartphone home page. You may also use the scroll wheel or press one of the page dots at the bottom. The current page dot is highlighted in white vs the gray other pages.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2ada1b43-a9cc-4a3b-b373-fb8271487f37" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/62717a7d-149a-4e3a-bf29-23de9564b3c3" />
 
