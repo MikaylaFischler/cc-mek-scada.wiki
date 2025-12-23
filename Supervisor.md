@@ -109,7 +109,16 @@ This lists all currently connected Pocket computers, utilizing a scroll box to g
 
 This tab is used to list device issues with the SCADA system. This includes missing and misconfigured devices. Possibly key phrases are listed below:
 
-TODO
+- 'missing': an expected device is not connected (such as configuring a sodium cooled reactor but not connecting any boilers, or an RTU Gateway being turned off)
+  - _Generally fix this by making sure you configured the device and assigned it to the right place._
+- 'index out of range': a has an index that exceeds the number of devices configured/expected (such as turbine #3 in a two turbine unit, or a second induction matrix)
+  - Generally fix this by making sure your Supervisor's tank, unit, boiler, and turbine settings match what you have, and that the RTU Gateways are configured appropriately.
+- 'duplicate index': a device has the same index as another, such as reactor unit 2 having two boiler #1s instead of a boiler #1 and boiler #2
+  - Generally fix this by making sure you only have one of the conflicting type of devices per-unit or per-facility, across all your RTU Gateways.
+- 'too many of this type': too many of one device type is connected, such as two induction matrices or four turbines in one unit
+  - Generally fix this by making sure you only have one any unique facility devices or no more than the maximum of cooling related devices, across all your RTU Gateways.
+
+After this key phrase, you will see a descriptor for what is connected, such as "the facility's induction matrix", "the facility's #2 dynamic tank", or "unit 1's #3 turbine". This should help identify which RTU Gateway the issue might be on. You can check the Supervisor's `log.txt` file for more details.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/f9b0f6e6-2996-4c37-b721-99abe66fc091" />
 
