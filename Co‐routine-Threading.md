@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page's documentation is currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Some information may be inaccurate.
-
 # Application Pseudo-Threading
 
 All applications except for the Supervisor utilize co-routines to act as a multi-threading system. There is one "main" co-routine on each of those devices that is responsible for handling the OS event queue, and then auxiliary co-routines for handling various tasks.
@@ -27,6 +24,10 @@ For the second group, the co-routine threading allows long-running graphics rend
 
 Note that terminate events (triggered by `ctrl` + `T` or the terminate button) are sometimes caught while doing peripheral related commands, due to receiving a terminate before the command has completed with `task_complete`. The [PPM](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM) records this with a flag as it catches that error, then the main thread checks if the PPM detected that they system should terminate.
 
+<!--
+
+note: keeping this up-to-date isn't a priority, the code should be self-documenting
+
 ## Application Implementations
 
 ### Reactor PLC
@@ -48,3 +49,5 @@ The PLC main thread is responsible for timer events, modem messages, peripheral 
 ### Coordinator
 
 ### Pocket
+
+-->
