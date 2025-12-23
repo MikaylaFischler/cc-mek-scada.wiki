@@ -24,11 +24,13 @@ For the second group, the co-routine threading allows long-running graphics rend
 
 Note that terminate events (triggered by `ctrl` + `T` or the terminate button) are sometimes caught while doing peripheral related commands, due to receiving a terminate before the command has completed with `task_complete`. The [PPM](https://github.com/MikaylaFischler/cc-mek-scada/wiki/PPM) records this with a flag as it catches that error, then the main thread checks if the PPM detected that they system should terminate.
 
+## Application Implementations
+
+Review the `threads.lua` files in any of the four applications using threading for how that particular devices uses it. Shared memory is always defined in `startup.lua` near the start of the main function entry point.
+
 <!--
 
 note: keeping this up-to-date isn't a priority, the code should be self-documenting
-
-## Application Implementations
 
 ### Reactor PLC
 
