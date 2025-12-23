@@ -13,9 +13,10 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
 
 ## Table of Contents
 
-1. [Home Page and Connectivity](#home-page-and-connectivity)
-   1. [App Pages](#app-pages)
-   1. [Connecting and Connection Status](#connecting-and-connection-status)
+1. [Home Page and Navigation](#home-page-and-navigation)
+   1. [Home Page](#home-pages)
+   1. [Navigation](#navigation)
+1. [Connecting and Connection Status](#connecting-and-connection-status)
 1. [Main Applications](#main-applications)
    1. [Units App](#units-app)
    1. [Facility App](#facility-app)
@@ -30,18 +31,22 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
       1. [Alarm Testing](#alarm-testing)
    1. [Computers App](#computers-app)
 
-## Home Page and Connectivity
+## Home Page and Navigation
 
 The Pocket launches to an app home page like a smartphone or tablet regardless of connections. When you start an app that requires a Coordinator and/or Supervisor connection, you will see a loading screen for that connection. Some apps do not require a connection, most importantly the Guide app that lets you read information that might help you fix connection issues.
 
-### App Pages
+### Home Page
 
 The two screenshots below show the two app pages in the main home view. The pages can be switched between by dragging the mouse left or right a bit, as though you are swiping on a smartphone home page. You may also use the scroll wheel or press one of the page dots at the bottom. The current page dot is highlighted in white vs the gray other pages.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2ada1b43-a9cc-4a3b-b373-fb8271487f37" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/7fb094a9-6043-46bc-8e92-df322b756312" />
 
-### Connecting and Connection Status
+### Navigation
+
+There is always a back arrow in the bottom left of the screen that lets you go back to the prior page, or the home page. The green # tab will always take you back to the home page.
+
+## Connecting and Connection Status
 
 A colored set of spinning squares are used on the connection loading views. You'll see the `S` at the top right indicate the Supervisor connection status and the `C` indicate the Coordinator connection status (`x` is disconnected, a bar is connected). The "signal" bar indicates RTT with the associated device, not actual connection "signal", since that isn't measurable. If things get a bit slow it'll go yellow or red just like RTT lists on the Coordinator and Supervisor.
 
