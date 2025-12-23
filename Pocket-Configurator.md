@@ -12,17 +12,41 @@ General Tips:
 - When configuring the system, fields will be pre-filled with any valid existing configuration data
 - You will be shown a summary of settings before any are saved
 
+
 ## Table of Contents
 
-## Work In Progress
+1. [Main Menu](#main-menu)
+1. [Change Log](#change-log)
+1. [View Configuration](#view-configuration)
+1. [Configure System](#configure-system)
+   1. [Network Configuration](#network-configuration)
+   1. [Facility Configuration](#facility-configuration)
+   1. [Coordinator UI Configuration](#Coordinator-ui-configuration)
+   1. [Logging Configuration](#logging-configuration)
+   1. [Apply the Configuration](#apply-the-configuration)
 
-<img width="478" height="549" alt="image" src="https://github.com/user-attachments/assets/1c4bd3d9-f3ff-43fd-9a42-ff6d4b97c182" />
+## Main Menu
 
-<img width="477" height="549" alt="image" src="https://github.com/user-attachments/assets/f9cbd42e-0ca9-4d06-9bfb-9b1143baff99" />
+Below are two examples of the main menu. If the configurator is started by the Pocket app itself due to a lack of a valid configuration, the red warning text in the first example will be present. If any previous configuration is present, the view option will be enabled.
 
-<img width="478" height="548" alt="image" src="https://github.com/user-attachments/assets/387e5314-2ddc-4d68-85ce-67064055704d" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/1c4bd3d9-f3ff-43fd-9a42-ff6d4b97c182" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/f9cbd42e-0ca9-4d06-9bfb-9b1143baff99" />
 
-<img width="478" height="551" alt="image" src="https://github.com/user-attachments/assets/16539cdb-b630-4088-a5f6-42b05693f5fa" />
+## Change Log
+
+There is an embedded configuration file change log that will show what fields have been changed, added, or removed. This will help you figure out why a previously valid configuration may no longer be valid.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/16539cdb-b630-4088-a5f6-42b05693f5fa" />
+
+## View Configuration
+
+This option shows the currently active configuration of the device. Facility authentication keys will be censored via asterisks, but can be shown via the unhide button.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/387e5314-2ddc-4d68-85ce-67064055704d" />
+
+## Configure System
+
+## Images
 
 <img width="479" height="550" alt="image" src="https://github.com/user-attachments/assets/62692f0e-635c-42d9-b8ac-b87d1131cde3" />
 
