@@ -19,9 +19,9 @@ General Tips:
 1. [Change Log](#change-log)
 1. [View Configuration](#view-configuration)
 1. [Configure System](#configure-system)
+   1. [Pocket UI Configuration](#pocket-ui-configuration)
    1. [Network Configuration](#network-configuration)
    1. [Facility Configuration](#facility-configuration)
-   1. [Coordinator UI Configuration](#Coordinator-ui-configuration)
    1. [Logging Configuration](#logging-configuration)
    1. [Apply the Configuration](#apply-the-configuration)
 
@@ -46,11 +46,16 @@ This option shows the currently active configuration of the device. Facility aut
 
 ## Configure System
 
+This option will walk you through configuring the Pocket computer. Fields will be pre-filled with existing configuration data if present, otherwise the defaults will be shown.
+
+### Pocket UI Configuration
+
+On these pages, you can choose between various UI format preferences. You can customize the clock format used on the main and flow monitors, the temperature and energy scales, and the color of plutonium and polonium pellet representations. The pellet colors changed after Mekanism 10.4+, so the waste coloring can be selected to match that.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/5c137957-20ea-4090-98d0-940a38041bd7" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/8374821e-4eed-4545-aa97-ab464fa108a9" />
+
 ## Images
-
-<img width="479" height="550" alt="image" src="https://github.com/user-attachments/assets/62692f0e-635c-42d9-b8ac-b87d1131cde3" />
-
-<img width="479" height="550" alt="image" src="https://github.com/user-attachments/assets/8374821e-4eed-4545-aa97-ab464fa108a9" />
 
 <img width="480" height="551" alt="image" src="https://github.com/user-attachments/assets/6d6ef640-0b65-4d48-85bd-7197352a7a18" />
 
