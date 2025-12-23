@@ -104,7 +104,7 @@ The Reactor PLC has an independent control option for a redstone output to toggl
 If you need non-standard inverted redstone behavior, this can be selected in the configurator 'Advanced' options button when configuring emergency coolant.
 
 > [!IMPORTANT]
-> This feature is only enabled if enabled via the Reactor PLC configurator app and the EMER COOLANT LED is shown.
+> This feature is only enabled if enabled via the Reactor PLC configurator app and the EMER COOLANT indicator is shown.
 
 Functionality is:
 - Redstone active = valve closed
