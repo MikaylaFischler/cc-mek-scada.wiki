@@ -18,6 +18,7 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
    1. [Navigation](#navigation)
 1. [Connecting and Connection Status](#connecting-and-connection-status)
 1. [Main Applications](#main-applications)
+   1. [Status Indicators](#status-indicators)
    1. [Units App](#units-app)
    1. [Facility App](#facility-app)
    1. [Control App](#control-app)
@@ -65,6 +66,22 @@ There are numerous sub-applications present within the Pocket application, provi
 
 > [!NOTE]
 > All apps only stream data while actively in view, and some only stream a subset of data when certain pages are visible. This reduces network traffic to the Supervisor and/or Coordinator. You may have to wait a moment before data refreshes upon re-opening an app.
+
+### Status Indicators
+
+The Pocket uses color coded symbol indicators rather than the colored lights the Coordinator uses. The symbols offer clarity on if something is good/okay/bad/etc regardless of color. Context based on your knowledge of how things work on the Coordinator and what the check itself is (so, what the expected good state is) should allow most if not all to be self explanatory. Below is a general list of the symbols, but some uses may be different than others.
+
+#### Reactor Status Indicators
+
+#### Check Status Indicators
+
+| Indicator | Meaning |
+| --- | --- |
+| <img width="56" height="27" alt="image" src="https://github.com/user-attachments/assets/b99f3ecc-424a-44a7-8d0b-d221d00065e2" /> | A `-` generally means a check failed or something is disabled. Red means this is an urgent warning or an abnormally disabled state. |
+| <img width="53" height="27" alt="image" src="https://github.com/user-attachments/assets/29005540-f34b-4ed3-94eb-672da7699f6c" />| A yellow `-` is a lower urgency failed check or fault. |
+| <img width="54" height="26" alt="image" src="https://github.com/user-attachments/assets/156c2acc-5afc-4ccf-81b5-3720ba951fdd" /> | A yellow triangle is a hazard/caution symbol indicating an abnormal/warning condition. |
+| <img width="53" height="26" alt="image" src="https://github.com/user-attachments/assets/176511cd-eaed-403a-965b-7292a11d6005" /> | A green `+` generally indicates something is actively operating. |
+| <img width="54" height="28" alt="image" src="https://github.com/user-attachments/assets/02c8a27b-707e-4109-a776-1ffbce488253" />| A gray `+` indicates a passed check. |
 
 ### Units App
 
