@@ -198,6 +198,10 @@ end
 
 #### Alarm Testing
 
+<img width="479" height="551" alt="image" src="https://github.com/user-attachments/assets/e8c5ed95-8864-48aa-b857-a07909e62693" />
+<img width="480" height="552" alt="image" src="https://github.com/user-attachments/assets/da629080-df9b-4f27-a627-a7feeeaccb7d" />
+<img width="481" height="550" alt="image" src="https://github.com/user-attachments/assets/919d1a30-6dff-4e32-bb75-444aeb704a1f" />
+
 <img width="300" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fc3819e2-6a10-4244-889f-cff432f52b49">
 
 Each of the 8 tones can manually be enabled in the "Tones" list via the `TEST 1` through `TEST 8` buttons, then stopped with the `STOP` button (or the test button can be un-pressed). "States" indicates the state of each of the 8 tones.
@@ -205,3 +209,10 @@ Each of the 8 tones can manually be enabled in the "Tones" list via the `TEST 1`
 "Alarms" allows enabling particular alarms, which is described more in the above section. They can be stopped with the `STOP !!` button.
 
 ### Computers App
+
+<img width="481" height="552" alt="image" src="https://github.com/user-attachments/assets/e59782e9-3a70-4797-bfae-7a587abe5306" />
+<img width="479" height="552" alt="image" src="https://github.com/user-attachments/assets/45c13e9d-08e5-4db3-8e21-c9bf4e3c4e15" />
+
+<img width="480" height="552" alt="image" src="https://github.com/user-attachments/assets/a3f4e62d-006f-4435-8c6f-7b4ba4c7c501" />
+<img width="481" height="553" alt="image" src="https://github.com/user-attachments/assets/af6525a2-eb23-4af9-91a5-14a4be2888ce" />
+
