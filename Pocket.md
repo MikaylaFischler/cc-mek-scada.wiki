@@ -182,8 +182,9 @@ TODO: missing MORE SPS info tab
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9b3f3968-ed91-4fbd-8088-708caac94ce6" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/68082ffb-4302-4bf6-9192-c4d811447c97" />
 
-
 ### Waste App
+
+This app allows controlling and monitoring waste productions. 
 
 TODO: missing OPT tab screenshot
 
@@ -196,10 +197,16 @@ TODO: missing OPT tab screenshot
 
 ### Guide App
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/eb5efddc-2a27-4691-b73d-84dae562fda5" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/11b35a85-0bcf-427f-a11d-a42e41029cd4" />
+This app is effectively a portable in-game copy of the Wiki, though some sections contain more information or less information from the Wiki, so they work best together. The app takes a while to load due to how it renders all the sections and subsections, so you'll see information about which sections and subsections are being loaded as it goes. You'll only need to load this once per Pocket computer boot, not each time you open the app.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/3e6bb81c-aa04-4239-9790-7fbe1293aee3" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/eb5efddc-2a27-4691-b73d-84dae562fda5" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/11b35a85-0bcf-427f-a11d-a42e41029cd4" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/3e6bb81c-aa04-4239-9790-7fbe1293aee3" />
+
+Within the Guide app, you can navigate through the sections and subsections or you can search for key words. You'll be able to find documentation for nearly everything, but if something is missing let me know!
+
+Guide sections include text, headers, lists, indicator colored lists, and more to help make it more readable.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/dfe9bb3c-6518-4686-aaee-bcc8ae415f70" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/b963b24c-3b63-45a3-b793-7f4d601b8680" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9acd0be4-628b-40a1-b9c8-c6d01d0e9ab6" />
