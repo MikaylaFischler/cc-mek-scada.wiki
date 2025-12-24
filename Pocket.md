@@ -213,9 +213,14 @@ TODO: missing OPT tab screenshot
 
 ### Radiation App
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/f1fa562e-6073-4f4f-b6cc-99cbf9689de6" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/d3c4f37b-0cea-4832-8924-d30718cfb97e" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/c76f0397-c6a3-481c-ae4c-99bc5aabb950" />
+This app lists radiation readings for the facility and units as collected by environment detectors. The main page gives overviews of the max readings, then the facility and unit pages list all the connected environment detectors.
+
+> [!NOTE]
+> You can have multiple detectors per facility/unit assignment as long as they have unique IDs. The maximum reading is always used for safety checks, but with this application you can look at all the different readings by ID.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/f1fa562e-6073-4f4f-b6cc-99cbf9689de6" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/d3c4f37b-0cea-4832-8924-d30718cfb97e" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/c76f0397-c6a3-481c-ae4c-99bc5aabb950" />
 
 ## System Details and Testing Applications
 
