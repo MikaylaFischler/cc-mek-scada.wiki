@@ -250,15 +250,17 @@ end
 
 #### Alarm Testing
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/e8c5ed95-8864-48aa-b857-a07909e62693" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/da629080-df9b-4f27-a627-a7feeeaccb7d" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/919d1a30-6dff-4e32-bb75-444aeb704a1f" />
+Two pages and an information page are provided within this app. The `!!` page provides control by alarm and the music note page provides control by tone.
 
-<img width="300" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fc3819e2-6a10-4244-889f-cff432f52b49">
+Each of the 8 tones can manually be enabled in the "Tones" list via the `TEST 1` through `TEST 8` buttons, then stopped with the `STOP` button (or the test button can be un-pressed).
 
-Each of the 8 tones can manually be enabled in the "Tones" list via the `TEST 1` through `TEST 8` buttons, then stopped with the `STOP` button (or the test button can be un-pressed). "States" indicates the state of each of the 8 tones.
+"States" indicates the state of each of the 8 tones.
 
-"Alarms" allows enabling particular alarms, which is described more in the above section. They can be stopped with the `STOP !!` button.
+"Alarms" allows enabling particular alarms, which was described more in the prior section. They can be stopped with the `STOP !!` button.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/e8c5ed95-8864-48aa-b857-a07909e62693" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/da629080-df9b-4f27-a627-a7feeeaccb7d" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/919d1a30-6dff-4e32-bb75-444aeb704a1f" />
 
 ### Computers App
 
