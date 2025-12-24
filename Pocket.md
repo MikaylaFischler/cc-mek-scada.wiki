@@ -91,7 +91,11 @@ This encompasses the information present on the Coordinator's unit monitors and 
 
 #### Overviews
 
+This view is the initial view and can be brought up by pressing the `U-#` button on the sidebar, where # is the current unit ID.
+
 The unit overviews can be navigated between with yellow arrows if you have multiple units. These overviews show the current status of the reactor and its associated systems.
+
+See [Reactor Status Indicators](#reactor-status-indicators) for details on the Control State symbols.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/bfac6d43-da27-4a68-8ecf-ac1b2a0c591c" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/311375ac-7973-4d22-84fb-c7a31e4ce083" />
