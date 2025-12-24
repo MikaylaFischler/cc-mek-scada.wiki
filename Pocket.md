@@ -105,6 +105,8 @@ See [Reactor Status Indicators](#reactor-status-indicators) for details on the C
 
 The status info display gives status information and more detailed info on problems when they occur. If you see a `?` next to an entry, you can click that to open the Guide app and show help information for that line item.
 
+Green text is nominal operating state/idle operation, white is details, yellow is warnings, red is urgent warnings, and blue is recommended actions you should take. Some users may notice this is reminiscent of an [ECAM](https://en.wikipedia.org/wiki/Electronic_centralised_aircraft_monitor).
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/7c972b3a-efa6-4af5-9f93-352a5769c4a8" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/f787133f-1db4-454a-ae26-d5c14774fcc0" />
 
