@@ -134,11 +134,15 @@ Green text is nominal operating state/idle operation, white is details, yellow i
 
 #### Reactor Protection System
 
-This page is the Pocket view of the [Reactor Protection System annunicator panel](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rps-panel) on the Coordinator's unit displays, showing the current status of the unit's RPS.
+This page is the Pocket view of the [Reactor Protection System annunicator panel](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rps-panel) on the Coordinator's unit displays, showing the current status of the unit's RPS. You can review that linked section for more information on the meanings of these indicators.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/5a7d1e72-5f42-4d1e-b73e-8782940071c8" />
 
 #### Reactor Details
+
+This page provides details on the reactor as shown on the Coordinator's [main display](Main-View-Screen#unit-overview) and [unit display](Unit-View-Screens#details-and-control-panel). You can review those linked sections for more information.
+
+For further reactor details, you can click `MORE` at the bottom.
 
 TODO: missing reactor MORE screenshot
 
@@ -147,7 +151,7 @@ TODO: missing reactor MORE screenshot
 
 #### Reactor Coolant System
 
-This provides the reactor coolant system annunicator information as shown on the Coordinator unit display's [RCS annunciator panel](Annunciator-Panels#rcs-panel). You can review that linked section for more information on the meanings of these values.
+This provides the reactor coolant system annunicator information as shown on the Coordinator unit display's [RCS annunciator panel](Annunciator-Panels#rcs-panel). You can review that linked section for more information on the meanings of these indicators.
 
 For emergency coolant available, a circle with a white background is used to indicate that an emergency coolant valve is connected to this unit, similar to the white light on the unit's RCS panel on the Coordinator. If a `-` is shown here instead, no valve is connected.
 
