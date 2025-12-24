@@ -97,9 +97,9 @@ The unit overviews can be navigated between with yellow arrows if you have multi
 
 See [Reactor Status Indicators](#reactor-status-indicators) for details on the Control State symbols.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/bfac6d43-da27-4a68-8ecf-ac1b2a0c591c" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/311375ac-7973-4d22-84fb-c7a31e4ce083" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/8bc97a6c-a812-4d21-b750-eaa520d5ccab" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/bfac6d43-da27-4a68-8ecf-ac1b2a0c591c" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/311375ac-7973-4d22-84fb-c7a31e4ce083" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/8bc97a6c-a812-4d21-b750-eaa520d5ccab" />
 
 #### Status Info Display
 
@@ -111,6 +111,10 @@ Green text is nominal operating state/idle operation, white is details, yellow i
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/f787133f-1db4-454a-ae26-d5c14774fcc0" />
 
 #### Reactor Protection System
+
+This page is the Pocket view of the [Reactor Protection System annunicator panel](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rps-panel) on the Coordinator's unit displays, showing the current status of the unit's RPS.
+
+As described in [Check Status Indicators](#check-status-indicators), `+` is a passed check (no trip, all OK) and a `-` is a failed check. See that section for more details on symbology.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/5a7d1e72-5f42-4d1e-b73e-8782940071c8" />
 
