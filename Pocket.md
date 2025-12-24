@@ -162,22 +162,41 @@ TODO: missing reactor MORE screenshot
 
 #### Unit Dynamic Tank
 
+The dynamic tank connected to the reactor can be viewed on the `DYN` page. You should be familiar with the [dynamic tank status displays](Main-View-Screen#facility-and-process-control) to understand this page.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/4133c599-5117-456e-a24f-72a37f554681" />
 
 ### Facility App
 
-TODO: missing MORE SPS info tab
+This app provides views of facility assigned devices including the induction matrix, SPS, and dynamic tanks.
+
+You should be familiar with the [facility annunciator](Main-View-Screen#facility-and-process-control), the [induction matrix view](Main-View-Screen#facility-and-process-control), and the [SPS status display](Valve-and-Flow-Screen#supercritical-phase-shifter) to understand these pages.
+
+Review the earlier section on [unit overviews](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Pocket#overviews) for details on the Control State symbols.
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/c86e176f-e35f-447c-a1b8-58ab7a8da769" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/85a2a3dd-69f0-46a1-b837-ca1e76ef8f3f" />
+
+Induction matrix details are found on the `MTX` tab, with more info available with the `MORE` button at the bottom of that page.
+
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/51a7fbaf-d9a5-4219-b103-9e24d8196451" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/a69f07b1-c544-45fd-bee0-020b55816fdc" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/8eff6b42-6d6d-4113-a49f-8a6debcc3581" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/e981b864-be8f-4fbd-a10e-bed7fd8c203d" />
+
+SPS details are found on the `SPS` tab, with more info available with the `MORE` button at the bottom of that page.
+
+TODO: missing MORE SPS info tab
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/8eff6b42-6d6d-4113-a49f-8a6debcc3581" />
+
+And lastly is the dynamic tank overview, which just shows the connection status of all the configured tanks. Open the unit app's [dynamic tank details](#unit-dynamic-tank) to see more information on a given tank.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/e981b864-be8f-4fbd-a10e-bed7fd8c203d" />
 
 ### Control App
 
 This app provides the basic manual controls offered by the units, plus the facility SCRAM and ACK buttons on the Coordinator's main display. You can review those linked subsections of the Coordinator's [main display](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Main-View-Screen#facility-and-process-control) and [unit display](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Unit-View-Screens#details-and-control-panel) for more information.
+
+Review the earlier section on [unit overviews](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Pocket#overviews) for details on the Control State symbols.
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/d2c792fb-2c71-433f-80a8-da51479ebf4d" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/05e86542-0b42-4ffa-9d8d-0c2a0ab1ef76" />
