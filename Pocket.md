@@ -262,8 +262,9 @@ Each of the 8 tones can manually be enabled in the "Tones" list via the `TEST 1`
 
 ### Computers App
 
+This app polls for data from the Supervisor for the computers connected to the SCADA network. The RTTs shown are recorded by the Supervisor, not the Pocket computer. The main page has the Supervisor and Coordinator connection status, the PLC page has the connected Reactor PLC computers, the RTU page has the connected RTU Gateway computers, and the PKT page has the connected Pocket computers.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/e59782e9-3a70-4797-bfae-7a587abe5306" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/45c13e9d-08e5-4db3-8e21-c9bf4e3c4e15" />
-
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/a3f4e62d-006f-4435-8c6f-7b4ba4c7c501" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/af6525a2-eb23-4af9-91a5-14a4be2888ce" />
