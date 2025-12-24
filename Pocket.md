@@ -46,6 +46,8 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
 
 The Pocket launches to an app home page like a smartphone or tablet regardless of connections. When you start an app that requires a Coordinator and/or Supervisor connection, you will see a loading screen for that connection. Some apps do not require a connection, most importantly the Guide app that lets you read information that might help you fix connection issues.
 
+Within some apps, you'll find back/forward navigation arrows at the top of the screen that either let you navigate back to the prior page or switch between multiple options, like multiple reactors in the unit app.
+
 ### Home Page
 
 The two screenshots below show the two app pages in the main home view. The pages can be switched between by dragging the mouse left or right a bit, as though you are swiping on a smartphone home page. You may also use the scroll wheel or press one of the page dots at the bottom. The current page dot is highlighted in white vs the gray other pages.
@@ -205,10 +207,15 @@ TODO: missing OPT tab screenshot
 
 ### About App
 
+This app provides information about the Pocket computer and network environment.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/3e2c24a8-798c-4e01-8f31-3a5dc20f3597" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/ba99b82f-1300-4949-b813-5861f50c929f" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/1ae8583d-fb98-48ce-b5c9-adea7fc76df8" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/c2dd0ff0-0e93-484d-be7f-16cbf582c5a4" />
+
+From the main page, you can open network details, firmware version details, and host environment details.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/ba99b82f-1300-4949-b813-5861f50c929f" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/1ae8583d-fb98-48ce-b5c9-adea7fc76df8" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/c2dd0ff0-0e93-484d-be7f-16cbf582c5a4" />
 
 
 ### Radiation App
@@ -216,7 +223,7 @@ TODO: missing OPT tab screenshot
 This app lists radiation readings for the facility and units as collected by environment detectors. The main page gives overviews of the max readings, then the facility and unit pages list all the connected environment detectors.
 
 > [!NOTE]
-> You can have multiple detectors per facility/unit assignment as long as they have unique IDs. The maximum reading is always used for safety checks, but with this application you can look at all the different readings by ID.
+> You can have multiple detectors per facility/unit assignment as long as they have unique IDs per facility/unit assignment. The maximum reading is always used for safety checks, but with this application you can look at all the different readings by ID.
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/f1fa562e-6073-4f4f-b6cc-99cbf9689de6" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/d3c4f37b-0cea-4832-8924-d30718cfb97e" />
