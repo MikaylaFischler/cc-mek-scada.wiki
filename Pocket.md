@@ -217,6 +217,7 @@ Guide sections include text, headers, lists, indicator colored lists, and more t
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/dfe9bb3c-6518-4686-aaee-bcc8ae415f70" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/b963b24c-3b63-45a3-b793-7f4d601b8680" />
+<br/>
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/9acd0be4-628b-40a1-b9c8-c6d01d0e9ab6" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/0bff0bb2-2762-4b6c-ae70-58886cb83574" />
 
@@ -231,7 +232,6 @@ From the main page, you can open network details, firmware version details, and 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/ba99b82f-1300-4949-b813-5861f50c929f" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/1ae8583d-fb98-48ce-b5c9-adea7fc76df8" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/c2dd0ff0-0e93-484d-be7f-16cbf582c5a4" />
-
 
 ### Radiation App
 
@@ -295,5 +295,6 @@ This app polls for data from the Supervisor for the computers connected to the S
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/e59782e9-3a70-4797-bfae-7a587abe5306" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/45c13e9d-08e5-4db3-8e21-c9bf4e3c4e15" />
+<br/>
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/a3f4e62d-006f-4435-8c6f-7b4ba4c7c501" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/af6525a2-eb23-4af9-91a5-14a4be2888ce" />
