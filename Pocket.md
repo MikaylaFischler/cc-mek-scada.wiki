@@ -36,7 +36,7 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
    1. [Waste App](#waste-app)
    1. [Guide App](#guide-app)
    1. [About App](#about-app)
-   1. [Radiation App](#about-app)
+   1. [Radiation App](#radiation-app)
 1. [System Details and Testing Applications](#system-details-and-testing-applications)
    1. [Alarm App](#alarm-app)
       1. [Alarm Testing](#alarm-testing)
@@ -130,6 +130,8 @@ As described in [Check Status Indicators](#check-status-indicators), `+` is a pa
 
 #### Reactor Details
 
+TODO: missing reactor MORE screenshot
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/3bc1472a-748b-4e2e-9db2-f52d21d036ac" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/24f19098-ee19-4061-9b22-a390b16e7058" />
 
@@ -155,15 +157,65 @@ As described in [Check Status Indicators](#check-status-indicators), `+` is a pa
 
 ### Facility App
 
+TODO: missing MORE SPS info tab
+
+<img width="480" height="549" alt="image" src="https://github.com/user-attachments/assets/c86e176f-e35f-447c-a1b8-58ab7a8da769" />
+<img width="482" height="553" alt="image" src="https://github.com/user-attachments/assets/85a2a3dd-69f0-46a1-b837-ca1e76ef8f3f" />
+<img width="480" height="552" alt="image" src="https://github.com/user-attachments/assets/51a7fbaf-d9a5-4219-b103-9e24d8196451" />
+<img width="479" height="551" alt="image" src="https://github.com/user-attachments/assets/a69f07b1-c544-45fd-bee0-020b55816fdc" />
+<img width="482" height="552" alt="image" src="https://github.com/user-attachments/assets/8eff6b42-6d6d-4113-a49f-8a6debcc3581" />
+<img width="481" height="552" alt="image" src="https://github.com/user-attachments/assets/e981b864-be8f-4fbd-a10e-bed7fd8c203d" />
+
 ### Control App
+
+<img width="480" height="553" alt="image" src="https://github.com/user-attachments/assets/d2c792fb-2c71-433f-80a8-da51479ebf4d" />
+<img width="481" height="553" alt="image" src="https://github.com/user-attachments/assets/05e86542-0b42-4ffa-9d8d-0c2a0ab1ef76" />
 
 ### Process App
 
+<img width="477" height="551" alt="image" src="https://github.com/user-attachments/assets/06958d43-9d93-4fbc-927e-a9ea7405285b" />
+<img width="479" height="551" alt="image" src="https://github.com/user-attachments/assets/5cc4df9a-bb5f-47e8-8201-c82dc5e599b1" />
+<img width="481" height="552" alt="image" src="https://github.com/user-attachments/assets/3aeb44b4-7f98-4f46-965b-7c7dcee02028" />
+<img width="480" height="550" alt="image" src="https://github.com/user-attachments/assets/074001e4-ea42-4f9c-9dc4-745b089e3bf0" />
+<img width="481" height="551" alt="image" src="https://github.com/user-attachments/assets/9b3f3968-ed91-4fbd-8088-708caac94ce6" />
+<img width="482" height="554" alt="image" src="https://github.com/user-attachments/assets/68082ffb-4302-4bf6-9192-c4d811447c97" />
+
+
 ### Waste App
+
+TODO: missing OPT tab screenshot
+
+<img width="480" height="550" alt="image" src="https://github.com/user-attachments/assets/598d09c7-fea3-471a-b47f-cc5947690ff1" />
+<img width="479" height="551" alt="image" src="https://github.com/user-attachments/assets/87603ddb-4356-4d97-952e-0671f0f70274" />
+<img width="481" height="552" alt="image" src="https://github.com/user-attachments/assets/4e720fb4-b67b-44a6-a100-ea7ceca8684d" />
+<img width="482" height="554" alt="image" src="https://github.com/user-attachments/assets/82ea4f44-c53b-4501-aa80-ee95b9d8a0d6" />
+<img width="481" height="550" alt="image" src="https://github.com/user-attachments/assets/93e44eb5-94d3-4b28-b52d-a694dccaf3a6" />
+
 
 ### Guide App
 
+<img width="478" height="551" alt="image" src="https://github.com/user-attachments/assets/eb5efddc-2a27-4691-b73d-84dae562fda5" />
+<img width="480" height="551" alt="image" src="https://github.com/user-attachments/assets/11b35a85-0bcf-427f-a11d-a42e41029cd4" />
+
+<img width="478" height="551" alt="image" src="https://github.com/user-attachments/assets/3e6bb81c-aa04-4239-9790-7fbe1293aee3" />
+<img width="481" height="552" alt="image" src="https://github.com/user-attachments/assets/dfe9bb3c-6518-4686-aaee-bcc8ae415f70" />
+<img width="480" height="553" alt="image" src="https://github.com/user-attachments/assets/b963b24c-3b63-45a3-b793-7f4d601b8680" />
+<img width="480" height="552" alt="image" src="https://github.com/user-attachments/assets/9acd0be4-628b-40a1-b9c8-c6d01d0e9ab6" />
+<img width="480" height="551" alt="image" src="https://github.com/user-attachments/assets/0bff0bb2-2762-4b6c-ae70-58886cb83574" />
+
 ### About App
+
+<img width="482" height="553" alt="image" src="https://github.com/user-attachments/assets/3e2c24a8-798c-4e01-8f31-3a5dc20f3597" />
+<img width="482" height="552" alt="image" src="https://github.com/user-attachments/assets/ba99b82f-1300-4949-b813-5861f50c929f" />
+<img width="481" height="553" alt="image" src="https://github.com/user-attachments/assets/1ae8583d-fb98-48ce-b5c9-adea7fc76df8" />
+<img width="481" height="553" alt="image" src="https://github.com/user-attachments/assets/c2dd0ff0-0e93-484d-be7f-16cbf582c5a4" />
+
+
+### Radiation App
+
+<img width="481" height="553" alt="image" src="https://github.com/user-attachments/assets/f1fa562e-6073-4f4f-b6cc-99cbf9689de6" />
+<img width="482" height="552" alt="image" src="https://github.com/user-attachments/assets/d3c4f37b-0cea-4832-8924-d30718cfb97e" />
+<img width="481" height="551" alt="image" src="https://github.com/user-attachments/assets/c76f0397-c6a3-481c-ae4c-99bc5aabb950" />
 
 ## System Details and Testing Applications
 
