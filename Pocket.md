@@ -88,7 +88,11 @@ The Pocket uses color coded symbol indicators rather than the colored lights the
 
 #### Reactor Status Indicators
 
+TODO: need screenshots
+
 #### Check Status Indicators
+
+TODO: need more screenshots
 
 | Indicator | Meaning |
 | --- | --- |
@@ -164,24 +168,32 @@ TODO: missing reactor MORE screenshot
 
 TODO: missing MORE SPS info tab
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/c86e176f-e35f-447c-a1b8-58ab7a8da769" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/85a2a3dd-69f0-46a1-b837-ca1e76ef8f3f" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/51a7fbaf-d9a5-4219-b103-9e24d8196451" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/a69f07b1-c544-45fd-bee0-020b55816fdc" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/c86e176f-e35f-447c-a1b8-58ab7a8da769" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/85a2a3dd-69f0-46a1-b837-ca1e76ef8f3f" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/51a7fbaf-d9a5-4219-b103-9e24d8196451" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/a69f07b1-c544-45fd-bee0-020b55816fdc" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/8eff6b42-6d6d-4113-a49f-8a6debcc3581" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/e981b864-be8f-4fbd-a10e-bed7fd8c203d" />
 
 ### Control App
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/d2c792fb-2c71-433f-80a8-da51479ebf4d" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/05e86542-0b42-4ffa-9d8d-0c2a0ab1ef76" />
+This app provides the basic manual controls offered by the units, plus the facility SCRAM and ACK buttons on the Coordinator's main display. You can review those linked subsections of the Coordinator's [main display](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Main-View-Screen#facility-and-process-control) and [unit display](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Unit-View-Screens#details-and-control-panel) for more information.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/d2c792fb-2c71-433f-80a8-da51479ebf4d" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/05e86542-0b42-4ffa-9d8d-0c2a0ab1ef76" />
 
 ### Process App
 
+This app provides management for automatic control of the system. Throughout its pages, it provides the functionality found in the [Coordinator's process control UI](Main-View-Screen#facility-and-process-control), which you should refer to for details. Options and controls are similarly disabled when the system is running, so you must stop control to edit them as you would on the Coordinator. The system will attempt to sync the field values between the Coordinator and Pocket when applied. The rate limits can be found in the individual unit pages due to space constraints.
+
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/06958d43-9d93-4fbc-927e-a9ea7405285b" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/5cc4df9a-bb5f-47e8-8201-c82dc5e599b1" />
+<br/>
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/3aeb44b4-7f98-4f46-965b-7c7dcee02028" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/074001e4-ea42-4f9c-9dc4-745b089e3bf0" />
+
+The unit automatic process control options and UI is also based off the Coordinator, except in this case it's the [unit monitor displays](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Unit-View-Screens#auto-control-assignment).
+
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/9b3f3968-ed91-4fbd-8088-708caac94ce6" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/68082ffb-4302-4bf6-9192-c4d811447c97" />
 
