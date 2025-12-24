@@ -211,7 +211,7 @@ This app provides information about the Pocket computer and network environment.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/3e2c24a8-798c-4e01-8f31-3a5dc20f3597" />
 
-From the main page, you can open network details, firmware version details, and host environment details.
+From the main page, you can open network details, firmware version details, and host environment details. Device addresses in the network details are formatted as `Computer ID:channel`.
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/ba99b82f-1300-4949-b813-5861f50c929f" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/1ae8583d-fb98-48ce-b5c9-adea7fc76df8" />
