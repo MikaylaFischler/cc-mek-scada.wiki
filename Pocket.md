@@ -175,25 +175,33 @@ TODO: missing MORE SPS info tab
 
 ### Process App
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/06958d43-9d93-4fbc-927e-a9ea7405285b" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/5cc4df9a-bb5f-47e8-8201-c82dc5e599b1" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/3aeb44b4-7f98-4f46-965b-7c7dcee02028" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/074001e4-ea42-4f9c-9dc4-745b089e3bf0" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/9b3f3968-ed91-4fbd-8088-708caac94ce6" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/68082ffb-4302-4bf6-9192-c4d811447c97" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/06958d43-9d93-4fbc-927e-a9ea7405285b" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/5cc4df9a-bb5f-47e8-8201-c82dc5e599b1" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/3aeb44b4-7f98-4f46-965b-7c7dcee02028" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/074001e4-ea42-4f9c-9dc4-745b089e3bf0" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/9b3f3968-ed91-4fbd-8088-708caac94ce6" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/68082ffb-4302-4bf6-9192-c4d811447c97" />
 
 ### Waste App
 
-This app allows controlling and monitoring waste productions. 
+This app allows controlling and monitoring waste productions.
+
+The main page `WST` provides some of the same controls and shows most of the same information as the [facility waste production](Main-View-Screen#facility-waste-production) on the Coordinator's main UI, so you can refer to that for more information. Fallback Active will be a `+` with a white background when active and a `-` with a gray background when inactive. SPS Disabled LC will be a `-` with a yellow background when disabling antimatter production at low charge and a `+` with a gray background when allowing antimatter production.
+
+You can click `PROD RATES` to view information on waste production rates found on the Coordinator's flow monitor. The `SPS` tab shows the SPS related information also found on that monitor.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/598d09c7-fea3-471a-b47f-cc5947690ff1" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/87603ddb-4356-4d97-952e-0671f0f70274" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/4e720fb4-b67b-44a6-a100-ea7ceca8684d" />
+
+The waste control options that don't fit on the `WST` tab are provided on the `OPT` tab.
 
 TODO: missing OPT tab screenshot
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/598d09c7-fea3-471a-b47f-cc5947690ff1" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/87603ddb-4356-4d97-952e-0671f0f70274" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/4e720fb4-b67b-44a6-a100-ea7ceca8684d" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/82ea4f44-c53b-4501-aa80-ee95b9d8a0d6" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/93e44eb5-94d3-4b28-b52d-a694dccaf3a6" />
+You can click between your units on the sidebar to see their individual waste details and check the SNA details with a button at the bottom of their pages.
 
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/82ea4f44-c53b-4501-aa80-ee95b9d8a0d6" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/93e44eb5-94d3-4b28-b52d-a694dccaf3a6" />
 
 ### Guide App
 
@@ -207,16 +215,16 @@ Within the Guide app, you can navigate through the sections and subsections or y
 
 Guide sections include text, headers, lists, indicator colored lists, and more to help make it more readable.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/dfe9bb3c-6518-4686-aaee-bcc8ae415f70" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/b963b24c-3b63-45a3-b793-7f4d601b8680" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/9acd0be4-628b-40a1-b9c8-c6d01d0e9ab6" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/0bff0bb2-2762-4b6c-ae70-58886cb83574" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/dfe9bb3c-6518-4686-aaee-bcc8ae415f70" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/b963b24c-3b63-45a3-b793-7f4d601b8680" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/9acd0be4-628b-40a1-b9c8-c6d01d0e9ab6" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/0bff0bb2-2762-4b6c-ae70-58886cb83574" />
 
 ### About App
 
 This app provides information about the Pocket computer and network environment.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/3e2c24a8-798c-4e01-8f31-3a5dc20f3597" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/3e2c24a8-798c-4e01-8f31-3a5dc20f3597" />
 
 From the main page, you can open network details, firmware version details, and host environment details. Device addresses in the network details are formatted as `Computer ID:channel`.
 
@@ -285,7 +293,7 @@ Each of the 8 tones can manually be enabled in the "Tones" list via the `TEST 1`
 
 This app polls for data from the Supervisor for the computers connected to the SCADA network. The RTTs shown are recorded by the Supervisor, not the Pocket computer. The main page has the Supervisor and Coordinator connection status, the PLC page has the connected Reactor PLC computers, the RTU page has the connected RTU Gateway computers, and the PKT page has the connected Pocket computers.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/e59782e9-3a70-4797-bfae-7a587abe5306" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/45c13e9d-08e5-4db3-8e21-c9bf4e3c4e15" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/a3f4e62d-006f-4435-8c6f-7b4ba4c7c501" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/af6525a2-eb23-4af9-91a5-14a4be2888ce" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/e59782e9-3a70-4797-bfae-7a587abe5306" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/45c13e9d-08e5-4db3-8e21-c9bf4e3c4e15" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/a3f4e62d-006f-4435-8c6f-7b4ba4c7c501" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/af6525a2-eb23-4af9-91a5-14a4be2888ce" />
