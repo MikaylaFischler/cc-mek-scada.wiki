@@ -9,7 +9,10 @@ Documentation for the setup/configurator of the Pocket be found on the page for 
 
 ## Main Features
 
-- TODO
+- Portable in-game access to a significant portion of the Wiki information
+- Control of the SCADA system to the same level of the Coordinator
+- Viewing of the SCADA system data to higher levels of detail than the Coordinator
+- Alarm audio simulation testing
 
 ## Table of Contents
 
