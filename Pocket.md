@@ -86,6 +86,9 @@ There are numerous sub-applications present within the Pocket application, provi
 
 The Pocket uses color coded symbol indicators rather than the colored lights the Coordinator uses. The symbols offer clarity on if something is good/okay/bad/etc regardless of color. Context based on your knowledge of how things work on the Coordinator and what the check itself is (so, what the expected good state is) should allow most if not all to be self explanatory. Below is a general list of the symbols, but some uses may be different than others.
 
+> [!TIP]
+> Make sure you understand these before reading on as they are not described in more detail, except for the less intuitive cases.
+
 #### Reactor Status Indicators
 
 TODO: need screenshots
@@ -133,8 +136,6 @@ Green text is nominal operating state/idle operation, white is details, yellow i
 
 This page is the Pocket view of the [Reactor Protection System annunicator panel](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#rps-panel) on the Coordinator's unit displays, showing the current status of the unit's RPS.
 
-As described in [Check Status Indicators](#check-status-indicators), `+` is a passed check (no trip, all OK) and a `-` is a failed check. See that section for more details on symbology.
-
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/5a7d1e72-5f42-4d1e-b73e-8782940071c8" />
 
 #### Reactor Details
@@ -146,16 +147,28 @@ TODO: missing reactor MORE screenshot
 
 #### Reactor Coolant System
 
+This provides the reactor coolant system annunicator information as shown on the Coordinator unit display's [RCS annunciator panel](Annunciator-Panels#rcs-panel). You can review that linked section for more information on the meanings of these values.
+
+For emergency coolant available, a circle with a white background is used to indicate that an emergency coolant valve is connected to this unit, similar to the white light on the unit's RCS panel on the Coordinator. If a `-` is shown here instead, no valve is connected.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/7007fb7c-3725-40dc-a3b6-d8ef51cb1899" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/ad6b6564-fb58-4019-94d8-67356645cf61" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/029eb250-da24-46ae-8e36-ddd51cdb3751" />
 
 #### Boilers
 
+The boiler information from the Coordinator's [main view](Main-View-Screen#unit-overview) is shown here, along with boiler-related annunciator values from the unit's [RCS annunciator panel](Annunciator-Panels#rcs-panel). You can review those pages for additional information.
+
+In addition to this data displayed on the Coordinator, more boiler stats are provided if you click `MORE`.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/0033c591-84bc-466a-a4a6-9a47a5fc7beb" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/5e109bff-06d7-4344-a59b-3dbdb9d8f952" />
 
 #### Turbines
+
+The turbine information from the Coordinator's [main view](Main-View-Screen#unit-overview) is shown here, along with turbine-related annunciator values from the unit's [RCS annunciator panel](Annunciator-Panels#rcs-panel). You can review those pages for additional information.
+
+In addition to this data displayed on the Coordinator, more turbine stats are provided if you click `MORE`.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/ecc011ff-41c8-4499-989b-a180adea3b67" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/a0448439-8bb0-4bb2-ad74-ca2d5917f96f" />
@@ -163,6 +176,8 @@ TODO: missing reactor MORE screenshot
 #### Unit Dynamic Tank
 
 The dynamic tank connected to the reactor can be viewed on the `DYN` page. You should be familiar with the [dynamic tank status displays](Main-View-Screen#facility-and-process-control) to understand this page.
+
+If the unit has a unit tank assigned, it will be shown here. If it has a facility one configured for it, that will be shown instead. If no tank is configured for this unit, this tab won't be shown on the sidebar.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/4133c599-5117-456e-a24f-72a37f554681" />
 
