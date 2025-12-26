@@ -93,6 +93,13 @@ The Pocket uses color coded symbol indicators rather than the colored lights the
 
 TODO: need screenshots
 
+| Indicator | Meaning |
+| --- | --- |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/fe854809-cc38-405d-98cc-33b3b68c5eff" /> | Reactor disabled, but not SCRAM'd. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/02951181-72fa-4f23-a442-e7a4f76e196c" /> | Reactor SCRAM'd. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/8a1a66f1-f7f5-4a5e-b00f-1f0604f2d813" /> | Reactor active, manual control. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/1b96745a-b1b8-4969-90e6-52b7218bcfb4" /> | Reactor active, automatic control. |
+
 #### Check Status Indicators
 
 TODO: need more screenshots
