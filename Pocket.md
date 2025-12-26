@@ -203,9 +203,8 @@ Induction matrix details are found on the `MTX` tab, with more info available wi
 
 SPS details are found on the `SPS` tab, with more info available with the `MORE` button at the bottom of that page.
 
-TODO: missing MORE SPS info tab
-
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/8eff6b42-6d6d-4113-a49f-8a6debcc3581" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/ccabb7a1-7718-4206-9a09-02742a5db97c" />
 
 And lastly is the dynamic tank overview, which just shows the connection status of all the configured tanks. Open the unit app's [dynamic tank details](#unit-dynamic-tank) to see more information on a given tank.
 
@@ -249,7 +248,7 @@ You can click `PROD RATES` to view information on waste production rates found o
 
 The waste control options that don't fit on the `WST` tab are provided on the `OPT` tab.
 
-TODO: missing OPT tab screenshot
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/7496bf75-ffce-4b61-847a-74d12a55bb9e" />
 
 You can click between your units on the sidebar to see their individual waste details and check the SNA details with a button at the bottom of their pages.
 
