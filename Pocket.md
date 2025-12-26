@@ -93,23 +93,23 @@ The Pocket uses color coded symbol indicators rather than the colored lights the
 
 | Indicator | Meaning |
 | --- | --- |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/fe854809-cc38-405d-98cc-33b3b68c5eff" /> | Reactor disabled, but not SCRAM'd. |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/02951181-72fa-4f23-a442-e7a4f76e196c" /> | Reactor SCRAM'd. |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/8a1a66f1-f7f5-4a5e-b00f-1f0604f2d813" /> | Reactor active, manual control. |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/1b96745a-b1b8-4969-90e6-52b7218bcfb4" /> | Reactor active, automatic control. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/fe854809-cc38-405d-98cc-33b3b68c5eff" /> | Reactor disabled, but not SCRAM'd. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/02951181-72fa-4f23-a442-e7a4f76e196c" /> | Reactor SCRAM'd. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/8a1a66f1-f7f5-4a5e-b00f-1f0604f2d813" /> | Reactor active, manual control. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/1b96745a-b1b8-4969-90e6-52b7218bcfb4" /> | Reactor active, automatic control. |
 
 #### Check Status Indicators
 
 | Indicator | Meaning |
 | --- | --- |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/da59ae42-f1d9-4766-8b9c-4e8f0b3db5fb" /> | No data or neutral, unactivated state. |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/cdb55dfe-e19a-4cae-9d1d-2e0b0cdd805d" /> | A feature/function is available, such as emergency coolant. |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/c5c1be50-da7b-48bf-9860-d71b18d928d9" /> | A check failed. Red means this is an urgent warning. |
-|  <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/54d35e86-02d8-4d20-9685-28adb44ee703" />| A check failed or a fault occurred. Yellow means this is a less urgent warning. |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/cb721c95-c78e-47f6-84dd-9217bdcd13c8" /> | A hazard/caution symbol indicating an abnormal/warning state. |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/bce8c092-d32e-4527-b242-0f474acee5ad" /> | An aggregate check such as the RPS or RCS on the main page of the unit app has all its checks passing, or a feature/function has been activated, such as emergency coolant. |
-|  <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/c467c305-77a9-467e-9e15-e99b88a95a7a" />| A check is passing/OK. |
-| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/4b379cb3-fc45-444e-b4ab-c4c930be4e9b" /> | An automatic operation is being conducted, such as plutonium fallback. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/da59ae42-f1d9-4766-8b9c-4e8f0b3db5fb" /> | No data or neutral, unactivated state. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/cdb55dfe-e19a-4cae-9d1d-2e0b0cdd805d" /> | A feature/function is available, such as emergency coolant. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/c5c1be50-da7b-48bf-9860-d71b18d928d9" /> | A check failed. Red means this is an urgent warning. |
+|  <img width="50" alt="image" src="https://github.com/user-attachments/assets/54d35e86-02d8-4d20-9685-28adb44ee703" />| A check failed or a fault occurred. Yellow means this is a less urgent warning. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/cb721c95-c78e-47f6-84dd-9217bdcd13c8" /> | A hazard/caution symbol indicating an abnormal/warning state. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/bce8c092-d32e-4527-b242-0f474acee5ad" /> | An aggregate check such as the RPS or RCS on the main page of the unit app has all its checks passing, or a feature/function has been activated, such as emergency coolant. |
+|  <img width="50" alt="image" src="https://github.com/user-attachments/assets/c467c305-77a9-467e-9e15-e99b88a95a7a" />| A check is passing/OK. |
+| <img width="50" alt="image" src="https://github.com/user-attachments/assets/4b379cb3-fc45-444e-b4ab-c4c930be4e9b" /> | An automatic operation is being conducted, such as plutonium fallback. |
 
 ### Units App
 
