@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page's documentation and screenshots are currently being updated as part of [#680](https://github.com/MikaylaFischler/cc-mek-scada/issues/680). Most information here is incomplete.
-
 # Pocket Computer
 
 The Pocket computer application provides portable Coordinator-style functionality, along with added detail views and testing tools.
@@ -150,10 +147,9 @@ This page provides details on the reactor as shown on the Coordinator's [main di
 
 For further reactor details, you can click `MORE` at the bottom.
 
-TODO: missing reactor MORE screenshot
-
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/3bc1472a-748b-4e2e-9db2-f52d21d036ac" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/24f19098-ee19-4061-9b22-a390b16e7058" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/09746164-7a6c-4130-bbdc-e9f0fe5a8bba" />
 
 #### Reactor Coolant System
 
