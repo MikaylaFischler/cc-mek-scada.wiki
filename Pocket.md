@@ -100,15 +100,16 @@ The Pocket uses color coded symbol indicators rather than the colored lights the
 
 #### Check Status Indicators
 
-TODO: need more screenshots
-
 | Indicator | Meaning |
 | --- | --- |
-| <img width="56" height="27" alt="image" src="https://github.com/user-attachments/assets/b99f3ecc-424a-44a7-8d0b-d221d00065e2" /> | A `-` generally means a check failed or something is disabled. Red means this is an urgent warning or an abnormally disabled state. |
-| <img width="53" height="27" alt="image" src="https://github.com/user-attachments/assets/29005540-f34b-4ed3-94eb-672da7699f6c" />| A yellow `-` is a lower urgency failed check or fault. |
-| <img width="54" height="26" alt="image" src="https://github.com/user-attachments/assets/156c2acc-5afc-4ccf-81b5-3720ba951fdd" /> | A yellow triangle is a hazard/caution symbol indicating an abnormal/warning condition. |
-| <img width="53" height="26" alt="image" src="https://github.com/user-attachments/assets/176511cd-eaed-403a-965b-7292a11d6005" /> | A green `+` generally indicates something is actively operating. |
-| <img width="54" height="28" alt="image" src="https://github.com/user-attachments/assets/02c8a27b-707e-4109-a776-1ffbce488253" />| A gray `+` indicates a passed check. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/da59ae42-f1d9-4766-8b9c-4e8f0b3db5fb" /> | No data or neutral, unactivated state. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/cdb55dfe-e19a-4cae-9d1d-2e0b0cdd805d" /> | A feature/function is available, such as emergency coolant. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/c5c1be50-da7b-48bf-9860-d71b18d928d9" /> | A check failed. Red means this is an urgent warning. |
+|  <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/54d35e86-02d8-4d20-9685-28adb44ee703" />| A check failed or a fault occurred. Yellow means this is a less urgent warning. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/cb721c95-c78e-47f6-84dd-9217bdcd13c8" /> | A hazard/caution symbol indicating an abnormal/warning state. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/bce8c092-d32e-4527-b242-0f474acee5ad" /> | An aggregate check such as the RPS or RCS on the main page of the unit app has all its checks passing, or a feature/function has been activated, such as emergency coolant. |
+|  <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/c467c305-77a9-467e-9e15-e99b88a95a7a" />| A check is passing/OK. |
+| <img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/4b379cb3-fc45-444e-b4ab-c4c930be4e9b" /> | An automatic operation is being conducted, such as plutonium fallback. |
 
 ### Units App
 
