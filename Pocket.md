@@ -200,7 +200,7 @@ Review the earlier section on [unit overviews](https://github.com/MikaylaFischle
 
 Induction matrix details are found on the `MTX` tab, with more info available with the `MORE` button at the bottom of that page.
 
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/51a7fbaf-d9a5-4219-b103-9e24d8196451" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/e1d99aa2-ff4f-41d2-b611-a483691caa47" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/a69f07b1-c544-45fd-bee0-020b55816fdc" />
 
 SPS details are found on the `SPS` tab, with more info available with the `MORE` button at the bottom of that page.
