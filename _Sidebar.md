@@ -51,6 +51,10 @@
    1. [Coordinator Computer](Coordinator)
       1. [Front Panel](Coordinator#front-panel)
    1. [Pocket](Pocket)
+      1. [Home and Navigation](Pocket#home-page-and-navigation)
+      1. [Connectivity](Pocket#connecting-and-connection-status)
+      1. [Main Applications](Pocket#main-applications)
+      1. [System Details and Testing](Pocket#system-details-and-testing-applications)
 3. **Notable System Components**
    1. [Co-routine Threading](Co‐routine-Threading)
    1. [Project File Layout/Overview](Project-Files)
