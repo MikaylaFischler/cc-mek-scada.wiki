@@ -42,11 +42,27 @@ A start was attempted with turbines with inconsistent blade matches, which would
 
 ### Process Control Mode Active States
 
+> "MONITORED MODE", "ramping reactors to limit"
+
+The system is ramping the reactors to the max in monitored max burn rate mode.
+
 > "MONITORED MODE", "running reactors at limit"
 
 The system is running nominally in monitored max burn rate mode.
 
+> "BURN RATE MODE", "ramping to target"
+
+The system is ramping the reactors to the target in combined burn rate mode.
+
 > "BURN RATE MODE", "running"
+
+The system is running nominally in combined burn rate mode.
+
+> "RANGE CONTROL", "ramping to target"
+
+The system is ramping the reactors to the target in combined burn rate mode.
+
+> "RANGE CONTROL", "running"
 
 The system is running nominally in combined burn rate mode.
 
