@@ -16,6 +16,7 @@ Much of the operation is intended to be straight-forward, but this is where you 
 1. [Automatic Process Control Operation](#automatic-process-control-operation)
    1. [Monitored Max Burn](#monitored-max-burn)
    1. [Combined Burn Rate](#combined-burn-rate)
+   1. [Charge Range](#charge-range)
    1. [Charge Level](#charge-level)
    1. [Generation Rate](#generation-rate)
    1. [Automatic Safety Checks](#automatic-safety-checks)
