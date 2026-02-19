@@ -57,19 +57,19 @@ The system is ramping the reactors to the target in combined burn rate mode.
 
 The system is running nominally in combined burn rate mode.
 
-> "RANGE CONTROL", "idle, sufficient charge"
+> "CHARGE RANGE MODE", "idle, sufficient charge"
 
 The system has not enabled the reactors due to not being at or below the start percentage.
 
-> "RANGE CONTROL", "stopped, sufficient charge"
+> "CHARGE RANGE MODE", "stopped, sufficient charge"
 
 The system has disabled the reactors due to reaching or exceeding the stop percentage.
 
-> "RANGE CONTROL", "ramping reactors to limit"
+> "CHARGE RANGE MODE", "ramping reactors to limit"
 
 The system is ramping the reactors to the max in charge range control mode.
 
-> "RANGE CONTROL", "running reactors at limit"
+> "CHARGE RANGE MODE", "running reactors at limit"
 
 The system is running nominally in charge range control mode.
 
