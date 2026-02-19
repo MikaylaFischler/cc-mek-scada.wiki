@@ -78,7 +78,7 @@ This display dynamically scales based on the number of boilers and turbines. The
 
 Facility level SCRAM and alarm ACK (ack all alarms for all units) are to the left of the process controls, above the [facility annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#facility-annunciator-panel). Facility radiation is displayed below, and the count of all connected RTUs is displayed next to that.
 
-<img width="938" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d620852e-6d28-4b5b-8d29-e845494510cb">
+<img width="938" alt="image" src="https://github.com/user-attachments/assets/fb871a62-a0ec-49ef-a180-5c5e990f1f67" />
 
 The three control target controls are at the top left of the process control. The burn target is a target burn rate that will be split amongst all the assigned units. The total burn rate of all assigned units is shown in the indicator in brown. The charge target is the induction matrix charge level in MFE to attempt to maintain with process control. The current charge of the induction matrix is shown in the indicator in brown. The generation target is the total induction matrix input rate to attempt to maintain. The current induction matrix input is shown in the indicator in brown. The selector for which mode is next to the burn target control.
 
