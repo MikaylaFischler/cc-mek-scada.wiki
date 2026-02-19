@@ -115,17 +115,21 @@ The control mode, limits, and assignment states of reactor units cannot be chang
 
 For details on this interface, refer to its [documentation](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views#facility-and-process-control).
 
-When using monitored max burn and combined max burn, burn rate setpoints are ramped on reactors with non-zero allocations. Ramping brings the reactor up to the commanded burn rate by increasing the commanded rate by 5.0 mB/s. This same ramping is used at the start of generation rate control mode in order to bring the system up to the estimated target based on calculations using the number of turbine blades (this becomes the [feed-forward of that control loop](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller#generation-rate-pid-w-feed-forward-controller)).
+When using monitored max burn, combined burn rate, or range control, burn rate setpoints are ramped on reactors with non-zero allocations. Ramping brings the reactor up to the commanded burn rate by increasing the commanded rate by 5.0 mB/s. This same ramping is used at the start of generation rate control mode in order to bring the system up to the estimated target based on calculations using the number of turbine blades (this becomes the [feed-forward of that control loop](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Process-Control-Closed-Loop-Controller#generation-rate-pid-w-feed-forward-controller)).
 
 For details on the different status messages in auto control mode, check out the [list](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Status-Messages#facility-process-control-statuses).
 
 ### Monitored Max Burn
 
-Monitored max burn is the simplest of the four modes. This mainly provides the benefit of applying all the automatic SCRAM safety checks while running the reactors as simple as possible. Ramping is performed to bring the reactors up to their configured limit, then they are left running full at that limit. If a reactor is lost (SCRAMs, disconnects, etc) then is RESET (after reconnecting if applicable), it will perform ramping again to bring it up to its limit.
+Monitored max burn is the simplest of the five modes. This mainly provides the benefit of applying all the automatic SCRAM safety checks while running the reactors as simple as possible. Ramping is performed to bring the reactors up to their configured limit, then they are left running full at that limit. If a reactor is lost (SCRAMs, disconnects, etc) then is RESET (after reconnecting if applicable), it will perform ramping again to bring it up to its limit.
 
 ### Combined Burn Rate
 
 Combined burn rate distributes a desired aggregate burn rate across the units assigned to auto control, following the rules of priority order. Ramping is performed to bring reactors to the allocated setpoints. If a reactor is lost, other reactors will attempt to be used to meet the set combined burn rate. If higher priority reactors are restored, then the load is relieved from the lower priority reactors and assigned to the restored reactor(s), and applied via ramping.
+
+### Charge Range
+
+Charge range is used to maintain the induction matrix charge percentage within a range. This generally means reactors are fully ramped up like with Monitored Max Burn until meeting the upper limit, then kept off until needed again. The start and stop thresholds are inclusive, so 20% to 80% will start once dropping to or below 20% and stop once reaching or exceeding 80%. When within the active range, this behaves just like Monitored Max Burn.
 
 ### Charge Level
 
