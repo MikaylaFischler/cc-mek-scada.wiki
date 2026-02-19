@@ -225,16 +225,20 @@ Review the earlier section on [unit overviews](https://github.com/MikaylaFischle
 
 This app provides management for automatic control of the system. Throughout its pages, it provides the functionality found in the [Coordinator's process control UI](Main-View-Screen#facility-and-process-control), which you should refer to for details. Options and controls are similarly disabled when the system is running, so you must stop control to edit them as you would on the Coordinator. The system will attempt to sync the field values between the Coordinator and Pocket when applied. The rate limits can be found in the individual unit pages due to space constraints.
 
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/06958d43-9d93-4fbc-927e-a9ea7405285b" />
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/5cc4df9a-bb5f-47e8-8201-c82dc5e599b1" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/d2720c14-3ad5-4fe3-a569-6950585ab96b" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/78bbdac2-a8ff-4b5c-a2f5-1a4d696acc6a" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/955cc5b9-d882-4fc4-9338-10693a42b881" />
 <br/>
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/3aeb44b4-7f98-4f46-965b-7c7dcee02028" />
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/074001e4-ea42-4f9c-9dc4-745b089e3bf0" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/b6aed82c-f2dd-4cbe-bca2-92364aaca353" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/a55cc8eb-ee08-43e6-b7c7-bed18d04aa69" />
+<br/>
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/7e85cd90-b3e3-4f70-b790-81b330746d52" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/ef8016ef-b952-4fb7-a54c-aa307c07956f" />
 
 The unit automatic process control options and UI is also based off the Coordinator, except in this case it's the [unit monitor displays](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Unit-View-Screens#auto-control-assignment).
 
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/9b3f3968-ed91-4fbd-8088-708caac94ce6" />
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/68082ffb-4302-4bf6-9192-c4d811447c97" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/04592d7a-1692-43ed-b90c-f660f5d6c4f1" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/c2372f80-20fa-43e8-9eb1-057567c2382d" />
 
 ### Waste App
 
