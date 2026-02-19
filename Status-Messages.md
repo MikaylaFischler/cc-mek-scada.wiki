@@ -13,7 +13,6 @@ Below is a list of all the different status messages that can be shown on the Co
    1. [RPS Trips](#rps-trips)
    1. [Alarm Messages](#alarm-messages)
 
-
 ## Facility Process Control Statuses
 
 > "UNKNOWN", "awaiting data..."
@@ -58,13 +57,21 @@ The system is ramping the reactors to the target in combined burn rate mode.
 
 The system is running nominally in combined burn rate mode.
 
-> "RANGE CONTROL", "ramping to target"
+> "RANGE CONTROL", "idle, sufficient charge"
 
-The system is ramping the reactors to the target in combined burn rate mode.
+The system has not enabled the reactors due to not being at or below the start percentage.
 
-> "RANGE CONTROL", "running"
+> "RANGE CONTROL", "stopped, sufficient charge"
 
-The system is running nominally in combined burn rate mode.
+The system has disabled the reactors due to reaching or exceeding the stop percentage.
+
+> "RANGE CONTROL", "ramping reactors to limit"
+
+The system is ramping the reactors to the max in charge range control mode.
+
+> "RANGE CONTROL", "running reactors at limit"
+
+The system is running nominally in charge range control mode.
 
 > "CHARGE MODE", "running control loop"
 
@@ -92,9 +99,9 @@ Automatic SCRAM on all assigned units performed due to critical unit alarm trip.
 
 Automatic SCRAM on all assigned units performed due to high facility radiation levels.
 
-> "AUTOMATIC SCRAM", "induction matrix disconnected"
+> "AUTOMATIC SCRAM", "induction matrix fault"
 
-Automatic SCRAM on all assigned units performed due to induction matrix disconnection.
+Automatic SCRAM on all assigned units performed due to induction matrix disconnection, becoming unformed, or otherwise faulting.
 
 > "AUTOMATIC SCRAM", "induction matrix fill high"
 
