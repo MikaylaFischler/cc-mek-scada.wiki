@@ -81,12 +81,13 @@ Facility level SCRAM and alarm ACK (ack all alarms for all units) are to the lef
 <img width="938" alt="image" src="https://github.com/user-attachments/assets/fb871a62-a0ec-49ef-a180-5c5e990f1f67" />
 <img width="938" alt="image" src="https://github.com/user-attachments/assets/d5c46c7a-0e4f-4f53-9f10-d216d510f7e7" />
 
-The three control target controls are at the top left of the process control. The burn target is a target burn rate that will be split amongst all the assigned units. The total burn rate of all assigned units is shown in the indicator in brown. The charge target is the induction matrix charge level in MFE to attempt to maintain with process control. The current charge of the induction matrix is shown in the indicator in brown. The generation target is the total induction matrix input rate to attempt to maintain. The current induction matrix input is shown in the indicator in brown. The selector for which mode is next to the burn target control.
+The three control target controls are at the top left of the process control. The burn target is a target burn rate that will be split amongst all the assigned units. The total burn rate of all assigned units is shown in the indicator in brown. The charge target is the induction matrix charge level in MFE to attempt to maintain with process control. The current charge of the induction matrix is shown in the indicator in brown. If you press the T/R toggle in that area, you can view the range target instead of charge target. The generation target is the total induction matrix input rate to attempt to maintain. The current induction matrix input is shown in the indicator in brown. The selector for which mode is next to the burn target control.
 
 * Monitored Max Burn: Run all assigned units at their burn limit. This provides the advantage over manual control of including auto SCRAM safety checks ("Monitored").
-* Combined Burn Rate: Use all assigned units to attempt to meet the Burn Target.
-* Charge Level: Use all assigned units to attempt to maintain the Charge Target.
-* Generation Rate: Use all assigned units to attempt to maintain the Generation Target.
+* Combined Burn Rate: Use all assigned units by priority group to attempt to meet the Burn Target.
+* Charge Range: Use all assigned units at their burn limit when the induction matrix charge drops to the start threshold until it meets the stop threshold. This therefore attempts to keep the induction matrix within a range with intermittent use of the reactors.
+* Charge Level: Use all assigned units by priority group to attempt to maintain the Charge Target.
+* Generation Rate: Use all assigned units by priority group to attempt to maintain the Generation Target.
 
 All unit limits are below the mode selector. The current burn rates of the units is shown in brown. Unit status indicators are shown to the right, including the ready state (all unit devices are online, OK, not tripped, have builds, have statuses, etc) and the degraded state (unit devices faulted, disconnected, etc).
 
