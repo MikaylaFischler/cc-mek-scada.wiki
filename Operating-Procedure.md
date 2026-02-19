@@ -110,7 +110,8 @@ The first part of this is determining the capabilities of all reactors. By defau
 
 The control mode, limits, and assignment states of reactor units cannot be changed while automatic control mode is active.
 
-<img width="750" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2f4fe550-da26-42b1-a8d7-50ec6e4dca07">
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/7f3315d2-a457-4225-86d3-ba2884494849" />
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/ab3314ba-f39d-42f8-ba74-5ea9b2411216" />
 
 For details on this interface, refer to its [documentation](https://github.com/MikaylaFischler/cc-mek-scada/wiki/System-Views#facility-and-process-control).
 
