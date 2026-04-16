@@ -139,11 +139,13 @@ Reactor is inactive but OK
 > "ACTIVE", "`<status>`"
 
 Reactor is active
+* "low fuel limiting max burn rate": Due to low fuel, the Reactor PLC has limited its max burn below the auto burn limit to attempt to stabilize fuel levels
 * "core temperature rising": Reactor High Delta T
-* "core temp high, system nominal": Reactor Temp High
 * "insufficient fuel input rate": Fuel Input Rate Low
 * "insufficient waste output rate": Waste Line Occlusion
-* "awaiting flow stability": Burn rate has changed too recently to accurately identify steam feed, coolant feed, and boil rate mismatches
+* "awaiting coolant flow stability": Burn rate has changed too recently to accurately identify steam feed, coolant feed, and boil rate mismatches
+* "awaiting turbine flow stability": Turbine is ramping up/down, holding off on some RCS checks that may false trip
+* "core temp high, system nominal": Reactor Temp High
 * "system nominal": Systems are OK
 
 ### RPS Trips
