@@ -8,6 +8,7 @@ The Reactor PLC computer provides a peripheral interface to the Supervisor for t
   - Reporting of reactor multiblock details and status information
   - Reporting of the RPS status and allowing for a remote RPS reset or SCRAM
 - Burn rate setpoint ramping
+- Burn rate limiting under low fuel conditions to match fuel input rate
 - [Crash-resilient "threaded" application](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Threading)
 
 Documentation for the setup/configurator of Reactor PLCs can be found on the page for the GUI-based [Reactor PLC Configurator](Reactor-PLC-Configurator) tool.
@@ -29,13 +30,14 @@ Documentation for the setup/configurator of Reactor PLCs can be found on the pag
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/68efbded-32cf-4caa-8d85-134741133344" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2431ea8b-e97c-46ce-9919-1c474e4a3111" />
 
 The front panel of the Reactor PLC provide system status information, designed to match industrial hardware designs using "LEDs" to indicate state.
 
 ### System Status
 - `STATUS`: green if the reactor and comms modem(s) are connected and all co-routines are running, red otherwise
 - `HEARTBEAT`: 1 Hz blink, 0.5s on 0.5s off if all timings are accurate (unlikely): indicates the main loop is running OK
+- `AUTO CONTROL`: green on if the Supervisor has this PLC actively running under automatic control
 - `REACTOR`: red if reactor is not connected, yellow if it is not formed, green if it is formed & connected
 - `MODEM`: green off if disconnected, yellow if no link is detected, green on if connected
   - `WD MODEM`: if using wired and wireless, this is the wired modem status
@@ -49,8 +51,8 @@ The front panel of the Reactor PLC provide system status information, designed t
   - `RT SPCTL`: setpoint ramping control thread
 
 ### Reactor Status
-- `RCT ACTIVE`: reactor running (green on for on, green off for off)
-- `EMER COOLANT`: yellow off if configured but not activated, yellow on if activated (not shown if not configured, see [Emergency Coolant Control](#emergency-coolant-control))
+- `REACTOR ACTIVE`: reactor running (green on for on, green off for off)
+- `EMERG. COOLANT`: yellow off if configured but not activated, yellow on if activated (not shown if not configured, see [Emergency Coolant Control](#emergency-coolant-control))
 - `RPS TRIP`: RPS trip status, red flashing if tripped, red off for not tripped
 - RPS trip conditions shown on the right, red on if tripped, red off if not (see [RPS SCRAM Conditions](#rps-scram-conditions))
 
