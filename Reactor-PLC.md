@@ -97,7 +97,7 @@ Thresholds are defined in [`scada-common/constants.lua`](https://github.com/Mika
 
 ## Emergency Coolant Control
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/5d633512-f583-48e7-be10-3c8677ad586a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/1d876f4d-55b4-489c-8393-336bce3063f4" />
 
 The Reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. When configured, a new LED will appear on the front panel below the reactor active indicator. Yellow off indicates emergency coolant is not opened, yellow on indicates emergency coolant has been opened.
 
