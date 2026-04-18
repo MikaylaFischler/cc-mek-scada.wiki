@@ -90,6 +90,22 @@ If you have a non-standard connection, you may chose the advanced option of inve
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/f34d3e37-cf8e-4d8e-9169-3f19974b3ebf" />
 
+The PLC performs burn rate ramping when requested by the Supervisor under automatic control. This now defaults to a fast ramp profile, which will start slow then accelerate after stabilizing at 40 mB/t. If your setup fails to keep up, make sure you have auxiliary coolant, or you will instead need to disable this feature. The accelerated rate is a percentage of the max burn, so lower burn rate reactors will not have a noticeable increase in ramp rate.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/00782c4e-b033-4a37-be4f-7457085cb3b3" />
+
+The below warning is shown before you proceed to confirm your understanding.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8ff043f9-a0cf-4fdb-b787-6c409013219a" />
+
+Next, you can configure another automatic control setting. Fuel based maximum burn rate limiting enables the PLC's ability to limit the maximum burn rate to match fuel input levels after dropping below 30% fuel fill during auto control. If you have bursty injection of fuel, like with an Applied Energistics 2 export bus, the burn rate will fluctuate but will still try to follow the overall input rate. This works best with smooth injection from a Mekanism pipe. The minimum rate it will slow to is 0.01 mB/t.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2b92c59b-6b87-459f-bc51-1670ebe6f696" />
+
+For diagnostics (or curiosity), a diagnostics panel is available on the Reactor PLC's front panel. The button to access this is only shown if you enable it here. Note that this panel involves rapid updating of data, so it is better to not use it when you don't need it. This means pressing BACK before you escape out of the computer view. If you leave it up and walk away, it will still have a performance penalty.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bfb35201-6887-4a4f-87bb-57b7be108e32" />
+
 ### Network Configuration
 
 For networked Reactor PLCs, you will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
