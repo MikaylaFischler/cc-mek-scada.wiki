@@ -111,3 +111,15 @@ If you need non-standard inverted redstone behavior, this can be selected in the
 Functionality is:
 - Redstone active = valve closed
 - Redstone inactive = valve opened
+
+## Diagnostics Panel
+
+If you enabled the diagnostics panel in the Reactor PLC configurator, you will see a new DIAG button on the front panel, shown below.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/40b27718-1d27-4f94-8e24-95c94bdc276a" />
+
+This panel provides detailed debugging-oriented diagnostics information about the ramp control and burn rate limiting logic within the PLC. Refer to the code in [`reactor-plc/spctl.lua`](https://github.com/MikaylaFischler/cc-mek-scada/blob/main/reactor-plc/spctl.lua) for details on what each indicator/number is for.
+
+Note that TPS and tick time are from separate tests to later average, so they may not equate to the same TPS.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4750d711-4ce8-4dbf-9c83-f818e0daeae6" />
