@@ -19,6 +19,7 @@ General Tips:
    1. [Facility Configuration](#facility-configuration)
       1. [Facility Tanks](#facility-tanks)
          1. [All Tank Modes](#all-tank-modes)
+   1. [Mekanism Configuration](#mekanism-configuration)
    1. [Network Configuration](#network-configuration)
    1. [Logging Configuration](#logging-configuration)
    1. [Color Options](#color-options)
@@ -126,6 +127,16 @@ Below are the previews of all 8 of the different facility tank modes when using 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8f195c52-de4c-4b91-916b-76353e729663">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f0d37f4d-28de-4a3a-a2d5-69eb6e5f575c">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b4a7fe48-9bad-4efa-90da-d5382d95d963">
+
+### Mekanism Configuration
+
+This system performs calculations based on assumed configuration of your Mekanism mod. If you are using a pack that changed the settings from the default, or you or your pack creator changed them, you need to tell the Supervisor a subset of the configurations for it to perform as intended.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/9df468d5-5be5-4882-916f-45b6d6dcc105" />
+
+In most cases, you should be using Default unless your modpack is listed. Select Custom and fill out the fields if you changed the Mekanism configuration yourself, or you are aware of altered settings. If you are using a popular modpack with known changes, open a GitHub issue and provide the settings and I'll add it to the profile list!
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/16aa8c80-58be-46a9-9c3d-24a32affc8eb" />
 
 ### Network Configuration
 
