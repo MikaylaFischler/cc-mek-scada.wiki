@@ -23,6 +23,10 @@ Supervisor data has not been received.
 
 Initial status of facility before evaluating system state.
 
+> "NOT READY", "no units assigned"
+
+No units have been assigned to an auto-control group (options other than MANUAL).
+
 > "NOT READY", "assigned units not ready"
 
 Units assigned to automatic control are not ready.
