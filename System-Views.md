@@ -1,7 +1,8 @@
 > [!TIP]
 > The indicator lights in this project make extensive use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-<img width="1124" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/38b35099-cecc-4bff-98bc-96b0b3e74abd">
+<!--<img width="1124" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/38b35099-cecc-4bff-98bc-96b0b3e74abd">-->
+<img width="1124" alt="image" src="https://github.com/user-attachments/assets/5d0e10e0-7ee9-4c16-a36a-2136f8ef5199" />
 
 This system contains a main view, a valve & flow view, and 1 to 4 unit view monitors. See the below linked respective pages for these 3 screen types.
 
