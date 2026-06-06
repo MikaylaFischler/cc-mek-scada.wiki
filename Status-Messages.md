@@ -77,9 +77,17 @@ The system is ramping the reactors to the max in charge range control mode.
 
 The system is running nominally in charge range control mode.
 
-> "CHARGE MODE", "running control loop"
+> "CHARGE LEVEL MODE", "initialized"
 
-The system is running the closed loop controller in charge level mode.
+The system is preparing to start charge level mode.
+
+> "CHARGE LEVEL MODE", "running at max burn"
+
+The system is running the reactors at maximum burn due to needing that to keep up or being far enough away from the target level.
+
+> "CHARGE LEVEL MODE", "running control loop"
+
+The system is close too or past the target level, so it is running with the charge level mode's closed loop controller.
 
 > "GENERATION MODE", "starting up"
 
@@ -133,6 +141,10 @@ PLC is disconnected.
 
 ### Un-alarmed/Un-tripped Operation
 
+> "IDLE", "no fuel remaining"
+
+The reactor is inactive and there is no fuel present.
+
 > "IDLE", "core `<cold/warm/hot>`"
 
 Reactor is inactive but OK
@@ -143,6 +155,7 @@ Reactor is inactive but OK
 > "ACTIVE", "`<status>`"
 
 Reactor is active
+* "no fuel remaining": No fuel is available, so the reactor can't run
 * "low fuel limiting max burn rate": Due to low fuel, the Reactor PLC has limited its max burn below the auto burn limit to attempt to stabilize fuel levels
 * "core temperature rising": Reactor High Delta T
 * "insufficient fuel input rate": Fuel Input Rate Low
@@ -173,10 +186,6 @@ Reactor protection system tripped due to high waste levels.
 > "RPS SCRAM", "excess heated coolant"
 
 Reactor protection system tripped due to high heated coolant levels.
-
-> "RPS SCRAM", "insufficient fuel"
-
-Reactor protection system tripped due to insufficient fuel.
 
 > "RPS SCRAM", "hardware fault"
 
