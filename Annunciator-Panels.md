@@ -16,7 +16,7 @@
 
 ## Facility Annunciator Panel
 
-<img width="300" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e2091f54-4a71-4fc9-84fa-c8a20a16fc76">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/2dbaeafc-bd79-44b1-aea7-bd6673af4e85" />
 
 * **Unit Systems Online**: [green] All unit systems (reactors, boilers, and turbines) are connected
 * **Radiation Monitor**: [green] At least one facility radiation monitor is connected
@@ -32,6 +32,7 @@
 * **Unit Critical Alarm**: [red, 4Hz] Automatic SCRAM occurred due to critical level unit alarm(s)
 * **Facility Radiation High**: [red, 4Hz] Automatic SCRAM occurred due to high facility radiation levels
 * **Gen. Control Fault**: [red, 2Hz] Automatic SCRAM occurred due to assigned units being degraded/no longer ready during generation mode, _**the system will automatically resume**_ (starting with initial ramp) once the problem is resolved 
+* **Configuration Warning**: [yellow] Refer to Supervisor front panel if on
 
 ## Unit Annunciator Panels
 
