@@ -122,7 +122,7 @@ The second option is "Low Charge SPS". This will allow anti-matter production (u
 
 <img width="333" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/51063fb5-2a82-4689-9309-aec5136a4da6">
 
-Most fields here are self-explanatory by their labels. Averages are placed below the field for which the average represents ("Average" below "Energy" is average energy). Average energy is over 3 samples while average input and output rates are over 6 samples. "Max I/O" is the maximum input/output rate available based on the induction matrix providers you have.
+Most fields here are self-explanatory by their labels. Averages are placed below the field for which the average represents ("Average" below "Energy" is average energy). "Max I/O" is the maximum input/output rate available based on the induction matrix providers you have.
 
 Three fill bars are used in this block. The tall wide vertical bar is energy/charge, the 'I' bar is input rate utilization, and the 'O' bar is output rate utilization.
 
