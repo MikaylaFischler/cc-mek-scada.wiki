@@ -61,18 +61,18 @@
 
 ### RPS Panel
 
-<img width="526" alt="image" src="https://user-images.githubusercontent.com/2926271/222939947-46f0b060-a632-4d1a-a429-725552ac1c97.png">
+<img width="526" alt="image" src="https://github.com/user-attachments/assets/9774e227-76e6-4ba7-99b7-30765556b1a7" />
 
 * **RPS Trip**: [red, 4Hz] Reactor Protection System has tripped, see below items for the cause (or Manual/Auto trip on main panel)
-* **Damage Level High**: [red, 4Hz] The core has sustained at least 90% damage
-* **Excess Heated Coolant**: [yellow] The heated coolant level has exceeded 95% full, this is symptomatic of low coolant flow
-* **Excess Waste**: [yellow] The waste level has exceeded 95% full
-* **Core Temperature High**: [red, 4Hz] The core temperature has exceeded 1200K
-* **No Fuel**: [yellow] There is 0% fuel available
-* **Coolant Level Low Low**: [yellow] Cooled coolant (water or sodium) level is below 10%
-* **PPM Fault**: [yellow, 2Hz] A ComputerCraft peripheral problem has occurred, reactor SCRAM may not be possible
 * **Connection Timeout**: [yellow, 2Hz] The supervisor took too long to respond to the PLC
-* **System Failure**: [red, 2Hz] The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
+* **PLC Hardware Fault**: [yellow, 2Hz] A ComputerCraft peripheral problem has occurred, reactor SCRAM may not be possible
+* **Reactor System Fault**: [red, 2Hz] The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
+
+* **Damage Level High**: [red, 4Hz] The core has sustained at least 90% damage
+* **Core Temperature High**: [red, 4Hz] The core temperature has exceeded 1200K
+* **Excess Waste**: [yellow] The waste level has exceeded 95% full
+* **Coolant Level Low Low**: [yellow] Cooled coolant (water or sodium) level is below 10%
+* **Excess Heated Coolant**: [yellow] The heated coolant level has exceeded 95% full, this is symptomatic of low coolant flow
 
 ### RCS Panel
 
