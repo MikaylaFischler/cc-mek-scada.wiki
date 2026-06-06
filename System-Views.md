@@ -10,7 +10,7 @@ This system contains a main view, a valve & flow view, and 1 to 4 unit view moni
 
 ## [Main View](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Main-View-Screen)
 
-<img width="1124" alt="image" src="https://github.com/user-attachments/assets/848f451f-ea5f-4a79-a1dd-97985735c03b" />
+<img width="1124" alt="image" src="https://github.com/user-attachments/assets/60104465-80a3-4e55-9671-f33cbc2b1d02" />
 
 ## [Valve and Flow Monitoring View](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Valve-and-Flow-Screen)
 
@@ -18,4 +18,4 @@ This system contains a main view, a valve & flow view, and 1 to 4 unit view moni
 
 ## [Unit Detail Views](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Unit-View-Screens)
 
-<img width="574" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/fa94b326-c0a6-4645-aff2-430b3c32084f">
+<img width="574" alt="image" src="https://github.com/user-attachments/assets/f8f18731-1599-435c-9e09-370fcc7b56e7" />
