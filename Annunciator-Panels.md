@@ -67,7 +67,6 @@
 * **Connection Timeout**: [yellow, 2Hz] The supervisor took too long to respond to the PLC
 * **PLC Hardware Fault**: [yellow, 2Hz] A ComputerCraft peripheral problem has occurred, reactor SCRAM may not be possible
 * **Reactor System Fault**: [red, 2Hz] The reactor is not formed, cannot access interface (cannot SCRAM, but that shouldn't matter if it isn't formed anyway)
-
 * **Damage Level High**: [red, 4Hz] The core has sustained at least 90% damage
 * **Core Temperature High**: [red, 4Hz] The core temperature has exceeded 1200K
 * **Excess Waste**: [yellow] The waste level has exceeded 95% full
