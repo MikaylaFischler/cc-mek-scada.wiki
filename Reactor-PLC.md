@@ -31,7 +31,7 @@ Documentation for the setup/configurator of Reactor PLCs can be found on the pag
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/2431ea8b-e97c-46ce-9919-1c474e4a3111" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b65c33ec-b566-491d-8956-112abf2b4d5a" />
 
 The front panel of the Reactor PLC provide system status information, designed to match industrial hardware designs using "LEDs" to indicate state.
 
@@ -100,7 +100,7 @@ Thresholds are defined in [`scada-common/constants.lua`](https://github.com/Mika
 
 ## Emergency Coolant Control
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/5d17a326-b999-4ed2-8273-69d23cf6960c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/317181c2-4b1c-4f49-9629-b8763e2a9fde" />
 
 The Reactor PLC has an independent control option for a redstone output to toggle emergency coolant flow to a reactor. This is enabled (redstone off) when the RPS detects low coolant, and deactivated (redstone on) otherwise. When configured, a new LED will appear on the front panel below the reactor active indicator. Yellow off indicates emergency coolant is not opened, yellow on indicates emergency coolant has been opened.
 
@@ -117,7 +117,7 @@ Functionality is:
 
 If you enabled the diagnostics panel in the Reactor PLC configurator, you will see a new DIAG button on the front panel, shown below.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/40b27718-1d27-4f94-8e24-95c94bdc276a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c3159d0b-03a1-4806-a08e-acf4c28ae78c" />
 
 This panel provides detailed debugging-oriented diagnostics information about the ramp control and burn rate limiting logic within the PLC. Refer to the code in [`reactor-plc/spctl.lua`](https://github.com/MikaylaFischler/cc-mek-scada/blob/main/reactor-plc/spctl.lua) for details on what each indicator/number is for.
 
