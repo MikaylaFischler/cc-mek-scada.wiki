@@ -266,11 +266,16 @@ ALL_U_WASTE and ALL_F_WASTE create 4 new entries for each waste control output. 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/c8d2d7df-08cc-421c-a5fc-aeeb3553a36a" />
 
+> [!IMPORTANT]
+> There are both F_WASTE and U_WASTE waste control outputs, which only work with and without combined facility waste, respectively. Pressing `U_WASTE vs F_WASTE` will show you a screen with more information.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/5fa8c1b7-1bf3-4e27-a8de-b60c53dfefb9" />
+
 If you choose to use an `ALL_X_WASTE` shortcut, you will see one of the following screens. It indicates what action will be taken on creation, but I'll repeat that here. You can pick a side and select bundled, which will add 4 entries for that side under the colors red, orange, yellow, and lime. You can modify these later with `EDIT` on the main redstone configuration page shown previously. If you instead do not want to or cannot use bundled redstone, your side selection will be ignored and 4 entries with default sides left, back, right, and front.
 
 Additionally, you need to set which reactor unit ID this waste processing is for if you selected `ALL_U_WASTE`.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/da13f101-171a-4025-8657-b4b6df5ad111" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/cd60dbcf-787f-4268-8ad9-a9f3927db98d" />
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/f05566db-2bdf-4f6d-8568-68fe0caa234b" />
 
 Below is an example of an input, `F_SCRAM`, being configured as a bundled input from the top with the color magenta. Since this is a facility input, the Unit ID field is not present. If it was a unit input, then a Unit ID field would be present. This is shown in the second example below, `R_ACTIVE`, configured as an output to the bottom side.
