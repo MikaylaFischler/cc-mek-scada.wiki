@@ -164,3 +164,9 @@ The SPS block is used to indicate the status of the supercritical phase shifter.
 "Proc. Waste" displays the sum totals of all units waste production. Pu is the total plutonium, Po is the total polonium (including when routed to the SPS), and PoPl is the total polonium being routed to pellet production, NOT the SPS.
 
 "Spent Waste" displays the sum total of spent waste produced by all units. Spent waste is generated when producing plutonium or polonium pellets.
+
+### Combined Facility Waste
+
+The standard mode of operation is waste controlled on a unit by unit basis, allowing you to set some units to produce different waste products than others. If you have multiple units combining their raw waste together, then processing that, that would qualify as combined waste processing. In this case, you would select that on the Supervisor and the Flow view would be updated to show the waste out from each unit, then a separate indication of your combined waste processing at the bottom of the display.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/20559625-77a6-4b70-a315-1dcaf89679b0" />
