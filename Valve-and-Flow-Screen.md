@@ -25,15 +25,19 @@
 
 ### 2 Water Cooled Units With Dynamic Tanks
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3e982515-6162-492b-bcac-b6e6e23a6157">
+<img width="800" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/3e982515-6162-492b-bcac-b6e6e23a6157">
 
 ### 2 Sodium Cooled Units With Dynamic Tanks & Auxiliary Coolant
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/2174013f-3983-4e2e-b3c9-229227140b8f" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2174013f-3983-4e2e-b3c9-229227140b8f" />
 
 ### 4 Sodium Cooled Units Without Dynamic Tanks
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1a97ad9a-a010-45d5-a9c1-966c8d1e7da8">
+<img width="800" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1a97ad9a-a010-45d5-a9c1-966c8d1e7da8">
+
+### 4 Sodium Cooled Units Without Dynamic Tanks and With Combined Facility Waste
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/4a0e405c-f17c-407a-bbf0-942f8c2af5e8" />
 
 ## Valve Brief
 
