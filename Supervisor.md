@@ -113,11 +113,15 @@ This tab is used to list device issues with the SCADA system. This includes miss
 - '**duplicate index**': a device has the same index as another, such as reactor unit 2 having two boiler #1s instead of a boiler #1 and boiler #2
   - _Generally fix this by making sure you only have one of the conflicting type of devices per-unit or per-facility, across all your RTU Gateways._
 - '**too many of this type**': too many of one device type is connected, such as two induction matrices or four turbines in one unit
+  - this condition currently only exists in logging and will not show up on this panel page
   - _Generally fix this by making sure you only have one any unique facility devices or no more than the maximum of cooling related devices, across all your RTU Gateways._
+- '**mismatch**': a device is not expected for the current supervisor configuration
+  - _This is currently only possible if you try to connect unit SNAs while set for Combined Facility Waste, or trying to connect facility SNAs while not set for that._
 
 After this key phrase, you will see a descriptor for what is connected, such as "the facility's induction matrix", "the facility's #2 dynamic tank", or "unit 1's #3 turbine". This should help identify which RTU Gateway the issue might be on. You can check the Supervisor's `log.txt` file for more details.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/f9b0f6e6-2996-4c37-b721-99abe66fc091" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/3f21d3f3-bbe4-4e98-9e32-53cbdbf2abdf" />
 
 If everything is connected and configured correctly, this tab should be blank.
 
