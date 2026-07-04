@@ -266,7 +266,6 @@ ALL_U_WASTE and ALL_F_WASTE create 4 new entries for each waste control output. 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/c8d2d7df-08cc-421c-a5fc-aeeb3553a36a" />
 
-</br>
 > [!IMPORTANT]
 > There are both F_WASTE and U_WASTE waste control outputs, which only work with and without combined facility waste selected on the Supervisor, respectively. Pressing `U_WASTE vs F_WASTE` will show you a screen with more information.
 
