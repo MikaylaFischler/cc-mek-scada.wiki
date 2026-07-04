@@ -126,6 +126,8 @@ In order to demonstrate the different modes, this section contains previews for 
 
 Below are the previews of all 8 of the different facility tank modes when using 4 facility dynamic tanks.
 
+<details>
+<summary>Click to expand.</summary>
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/554b9526-6a22-4399-9f4e-78cf808d4459">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7c7b703c-790e-44fc-9cdd-063049502de7">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1b42b50b-3e86-4f4a-adfa-5bb3894536b5">
@@ -134,6 +136,7 @@ Below are the previews of all 8 of the different facility tank modes when using 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8f195c52-de4c-4b91-916b-76353e729663">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f0d37f4d-28de-4a3a-a2d5-69eb6e5f575c">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b4a7fe48-9bad-4efa-90da-d5382d95d963">
+</details>
 
 #### Auxiliary Coolant
 
@@ -157,7 +160,8 @@ By default, SNAs are used for polonium statistics, but if you are not using SNAs
 
 The recommended setup includes waste processing per unit (centrifuges, SNAs, PRCs) to allow unit-by-unit plutonium fallback and selection of separate waste products. If you instead want to combine all your raw waste together into one stream through one waste processing setup, you can select Combined Facility Waste.
 
-> [!WARNING] On the RTU Gateway, you MUST select `ALL_F_WASTE` or use the `F_WASTE_PU`, `F_WASTE_PO`, etc. redstone outputs when using Combined Facility Waste. The `U_WASTE` fields will only work when not using Combined Facility Waste. The same concept applies to SNAs; if using combined waste, you must set them all as facility SNAs, otherwise they must all be assigned to their respective units.
+> [!WARNING]
+> On the RTU Gateway, you MUST select `ALL_F_WASTE` or use the `F_WASTE_PU`, `F_WASTE_PO`, etc. redstone outputs when using Combined Facility Waste. The `U_WASTE` fields will only work when not using Combined Facility Waste. The same concept applies to SNAs; if using combined waste, you must set them all as facility SNAs, otherwise they must all be assigned to their respective units.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/874b88e9-9539-4bf0-b2e8-f13f8652876f" />
 
