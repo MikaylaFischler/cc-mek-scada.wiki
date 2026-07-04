@@ -266,10 +266,11 @@ ALL_U_WASTE and ALL_F_WASTE create 4 new entries for each waste control output. 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/c8d2d7df-08cc-421c-a5fc-aeeb3553a36a" />
 
+</br>
 > [!IMPORTANT]
-> There are both F_WASTE and U_WASTE waste control outputs, which only work with and without combined facility waste, respectively. Pressing `U_WASTE vs F_WASTE` will show you a screen with more information.
+> There are both F_WASTE and U_WASTE waste control outputs, which only work with and without combined facility waste selected on the Supervisor, respectively. Pressing `U_WASTE vs F_WASTE` will show you a screen with more information.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/5fa8c1b7-1bf3-4e27-a8de-b60c53dfefb9" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fc1a0f01-8f86-4372-8679-35b452036c50" />
 
 If you choose to use an `ALL_X_WASTE` shortcut, you will see one of the following screens. It indicates what action will be taken on creation, but I'll repeat that here. You can pick a side and select bundled, which will add 4 entries for that side under the colors red, orange, yellow, and lime. You can modify these later with `EDIT` on the main redstone configuration page shown previously. If you instead do not want to or cannot use bundled redstone, your side selection will be ignored and 4 entries with default sides left, back, right, and front.
 
