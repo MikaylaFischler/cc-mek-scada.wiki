@@ -217,7 +217,7 @@ If you don't see your device, you can click `I don't see my device!` and you wil
 
 If you know your device identifier and its type, you can manually add it with `Manual +`. If you think it is connected but it isn't showing up, then you should re-check the connection instead of using this option. This is intended if you are going to hook up a device later but already know its ID.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/920c94a8-7eef-4f0b-b973-2a5f21ca711a" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/38fed031-8c9e-4852-9f99-d29ba4ad35b6" />
 
 After adding a device either from the connected device list or manually, you will see the associated form for that device type. All of these are listed below. For devices that need a reactor unit, you will be prompted for that (prefixed by `unit #`). For devices that need an index, you will be prompted for that as well (prefixed with the `#` symbol at the start of a configuration line). If a device can be either for the facility or for a unit, you will be able to select one or the other.
 
