@@ -128,6 +128,32 @@ Below are the previews of all 8 of the different facility tank modes when using 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/f0d37f4d-28de-4a3a-a2d5-69eb6e5f575c">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b4a7fe48-9bad-4efa-90da-d5382d95d963">
 
+#### Auxiliary Coolant
+
+Next you may enable auxiliary coolant per-unit. Auxiliary water coolant is recommended as it will be used to pump in additional water while reactors ramp up to prevent the reactor or boiler water levels from dropping to low. Depending on how fast your auxiliary water supply can provide water, it still maybe bottom out in the reactor or boiler, but will at least allow recovery as water continues to flow.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/73370094-4cb8-4b91-9ae5-c0627f3fe4ae" />
+
+#### Extended Idling
+
+If you find your reactors turning on and off quicker than you would like while your charge level control sits near the setpoint, you can enable extended idling to let the reactors run longer at 0.01 mB/t before stopping. Do be aware that this will cause a bigger overshoot of the setpoint.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/12061fda-f7e3-45be-912d-a0c6f0499f63" />
+
+#### Polonium Statistics
+
+By default, SNAs are used for polonium statistics, but if you are not using SNAs (such as in Stoneblock), the system can estimate polonium based on burn rate and other data.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8ebef076-acf0-42e7-b95c-7896913db617" />
+
+#### Combined Facility Waste
+
+The recommended setup includes waste processing per unit (centrifuges, SNAs, PRCs) to allow unit-by-unit plutonium fallback and selection of separate waste products. If you instead want to combine all your raw waste together into one stream through one waste processing setup, you can select Combined Facility Waste.
+
+> [!WARNING] On the RTU Gateway, you MUST select `ALL_F_WASTE` or use the `F_WASTE_PU`, `F_WASTE_PO`, etc. redstone outputs when using Combined Facility Waste. The `U_WASTE` fields will only work when not using Combined Facility Waste. The same concept applies to SNAs; if using combined waste, you must set them all as facility SNAs, otherwise they must all be assigned to their respective units.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/874b88e9-9539-4bf0-b2e8-f13f8652876f" />
+
 ### Mekanism Configuration
 
 This system performs calculations based on assumed configuration of your Mekanism mod. If you are using a pack that changed the settings from the default, or you or your pack creator changed them, you need to tell the Supervisor a subset of the configurations for it to perform as intended.
