@@ -127,7 +127,7 @@ In order to demonstrate the different modes, this section contains previews for 
 Below are the previews of all 8 of the different facility tank modes when using 4 facility dynamic tanks.
 
 <details>
-<summary>**Click to expand.**</summary>
+<summary><b>Click to expand.</b></summary>
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/554b9526-6a22-4399-9f4e-78cf808d4459">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/7c7b703c-790e-44fc-9cdd-063049502de7">
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/1b42b50b-3e86-4f4a-adfa-5bb3894536b5">
