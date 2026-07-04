@@ -43,7 +43,7 @@
 
 <img width="139" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/77d2f669-0610-4104-8eef-2fc8033367c9">
 
-Valves on this display are shown with a `><` icon. This is meant to match the standard symbols used on PI&D's (process/piping & instrumentation diagram). All valves except the turbine relief valves have the valve name/identifier next to a green light to indicate the connection, then a white on/off light to indicate the OPEN state of the valve (white/on = open).
+Valves on this display are shown with a `><` icon. This is meant to match the standard symbols used on P&ID's (process/piping & instrumentation diagram). All valves except the turbine relief valves have the valve name/identifier next to a green light to indicate the connection, then a white on/off light to indicate the OPEN state of the valve (white/on = open).
 
 <img width="162" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9a8e9bed-42d8-4426-97bf-c23d0b7bd953">
 
