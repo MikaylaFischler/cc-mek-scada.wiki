@@ -126,6 +126,8 @@ Terminology:
 
 ##### Flow Monitor
 
+This is a bit more variable if you use Combined Facility Waste instead of per-unit waste processing. If you have no dynamic tanks (or only one facility tank), the UI can compress down further in some cases.
+
 | Height | Total Units |
 | --- | --- |
 | 3 | 1 |
