@@ -228,7 +228,8 @@ After adding a device either from the connected device list or manually, you wil
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/8a75107f-5181-4ed4-8876-1f4633485fb8">
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/b7db3320-4d48-44c7-b6da-473391a34468">
 
-A note on SNAs. You MUST select "the facility" when using Combined Facility Waste. If you aren't using Combined Facility Waste, you MUST select "reactor unit" and specify the unit. If you select the wrong option, it won't be found by the Supervisor.
+> [!IMPORTANT]
+> For SNAs, you MUST select "the facility" when using Combined Facility Waste. If you aren't using Combined Facility Waste, you MUST select "reactor unit" and specify the unit. If you select the wrong option, it won't be found by the Supervisor.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/5a230265-8569-4a91-a319-9be9b3ad62a2" />
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/1689bbe5-dbb0-4261-896d-a333ce9551f8" />
