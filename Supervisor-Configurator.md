@@ -73,7 +73,7 @@ This option will walk you through configuring the Supervisor. Fields will be pre
 
 Facility configuration begins with setting the number of reactor units present. The system currently supports 1 to 4 total units.
 
-<img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/d35e917e-bbbc-4898-9966-aad3ab4af869">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d846eebf-8ed6-4296-935f-a3864c627650" />
 
 After setting the number of units, you will need to input the number of boilers and turbines each unit has in addition to if it has a connection to a dynamic tank used for emergency coolant. Each unit can have 0 to 2 boilers and 1 to 3 turbines. 
 
