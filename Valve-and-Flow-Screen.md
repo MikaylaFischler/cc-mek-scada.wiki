@@ -20,6 +20,7 @@
    3. [SPS](#supercritical-phase-shifter)
       1. [SPS Status Tags](#sps-status-tags)
    4. [Waste Processing Sums](#waste-processing-sums)
+   5. [Combined Facility Waste](#combined-facility-waste)
 
 ## Examples
 
