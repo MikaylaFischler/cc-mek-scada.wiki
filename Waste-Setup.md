@@ -2,7 +2,9 @@
 
 In order to produce plutonium, polonium, and antimatter pellets, 4 'valves' are required. The term 'valves' used in this project, excluding multiblock valves, refers to redstone sensitive pressurized tubes or mechanical pipes. Those can be made redstone sensitive by right-clicking them with a Mekanism Configurator.
 
-The redstone outputs used for waste routing are as follows: `WASTE_PU` (waste plutonium pellets), `WASTE_PO` (waste polonium), `WASTE_AM` (waste anti-matter pellets), `WASTE_POPL` (waste polonium pellets).
+The redstone outputs used for waste routing are as follows: `U_WASTE_PU` (waste plutonium pellets), `U_WASTE_PO` (waste polonium), `U_WASTE_AM` (waste anti-matter pellets), `U_WASTE_POPL` (waste polonium pellets).
+
+If you are using Combined Facility Waste, these will instead be the outputs `F_WASTE_PU`, `F_WASTE_PU`, `F_WASTE_AM`, and `F_WASTE_POPL`.
 
 ## Setup and Operation
 
