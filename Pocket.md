@@ -256,10 +256,14 @@ The waste control options that don't fit on the `WST` tab are provided on the `O
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/7496bf75-ffce-4b61-847a-74d12a55bb9e" />
 
-You can click between your units on the sidebar to see their individual waste details and check the SNA details with a button at the bottom of their pages.
+If not using Combined Facility Waste, you can click between your units on the sidebar to see their individual waste details and check the SNA details with a button at the bottom of their pages.
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/82ea4f44-c53b-4501-aa80-ee95b9d8a0d6" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/93e44eb5-94d3-4b28-b52d-a694dccaf3a6" />
+
+If you are using Combined Facility Waste, you can click SNA to view facility SNA information.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/79b94a01-626d-4762-8b68-b02fdab10620" />
 
 ### Guide App
 
