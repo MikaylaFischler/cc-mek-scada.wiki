@@ -17,6 +17,7 @@ General Tips:
 1. [Import Legacy `config.lua`](#import-legacy-configlua)
 1. [Configure System](#configure-system)
    1. [Facility Configuration](#facility-configuration)
+      1. [Unit Setup](#unit-setup)
       1. [Facility Tanks](#facility-tanks)
          1. [All Tank Modes](#all-tank-modes)
       1. [Auxiliary Coolant](#auxiliary-coolant)
@@ -78,6 +79,8 @@ This option will walk you through configuring the Supervisor. Fields will be pre
 Facility configuration begins with setting the number of reactor units present. The system currently supports 1 to 4 total units.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/d846eebf-8ed6-4296-935f-a3864c627650" />
+
+#### Unit Setup
 
 After setting the number of units, you will need to input the number of boilers and turbines each unit has in addition to if it has a connection to a dynamic tank used for emergency coolant. Each unit can have 0 to 2 boilers and 1 to 3 turbines. 
 
