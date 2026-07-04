@@ -171,6 +171,10 @@ In most cases, you should be using Default unless your modpack is listed. Select
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/16aa8c80-58be-46a9-9c3d-24a32affc8eb" />
 
+Additionally, you will need to specify the waste product ratios if you select Custom. Normally, 10 mB of Nuclear Waste make 1 mB of Plutonium or Polonium, but some modpacks change this.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bb58b745-df1d-416b-b6a2-9dbf84b709b8" />
+
 ### Network Configuration
 
 You can configure a wired and/or wireless modem for networking. If you select both, you can chose which devices can connect to which interfaces. Wireless networking is required for Pocket support.
