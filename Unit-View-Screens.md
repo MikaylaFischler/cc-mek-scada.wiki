@@ -57,3 +57,6 @@ Depending on redstone connections, this allows routing reactor waste to differen
 * Pu: Plutonium pellet production
 * Po: Polonium pellet production
 * AM: Antimatter production
+
+> [!NOTE]
+> This will not be shown when you select Combined Facility Waste.
