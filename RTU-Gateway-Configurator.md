@@ -260,15 +260,18 @@ If settings save successfully, you will see this first screen. If it fails, you 
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2adf3df1-b240-4096-927c-2c2140406ca1">
 <img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/0d4c5a3a-8a47-4704-8e69-98e38c575de7">
 
-On the config menu of an interface, you can add new redstone entries with `New +`. On the creation page shown below, you can select the shortcut (in green) ALL_WASTE to create 4 new entries for each waste control output, one of the inputs denoted by `[in]` and colored yellow, or one of the outputs denoted by `[out]` and colored blue.
+On the config menu of an interface, you can add new redstone entries with `New +`. On the creation page shown below, you can select ashortcut (in green), one of the inputs denoted by `in` and colored yellow, or one of the outputs denoted by `out` and colored blue.
 
-<img width="500" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/e1ddbd6f-6867-4925-bc6f-c23fcdb300f2">
+ALL_U_WASTE and ALL_F_WASTE create 4 new entries for each waste control output. The first generates per-unit waste redstone outputs and the second generates combined facility waste redstone outputs.
 
-If you choose to use the `ALL_WASTE` shortcut, you will see the following screen. It indicates what action will be taken on creation, but I'll repeat that here. You can pick a side and select bundled, which will add 4 entries for that side under the colors red, orange, yellow, and lime. You can modify these later with `EDIT` on the main redstone configuration page shown previously. If you instead do not want to or cannot use bundled redstone, your side selection will be ignored and 4 entries with default sides left, back, right, and front.
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c8d2d7df-08cc-421c-a5fc-aeeb3553a36a" />
 
-Additionally, you need to set which reactor unit ID this waste processing is for.
+If you choose to use an `ALL_X_WASTE` shortcut, you will see one of the following screens. It indicates what action will be taken on creation, but I'll repeat that here. You can pick a side and select bundled, which will add 4 entries for that side under the colors red, orange, yellow, and lime. You can modify these later with `EDIT` on the main redstone configuration page shown previously. If you instead do not want to or cannot use bundled redstone, your side selection will be ignored and 4 entries with default sides left, back, right, and front.
+
+Additionally, you need to set which reactor unit ID this waste processing is for if you selected `ALL_U_WASTE`.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/da13f101-171a-4025-8657-b4b6df5ad111" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f05566db-2bdf-4f6d-8568-68fe0caa234b" />
 
 Below is an example of an input, `F_SCRAM`, being configured as a bundled input from the top with the color magenta. Since this is a facility input, the Unit ID field is not present. If it was a unit input, then a Unit ID field would be present. This is shown in the second example below, `R_ACTIVE`, configured as an output to the bottom side.
 
