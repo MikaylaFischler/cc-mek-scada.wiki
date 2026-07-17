@@ -60,7 +60,6 @@
    1. [Project File Layout/Overview](Project-Files)
    1. [PPM - Protected Peripherals Manager](PPM)
    1. [RSIO - Redstone I/O](RSIO)
-   1. Utility Classes
    1. [Networking](Networking)
 4. **Notes**
    1. [Known Issues](Known-Issues)
