@@ -29,9 +29,6 @@ Documentation for the setup/configurator of the Coordinator be found on the page
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-> [!IMPORTANT]
-> For round trip times (RTTs), the largest delay component is the 500ms loop timing of the Coordinator that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 500ms or less. On loaded multiplayer servers, it can be more. ≤1000ms is green, ≤1500ms is yellow, and greater than that is red.
-
 ### CRD Tab
 
 This provides overview information of the status of the Coordinator computer.
@@ -66,6 +63,9 @@ This provides overview information of the status of the Coordinator computer.
 ### PKT Tab
 
 This lists all currently connected Pocket computers, utilizing a scroll box to go through the list when lots of devices are connected. When a device disconnects, it is removed from the list. Items at the end of the list are those most recently connected.
+
+> [!IMPORTANT]
+> For round trip times (RTTs), the largest delay component is the 500ms loop timing of the Coordinator that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 500ms or less. On loaded multiplayer servers, it can be more. ≤1000ms is green, ≤1500ms is yellow, and greater than that is red.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/d21b05a2-dc40-416d-86e4-39933a2725c0" />
 
