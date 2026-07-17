@@ -115,8 +115,12 @@ This tab is used to list device issues with the SCADA system. This includes miss
 - '**too many of this type**': too many of one device type is connected, such as two induction matrices or four turbines in one unit
   - This condition currently only exists in logging and will not show up on this panel page.
   - _Generally fix this by making sure you only have one any unique facility devices or no more than the maximum of cooling related devices, across all your RTU Gateways._
-- `MISMATCH`/'**mismatch**': a device is not expected for the current supervisor configuration
-  - This is currently only possible if you try to connect unit SNAs while set for Combined Facility Waste, or trying to connect facility SNAs while not set for that.
+- `MISMATCH`/'**mismatch**': a device is not expected for the current Supervisor configuration
+  - This will occur in scenarios such as:
+    - try to connect unit SNAs while set for Combined Facility Waste
+    - try to connect facility SNAs while not set for Combined Facility Waste
+    - try to connect a unit dynamic tank when the unit isn't configured for a tank
+    - etc.
   - _This can be fixed by setting your SNAs to the correct assignment based on your Supervisor's Combined Facility Waste selection._
 
 After this key phrase, you will see a descriptor for what is connected, such as "the facility's induction matrix", "the facility's #2 dynamic tank", or "unit 1's #3 turbine". This should help identify which RTU Gateway the issue might be on. You can check the Supervisor's `log.txt` file for more details.
