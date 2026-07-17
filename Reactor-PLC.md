@@ -28,6 +28,9 @@ Documentation for the setup/configurator of Reactor PLCs can be found on the pag
 
 ## Front Panel
 
+> [!NOTE]
+> You can put the front panel on a monitor by following [these instructions](Monitor-Front-Panel).
+
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
