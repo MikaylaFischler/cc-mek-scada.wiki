@@ -121,7 +121,7 @@ This tab is used to list device issues with the SCADA system. This includes miss
     - try to connect facility SNAs while not set for Combined Facility Waste
     - try to connect a unit dynamic tank when the unit isn't configured for a tank
     - etc.
-  - _This can be fixed by setting your SNAs to the correct assignment based on your Supervisor's Combined Facility Waste selection._
+  - _This can be fixed by ensuring your RTU configurations and connections match the selections you made in the Supervisor configurator._
 
 After this key phrase, you will see a descriptor for what is connected, such as "the facility's induction matrix", "the facility's #2 dynamic tank", or "unit 1's #3 turbine". This should help identify which RTU Gateway the issue might be on. You can check the Supervisor's `log.txt` file for more details.
 
