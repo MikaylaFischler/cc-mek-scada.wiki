@@ -40,7 +40,7 @@ Documentation for the setup/configurator of the Supervisor be found on the page 
 
 The Supervisor front panel utilizes a tabbed display due to the large amount of devices that connect to the Supervisor.
 
-> [!NOTE]
+> [!IMPORTANT]
 > For round trip times (RTTs), the largest delay component is the 150ms loop timing of the Supervisor that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 150ms or less. On loaded multiplayer servers, it can be more. ≤300ms is green, ≤500ms is yellow, and greater than that is red.
 
 ### SVR Tab
