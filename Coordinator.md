@@ -23,10 +23,13 @@ Documentation for the setup/configurator of the Coordinator be found on the page
 
 ## Front Panel
 
+> [!NOTE]
+> You can put the front panel on a monitor by following [these instructions](Monitor-Front-Panel).
+
 > [!TIP]
 > The indicator lights on front panels make use of red vs yellow vs green. If you have a colorblindness, please set that when configuring your device. Details on this can be found [here](Color-Accessibility). Note that any green indicator light will be blue in any colorblind mode.
 
-> [!NOTE]
+> [!IMPORTANT]
 > For round trip times (RTTs), the largest delay component is the 500ms loop timing of the Coordinator that determines the update rate of handling incoming packets. Depending on when exactly pings happen, this should be just around 500ms or less. On loaded multiplayer servers, it can be more. ≤1000ms is green, ≤1500ms is yellow, and greater than that is red.
 
 ### CRD Tab
