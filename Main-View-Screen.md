@@ -117,6 +117,8 @@ The second option is "Low Charge SPS". This will allow anti-matter production (u
 
 ## Energy Storage System (ESS)
 
+Depending on the Energy Storage System (ESS) you selected in the Supervisor configurator, one of the following ESS information blocks will be shown at the bottom right of the main view screen.
+
 ### Induction Matrix
 
 > [!TIP]
