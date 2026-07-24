@@ -16,8 +16,11 @@
    2. [Indicators](#indicators)
 5. [Energy Storage System](#energy-storage-system-ess)
    1. [Induction Matrix](#induction-matrix)
-      1. [Induction Matrix Status Tags](#induction-matrix-status-tags)
-      1. [Indicators](#induction-matrix-indicators)
+      1. [Induction Matrix Status Tags](#induction-matrix-status-tags-common-ess)
+      2. [Induction Matrix Indicators](#induction-matrix-indicators)
+   2. [Energy Core](#energy-core)
+      1. [Energy Core Status Tags](#energy-core-status-tags-common-ess)
+      2. [Energy Core Indicators](#energy-core-indicators)
 
 ## Title Bar
 
