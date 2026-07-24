@@ -115,7 +115,9 @@ The second option is "Low Charge SPS". This will allow anti-matter production (u
 * **Fallback Active**: [white] Plutonium fallback is active, production has been switched temporarily to plutonium due to the solar neutron activators not being able to keep up with waste production
 * **SPS Disabled LC**: [yellow] The SPS has been disabled (switching off of anti-matter) due to the induction matrix having low charge
 
-## Induction Matrix
+## Energy Storage System (ESS)
+
+### Induction Matrix
 
 > [!TIP]
 > You can customize the energy display to be in FE, RF, or J.
@@ -126,17 +128,40 @@ Most fields here are self-explanatory by their labels. Averages are placed below
 
 Three fill bars are used in this block. The tall wide vertical bar is energy/charge, the 'I' bar is input rate utilization, and the 'O' bar is output rate utilization.
 
-### Induction Matrix Status Tags
+#### Induction Matrix Status Tags (Common ESS)
 
 * OFF-LINE (yellow) → matrix disconnected
 * NOT FORMED (orange) → matrix not formed
 * RTU FAULT (orange) → PPM fault
 * ONLINE (green) → matrix connected, charge OK
-* LOW CHARGE (yellow) → charge level low (≤ 1%)
-* HIGH CHARGE (red) → charge level high (≥ 99%)
+* LOW CHARGE (yellow) → matrix connected, charge level low (< 5%)
+* HIGH CHARGE (red) → matrix connected, charge level high (> 95%)
 
-### Indicators
+#### Indicators
 
 * **Charging**: [white] The energy level in the induction matrix is increasing
 * **Discharging**: [white] The energy level in the induction matrix is decreasing
 * **Max I/O Rate**: [yellow] The input and/or output energy transfer limit is being reached. You may want to add additional induction matrix providers if you need a higher transfer rate
+
+### Energy Core
+
+> [!TIP]
+> You can customize the energy display to be in FE, RF, or J.
+
+Most fields here are self-explanatory by their labels. Averages are placed below the field for which the average represents ("Average" below "Energy" is average energy).
+
+One fill bar is used in this block, unlike with an induction matrix, which is the tall wide vertical bar for energy/charge.
+
+#### Energy Core Status Tags (Common ESS)
+
+* OFF-LINE (yellow) → energy core disconnected
+* NOT FORMED (orange) → energy core likely not activated
+* RTU FAULT (orange) → PPM fault
+* ONLINE (green) → energy core connected, charge OK
+* LOW CHARGE (yellow) → energy core connected, charge level low (< 5%)
+* HIGH CHARGE (red) → energy core connected, charge level high (> 95%)
+
+#### Indicators
+
+* **Charging**: [white] The energy level in the energy core is increasing
+* **Discharging**: [white] The energy level in the energy core is decreasing
