@@ -14,8 +14,10 @@
 4. [Facility Waste Production](#facility-waste-production)
    1. [Waste Status Tags](#waste-status-tags)
    2. [Indicators](#indicators)
-5. [Induction Matrix](#induction-matrix)
-   1. [Induction Matrix Status Tags](#induction-matrix-status-tags)
+5. [Energy Storage System](#energy-storage-system-ess)
+   1. [Induction Matrix](#induction-matrix)
+      1. [Induction Matrix Status Tags](#induction-matrix-status-tags)
+      1. [Indicators](#induction-matrix-indicators)
 
 ## Title Bar
 
@@ -139,7 +141,7 @@ Three fill bars are used in this block. The tall wide vertical bar is energy/cha
 * LOW CHARGE (yellow) → matrix connected, charge level low (< 5%)
 * HIGH CHARGE (red) → matrix connected, charge level high (> 95%)
 
-#### Indicators
+#### Induction Matrix Indicators
 
 * **Charging**: [white] The energy level in the induction matrix is increasing
 * **Discharging**: [white] The energy level in the induction matrix is decreasing
@@ -163,7 +165,7 @@ One fill bar is used in this block, unlike with an induction matrix, which is th
 * LOW CHARGE (yellow) → energy core connected, charge level low (< 5%)
 * HIGH CHARGE (red) → energy core connected, charge level high (> 95%)
 
-#### Indicators
+#### Energy Core Indicators
 
 * **Charging**: [white] The energy level in the energy core is increasing
 * **Discharging**: [white] The energy level in the energy core is decreasing
