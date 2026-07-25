@@ -79,7 +79,7 @@ This display dynamically scales based on the number of boilers and turbines. The
 
 ## Facility and Process Control
 
-<img width="324" alt="image" src="https://github.com/user-attachments/assets/02d4810f-c7fb-463a-b1f0-aa85ed57327b" />
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/10f51097-bea5-4390-864a-e22eebaf757c" />
 
 Facility level SCRAM and alarm ACK (ack all alarms for all units) are to the left of the process controls, above the [facility annunciator](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Annunciator-Panels#facility-annunciator-panel). Facility radiation is displayed below, and the count of all connected RTUs is displayed next to that.
 
