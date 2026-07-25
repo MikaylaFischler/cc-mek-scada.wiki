@@ -24,6 +24,7 @@ General Tips:
       1. [Extended Idling](#extended-idling)
       1. [Polonium Statistics](#polonium-statistics)
       1. [Combined Facility Waste](#combined-facility-waste)
+      1. [Energy Storage System](#energy-storage-system)
    1. [Mekanism Configuration](#mekanism-configuration)
    1. [Network Configuration](#network-configuration)
    1. [Logging Configuration](#logging-configuration)
