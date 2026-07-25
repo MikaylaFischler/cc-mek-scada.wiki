@@ -165,6 +165,12 @@ The recommended setup includes waste processing per unit (centrifuges, SNAs, PRC
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/874b88e9-9539-4bf0-b2e8-f13f8652876f" />
 
+#### Energy Storage System
+
+This system currently supports two options for an energy storage system (ESS). Select the one you are using here.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/eaa9e6bd-dff2-4a57-baa5-2dad081531f7" />
+
 ### Mekanism Configuration
 
 This system performs calculations based on assumed configuration of your Mekanism mod. If you are using a pack that changed the settings from the default, or you or your pack creator changed them, you need to tell the Supervisor a subset of the configurations for it to perform as intended.
