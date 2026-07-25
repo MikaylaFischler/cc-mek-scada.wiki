@@ -129,7 +129,7 @@ Depending on the Energy Storage System (ESS) you selected in the Supervisor conf
 > [!TIP]
 > You can customize the energy display to be in FE, RF, or J.
 
-<img width="333" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/51063fb5-2a82-4689-9309-aec5136a4da6">
+<img width="350" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/51063fb5-2a82-4689-9309-aec5136a4da6">
 
 Most fields here are self-explanatory by their labels. Averages are placed below the field for which the average represents ("Average" below "Energy" is average energy). "Max I/O" is the maximum input/output rate available based on the induction matrix providers you have.
 
@@ -154,6 +154,8 @@ Three fill bars are used in this block. The tall wide vertical bar is energy/cha
 
 > [!TIP]
 > You can customize the energy display to be in FE, RF, or J.
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/286050fe-8750-4d55-b9a5-4031dd11dc58" />
 
 Most fields here are self-explanatory by their labels. Averages are placed below the field for which the average represents ("Average" below "Energy" is average energy).
 
