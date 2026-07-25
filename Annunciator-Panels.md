@@ -16,19 +16,19 @@
 
 ## Facility Annunciator Panel
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/2dbaeafc-bd79-44b1-aea7-bd6673af4e85" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c89cfc36-245c-4805-a7bc-38c52e13f271" />
 
 * **Unit Systems Online**: [green] All unit systems (reactors, boilers, and turbines) are connected
 * **Radiation Monitor**: [green] At least one facility radiation monitor is connected
-* **Induction Matrix**: [green] The induction matrix is connected
+* **Energy Storage System**: [green] The induction matrix or energy core is connected
 * **SPS Connected**: [green] The supercritical phase shifter is connected
 * **Configured Units Ready**: [green] All units configured for auto control are ready for auto control
 * **Process Active**: [green] Automatic process control is active
 * **Process Ramping**: [white, 4Hz] Automatic process control is performing an initial ramp-up of the reactors for later PID control (generation and charge mode)
 * **Min/Max Burn Rate**: [yellow] Auto control has either commanded 0 mB/t or the maximum total burn rate available
 * **Automatic SCRAM**: [red, 4Hz] Process control triggered an automatic SCRAM of all assigned units
-* **Matrix Disconnected**: [red, 2Hz] Automatic SCRAM occurred due to loss of induction matrix connection
-* **Matrix Charge High**: [red, 2Hz] Automatic SCRAM occurred due to induction matrix charge exceeding acceptable limit
+* **ESS Hardware Fault**: [red, 2Hz] Automatic SCRAM occurred due to loss of induction matrix or energy core connection (or unformed/suspected not activated)
+* **ESS Charge High**: [red, 2Hz] Automatic SCRAM occurred due to induction matrix or energy core charge exceeding acceptable limit
 * **Unit Critical Alarm**: [red, 4Hz] Automatic SCRAM occurred due to critical level unit alarm(s)
 * **Facility Radiation High**: [red, 4Hz] Automatic SCRAM occurred due to high facility radiation levels
 * **Gen. Control Fault**: [red, 2Hz] Automatic SCRAM occurred due to assigned units being degraded/no longer ready during generation mode, _**the system will automatically resume**_ (starting with initial ramp) once the problem is resolved 
