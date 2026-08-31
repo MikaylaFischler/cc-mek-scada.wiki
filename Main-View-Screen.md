@@ -159,7 +159,7 @@ Three fill bars are used in this block. The tall wide vertical bar is energy/cha
 
 Most fields here are self-explanatory by their labels. Averages are placed below the field for which the average represents ("Average" below "Energy" is average energy).
 
-One fill bar is used in this block, unlike with an induction matrix, which is the tall wide vertical bar for energy/charge.
+Only one fill bar is used in this block; the tall wide vertical bar for energy/charge.
 
 #### Energy Core Status Tags (Common ESS)
 
