@@ -34,6 +34,7 @@
    1. [System Views](System-Views)
       1. [Main View Screen](Main-View-Screen)
       1. [Valve & Flow Screen](Valve-and-Flow-Screen)
+         1. [Flow Detail Views](Flow-Detail-Views)
       1. [Unit View Screens](Unit-View-Screens)
    1. [Operating Procedure](Operating-Procedure)
    1. [Status Messages](Status-Messages)
