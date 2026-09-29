@@ -6,6 +6,9 @@ The redstone outputs used for waste routing are as follows: `U_WASTE_PU` (waste 
 
 If you are using Combined Facility Waste, these will instead be the outputs `F_WASTE_PU`, `F_WASTE_PU`, `F_WASTE_AM`, and `F_WASTE_POPL`.
 
+> [!IMPORTANT]
+> Using Combined Facility Waste reduces the functionality of this system as individual units can no longer be managed based on their waste production and processing states, and it also prevents you from being able to set multiple waste products manually for parallel production. Generally you should be using unit waste unless you already are using **multiple** units (single unit facilities should not be configured for this) in a single waste processing system and do not want to change your in-world setup.
+
 ## Setup and Operation
 
 ### Valve Requirements
