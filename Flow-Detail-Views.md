@@ -18,12 +18,12 @@ If enabled in configuration, a button window switcher control will be shown in t
 
 ## Reactor Detail View
 
-<img width="850" alt="image" src="https://github.com/user-attachments/assets/6e5debdb-7e08-43dc-b23f-d55eaa2b72cf" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/6e5debdb-7e08-43dc-b23f-d55eaa2b72cf" />
 
 ## Boiler Detail View
 
-<img width="850" alt="image" src="https://github.com/user-attachments/assets/915e4dc1-7022-45e8-9ac0-b01a0195091e" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/915e4dc1-7022-45e8-9ac0-b01a0195091e" />
 
 ## Turbine Detail View
 
-<img width="1639" height="1336" alt="image" src="https://github.com/user-attachments/assets/a7b1ec32-c8aa-411c-abf6-45938e895c19" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/a7b1ec32-c8aa-411c-abf6-45938e895c19" />
