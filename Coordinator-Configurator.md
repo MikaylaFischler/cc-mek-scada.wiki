@@ -141,7 +141,7 @@ On this page you can choose between various UI format preferences. You can custo
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/84d05548-f1f8-4223-a9eb-e6a5c91fbe37" />
 
-The flow monitor includes optional detailed pop-up window views for reactors, boilers, and turbines. Enabling these may negatively impact performance.
+The flow monitor includes optional detailed pop-up window views for reactors, boilers, and turbines. Enabling these may negatively impact performance. This may increase flow monitor height requirements, which will be computed for you and shown later in the Monitor Configuration section.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/75fd1603-2922-4390-ae83-d908806e90f0" />
 
