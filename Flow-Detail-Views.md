@@ -16,4 +16,6 @@ Clicking any of the below blocks after this feature is enabled in the Coordinato
 
 ## Boiler Detail View
 
+<img width="850" alt="image" src="https://github.com/user-attachments/assets/915e4dc1-7022-45e8-9ac0-b01a0195091e" />
+
 ## Turbine Detail View
