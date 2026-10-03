@@ -12,7 +12,7 @@ Clicking any of the below blocks after this feature is enabled in the Coordinato
 
 ## Reactor Detail View
 
-<img width="750" alt="image" src="https://github.com/user-attachments/assets/c9ec6d24-d778-4117-92d8-9a5f5f8201e3" />
+<img width="850" alt="image" src="https://github.com/user-attachments/assets/c9ec6d24-d778-4117-92d8-9a5f5f8201e3" />
 
 ## Boiler Detail View
 
