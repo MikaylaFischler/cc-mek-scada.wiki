@@ -80,7 +80,7 @@ This option will walk you through configuring the Coordinator. Fields will be pr
 
 You can configure a wired and/or wireless modem for networking. If you select both, you can chose if the wireless modem should be preferred, otherwise the wired one will be. The preferred interface is the connection that will be maintained when available, only using the other when it is not. Wireless networking is required for Pocket support.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/35950b70-5bbb-4dfc-b57f-34e9a8ad99b3" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/126d9b45-a5c9-484c-8f59-9260ae477c53" />
 
 > [!WARNING]
 > Do not select a wired modem connected to anything except a communications network. If you share peripherals across multiple devices, you may incorrectly configure the same peripheral for multiple devices.
@@ -89,11 +89,11 @@ If you chose both wired and wireless, you can select preference on the next page
 
 You may also chose to enable Pocket computer access, which will allow any Pocket computer connecting to the network to view information and change the system state (start/stop, edit setpoints, etc).
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/ca410320-b784-4989-938e-ce5b559bb827" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/da9d55e8-014d-4b4a-91e8-e817bdcba1d6" />
 
 If you selected wired networking only, that is automatically the preference and Pocket access is not possible.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/d5f1591c-667b-43dc-aad8-b0896ebb3271" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2c11cb47-bb79-43cf-b027-4be59d08b7bb" />
 
 You will need to provide channel information next. These are the channels you have chosen per [this page](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Networking), or they may be the defaults. Defaults are perfectly fine on single player, though not recommended on multiplayer if any other people may be using this project.
 
@@ -140,6 +140,14 @@ If you skip the connection, you'll need to manually enter the number of reactor 
 On this page you can choose between various UI format preferences. You can customize the clock format used on the main and flow monitors, the temperature and energy scales, and the color of plutonium and polonium pellet representations. The pellet colors changed after Mekanism 10.4+, so the waste coloring can be selected to match that.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/84d05548-f1f8-4223-a9eb-e6a5c91fbe37" />
+
+The flow monitor includes optional detailed pop-up window views for reactors, boilers, and turbines. Enabling these may negatively impact performance.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/75fd1603-2922-4390-ae83-d908806e90f0" />
+
+Lastly for the UI, you can disable the splash screens shown at startup. It's recommended to keep these on, but if you want to see the GUI elements render and the main view screen's log outputs, you can disable this.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/748dd07b-b45a-46d8-8af7-5e3199fc6020" />
 
 ### Monitor Configuration
 
