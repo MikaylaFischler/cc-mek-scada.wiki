@@ -62,6 +62,8 @@ The cooling loop display is reminiscent of the main unit overview on the main vi
 
 To assist in indicating the direction of flow, the blocks in the cooling loop contain arrow markings where pipes originate to indicate flow direction.
 
+These blocks can be clicked on to open the [Flow Detail Views](Flow-Detail-Views) if enabled in the configurator.
+
 #### Water / Steam Loop
 
 <img width="779" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/bfdc91dd-4190-4997-87f6-fa200d949017">
