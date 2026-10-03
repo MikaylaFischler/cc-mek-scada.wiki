@@ -3,7 +3,7 @@
 ## Table of Contents
 
 1. [Detail View Overview](#detail-view-overview)
-  1. [Switcher Control](#switcher-control)
+   1. [Switcher Control](#switcher-control)
 2. [Reactor Detail View](#reactor-detail-view)
 3. [Boiler Detail View](#boiler-detail-view)
 4. [Turbine Detail View](#turbine-detail-view)
