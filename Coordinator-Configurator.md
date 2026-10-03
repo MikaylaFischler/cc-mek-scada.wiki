@@ -135,6 +135,12 @@ If you skip the connection, you'll need to manually enter the number of reactor 
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/2ddc2714-bdac-42b1-ada9-d3a27994e959">
 
+### Coordinator UI Configuration
+
+On this page you can choose between various UI format preferences. You can customize the clock format used on the main and flow monitors, the temperature and energy scales, and the color of plutonium and polonium pellet representations. The pellet colors changed after Mekanism 10.4+, so the waste coloring can be selected to match that.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/84d05548-f1f8-4223-a9eb-e6a5c91fbe37" />
+
 ### Monitor Configuration
 
 #### Monitor Requirements
@@ -190,12 +196,6 @@ Assigning Unit 4 and hitting next will then allow me to continue on with configu
 Here you can adjust the volume of the speaker used to play alarms. It is recommended to leave this at 1, which is the default.
 
 <img width="500" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9f4fe3b4-6cd8-45c2-86be-f57dd5dc1276">
-
-### Coordinator UI Configuration
-
-On this page you can choose between various UI format preferences. You can customize the clock format used on the main and flow monitors, the temperature and energy scales, and the color of plutonium and polonium pellet representations. The pellet colors changed after Mekanism 10.4+, so the waste coloring can be selected to match that.
-
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/84d05548-f1f8-4223-a9eb-e6a5c91fbe37" />
 
 ### Logging Configuration
 
