@@ -1,5 +1,15 @@
 # Flow Monitor Detail Windows
 
+## Table of Contents
+
+1. [Detail View Overview](#detail-view-overview)
+  1. [Switcher Control](#switcher-control)
+2. [Reactor Detail View](#reactor-detail-view)
+3. [Boiler Detail View](#boiler-detail-view)
+4. [Turbine Detail View](#turbine-detail-view)
+
+## Detail View Overview
+
 If enabled in the Coordinator UI configuration, Reactor, Boiler, and Turbine blocks on the flow monitor can be expanded into windows with full detail views of those components.
 
 All boilers for a unit and all turbines for a unit are displayed together when you open boilers or turbines, so this can increase monitor height requirements if you have more than one boiler or turbine even if you only have one or two units.
@@ -10,7 +20,7 @@ Clicking any of the below blocks after this feature is enabled in the Coordinato
 <img width="150" alt="image" src="https://github.com/user-attachments/assets/f7c81c50-c839-4b11-8621-4a509a6026cb" />
 <img width="150" alt="image" src="https://github.com/user-attachments/assets/098ef4d1-2efd-47a2-bbf4-8b23119cf698" />
 
-## Switcher Control
+### Switcher Control
 
 If enabled in configuration, a button window switcher control will be shown in the bottom right to help switch windows if you can't reach the whole screen.
 
