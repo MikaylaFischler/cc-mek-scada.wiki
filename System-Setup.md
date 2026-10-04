@@ -161,12 +161,12 @@ Due to the size of the applications, a single file installation program is avail
 
 `ccmsi`, `ccmsi help`, or an invalid command will display this following help information.
 
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/0437c193-c1ab-40a8-87f2-4dd88dc3236f" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/0b353940-463f-49dd-8f6a-3fbc5638eab1" />
 
 Note that the tag/branch should generally be left alone as `main` provides the latest stable release. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Note that running development code has a higher risk of encountering bugs or incomplete features.
 
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/26343b9d-5b7b-4f24-a55e-0ccfdb557fd9" />
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/0f9b1d82-ea53-4367-b658-8db448d5d60a" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/4e0443d7-d746-4d7c-9023-48a1cee85735" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/1275c70d-d257-444b-a67f-522199c526e2" />
 
 ### Storage Requirements
 
