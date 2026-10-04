@@ -267,9 +267,9 @@ The Reactor PLC is configured with a [GUI configurator tool](https://github.com/
 
 RTU Gateway computers can connect to many different peripherals. Your machines can be split across multiple RTU Gateways or just one if you don't have too many. Shown below are the different peripherals that can be connected. You can connect more than one of each to an RTU Gateway, as you'll assign them all (except speakers) in the configuration.
 
-Additionally, redstone can be put on any side of the computer (bundled and not bundled) or via a redstone relay.
+Additionally, redstone can be placed on any side of the computer (bundled and not bundled) or connected via a redstone relay.
 
-<img width="830" alt="image" src="https://github.com/user-attachments/assets/5540e2a1-4f44-4ed1-9630-8f00b8095afe" />
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/149bf6f2-8713-4ac4-ba68-5443c456e7e2" />
 
 For details on setting up waste control, see [this page](Waste-Setup#valve-setup)!
 
