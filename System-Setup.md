@@ -259,7 +259,7 @@ Any peripheral touching a computer can be on any side. Diagrams below show certa
 
 The Reactor PLC computer requires a minimum of two peripherals, a communications modem and a Fission Reactor Logic Adapter (NOT a Fission Reactor Port).
 
-<img width="830" alt="image" src="https://github.com/user-attachments/assets/a618e0bb-ba8f-4bcf-b51d-623c0e537eb6" />
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/eee5fcee-2fb4-4f2b-8661-7a901945a6ba" />
 
 The Reactor PLC is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Reactor-PLC-Configurator). This can be accessed by running `configure` on a Reactor PLC.
 
@@ -279,7 +279,7 @@ The RTU Gateway is configured with a [GUI configurator tool](https://github.com/
 
 The Supervisor computer requires at least one peripheral, a communications modem. This can be attached on any side. No other peripheral connections are required.
 
-<img width="830" alt="image" src="https://github.com/user-attachments/assets/5304359f-817e-4717-bc06-9183e80289eb" />
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/ec6ff8ae-3d83-4be9-8193-a8f6c426cf87" />
 
 The Supervisor is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Supervisor-Configurator). This can be accessed by running `configure` on the Supervisor.
 
@@ -289,7 +289,7 @@ Additional context on facility dynamic tank configuration can be found on that c
 
 The Coordinator requires one main display, one flow monitor display, and one unit display per reactor unit in your system, per this earlier [section](#Coordinator-Displays). It also needs one speaker and at least one communications modem.
 
-<img width="830" alt="image" src="https://github.com/user-attachments/assets/0feff93f-02b0-4b70-a2e1-469b5a14d3f5" />
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/387e9911-09a2-4e1d-b2b2-6347bdbc84a6" />
 
 The Coordinator is configured with a [GUI configurator tool](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Coordinator-Configurator). This can be accessed by running `configure` on the Coordinator.
 
