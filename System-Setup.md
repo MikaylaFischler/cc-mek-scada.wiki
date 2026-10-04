@@ -108,7 +108,12 @@ If there is a problem with one or more required/configured monitors, the [Coordi
 
 #### Monitor Sizing
 
-The below tables is provided to help you determine the heights of your main and flow monitors. These monitors are always 8 blocks wide, but have a variable minimum height.
+The below tables are provided to help you determine the heights of your main and flow monitors. These monitors are always 8 blocks wide, but have a variable minimum height.
+
+> [!TIP]
+> The required monitor dimensions are shown in the Coordinator configurator. The Flow monitor can deviate from the table on this Wiki page due to how variable the sizing can be.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/904777bf-1664-4b30-954c-69ff4edb61bb" />
 
 ##### Main Monitor
 
@@ -126,7 +131,7 @@ Terminology:
 
 ##### Flow Monitor
 
-This is a bit more variable if you use Combined Facility Waste instead of per-unit waste processing. If you have no dynamic tanks (or only one facility tank), the UI can compress down further in some cases.
+This is a bit more variable if you use Combined Facility Waste instead of per-unit waste processing. If you have no dynamic tanks (or only one facility tank), the UI can compress down further in some cases. Additionally, enabling Flow Detail Views may increase the height requirement. You should refer to the stated height requirement in the Coordinator configurator rather than purely relying on this page, as the math to calculate that isn't easy to summarize with a table.
 
 | Height | Total Units |
 | --- | --- |
