@@ -165,7 +165,7 @@ Due to the size of the applications, a single file installation program is avail
 
 Note that the tag/branch should generally be left alone as `main` provides the latest stable release. If you want specific tagged releases or to use the `devel` development branch, then you would specify that in the command. Note that running development code has a higher risk of encountering bugs or incomplete features.
 
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/4e0443d7-d746-4d7c-9023-48a1cee85735" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/10e1fd7c-d527-4574-a8b9-8ebb323e9514" />
 <img width="450" alt="image" src="https://github.com/user-attachments/assets/1275c70d-d257-444b-a67f-522199c526e2" />
 
 ### Storage Requirements
