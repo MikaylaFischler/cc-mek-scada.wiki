@@ -319,7 +319,7 @@ The Supervisor will list out all the connections in scroll boxes or static lists
 
 The Coordinator shows a `dmesg`-esque output on its main monitor (including a fun little spinning line as it attempts to connect to the Supervisor).
 
-<img width="830" alt="image" src="https://github.com/user-attachments/assets/fdae8940-ff72-4542-80a7-543238b8cf2d" />
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/ec14eb13-7291-4919-b726-23a7ef1df5b2" />
 
 Once everything's booted and connected, you should be ready to go!
 
