@@ -271,7 +271,7 @@ This app is effectively a portable in-game copy of the Wiki, though some section
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/eb5efddc-2a27-4691-b73d-84dae562fda5" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/11b35a85-0bcf-427f-a11d-a42e41029cd4" />
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/3e6bb81c-aa04-4239-9790-7fbe1293aee3" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/4679a241-0e3d-426b-a9e3-17d5b209db98" />
 
 Within the Guide app, you can navigate through the sections and subsections or you can search for key words. You'll be able to find documentation for nearly everything, but if something is missing let me know!
 
