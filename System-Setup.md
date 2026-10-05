@@ -319,7 +319,7 @@ The Supervisor will list out all the connections in scroll boxes or static lists
 
 The Coordinator's screens will show the logo and status messages on the main monitor on startup.
 
-<img width="830" alt="image" src="https://github.com/user-attachments/assets/ec14eb13-7291-4919-b726-23a7ef1df5b2" />
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/33d5a521-ffc3-43da-ad3c-0661fd60bdd1" />
 
 If not configured to show the splash screen, the Coordinator shows a `dmesg`-esque output on its main monitor (including a fun little spinning line as it attempts to connect to the Supervisor).
 
