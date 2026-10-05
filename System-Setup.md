@@ -344,4 +344,8 @@ If a MODEM light is yellow, that means the Supervisor cannot be reached and you 
 
 If your Coordinator and Supervisor have different settings for how many reactor units you have, you'll see this. You need to make sure both numbers match in their respective configurations.
 
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/0719ba8c-b0ae-4bc0-a1a4-ceb0a4c1fae5" />
+
+Or without a splash screen, you'll see the following:
+
 <img width="830" alt="image" src="https://github.com/user-attachments/assets/8ad3fc1a-a7a5-4bf3-b375-23625437f2d3" />
