@@ -317,9 +317,13 @@ The Supervisor will list out all the connections in scroll boxes or static lists
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/4a93a064-7e27-4eda-ade3-5975358066d4" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/a2ecdf1c-9256-4b10-8f72-03b6a49b88dd" />
 
-The Coordinator shows a `dmesg`-esque output on its main monitor (including a fun little spinning line as it attempts to connect to the Supervisor).
+The Coordinator's screens will show the logo and status messages on the main monitor on startup.
 
 <img width="830" alt="image" src="https://github.com/user-attachments/assets/ec14eb13-7291-4919-b726-23a7ef1df5b2" />
+
+If not configured to show the splash screen, the Coordinator shows a `dmesg`-esque output on its main monitor (including a fun little spinning line as it attempts to connect to the Supervisor).
+
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/fdae8940-ff72-4542-80a7-543238b8cf2d" />
 
 Once everything's booted and connected, you should be ready to go!
 
