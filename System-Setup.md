@@ -180,6 +180,8 @@ If there is not enough space for a requested update, it will prompt for a mode t
 > [!WARNING]
 > Installation and updating will not delete your existing configurations. Uninstalling an application will delete them.
 
+The files downloaded by `ccmsi` are minified versions generated via GitHub Actions. This is discussed in the [README.md](https://github.com/MikaylaFischler/cc-mek-scada#installed-software). If you want to use the files manually from the repository, you will need to increase the ComputerCraft computer size limits above 1 MB (1.5MB to 2MB is currently sufficient) in CC-Tweaked's configuration file.
+
 ### Installation
 
 A command such as `ccmsi install reactor-plc` would install the respective application, which in that example is the Reactor PLC software.  Only one application can be installed at any one time.
