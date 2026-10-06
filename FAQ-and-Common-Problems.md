@@ -26,3 +26,24 @@ This is always caused by one of the following:
 There are specific cases as well (usually apply after things had been previously working, or some did connect):
 1. Reactor PLC's with the same reactor unit ID will not connect if another Reactor PLC with that ID is already connected. Make sure you only have one Reactor PLC configured per reactor.
 2. Devices with different communications protocol versions (can occur if not all devices are up-to-date) will not be able to talk to each other. Make sure all devices are up-to-date.
+
+### Why isn't my additional turbine/boiler showing up?
+
+If you didn't configure your Supervisor for that number of turbines/boilers, they won't show up on the main display. Adding peripherals you didn't initially configure the Supervisor to expect will nto make them appear. The Supervisor needs to know ahead of time what the facility setup is, including the number of units, turbines, boilers, dynamic tanks, and more.
+
+### My waste control isn't working.
+
+Multiple things can cause issues with waste management. Ensure all the redstone signals are configured correctly on the RTU Gateway (U_WASTE_ ports for normal mode, or F_WASTE_ ports **only** if you specifically enabled combined facility waste).
+
+You can check if the redstone signals are correct by using redstone lamps and trying different output modes (bundled or unbundled) on the RTU Gateway to find the source of the problem.
+
+Common causes include:
+- The RTU Gateway is not connected to the Supervisor.
+- The redstone or interface connector is placed on a different side than you configured.
+- You selected different bundled colors than you set in-world.
+- You picked F_WASTE when you should have used U_WASTE or vice versa (F_WASTE only when using Combined Facility Waste).
+- The pressurized tube was not right clicked with a Mekanism configurator tube to make it redstone sensitive.
+
+When using bundled redstone from Immersive Engineering:
+- Redstone Connectors must be set as output and with the correct color matching your configuration.
+- Redstone Interface Connectors must be used for the computer end of the connection. Placing a non-interface Redstone Connector on the computer won't transmit the bundled signals.
