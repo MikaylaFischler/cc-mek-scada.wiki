@@ -13,7 +13,7 @@ If you find anything confusing after reviewing the available material, or are ot
 For all setup, you should know how to [connect CC: Tweaked peripherals](https://tweaked.cc/module/peripheral.html). Placing wired modems on peripherals is not sufficient, you must also right click them. This will cause them to have a red border, indicating it is connected to the wired modem network.
 
 > [!IMPORTANT]
-> You should only connect devices via wired modems to computers that need those devices. Do not put everything on one network, as you'll likely end up with something going wrong.
+> You should only connect devices via wired modems to computers that need those devices. Do not put everything on the same cable, as something will very likely malfunction if you do that.
 
 > For example, Reactor PLCs control the first reactor they find, so if you have multiple reactors and reactor PLCs on a wired network, all PLCs may end up using the same single reactor. There will be a warning on the PLC if this is detected. The risk of this increases if you use wired communications between computer, so you should connect nothing except the SCADA computers on that wire.
 
