@@ -31,7 +31,10 @@ Below is an example with bundled control using the Immersive Engineering mod. Re
 
 <img width="710" alt="image" src="https://github.com/MikaylaFischler/cc-mek-scada/assets/2926271/9a6e9600-2be4-45df-a2c2-c8796c2ff84b">
 
-It is important with Immersive Engineering to place a Redstone Interface Connector on the computer and Redstone Connectors on the pipes. Redstone Connectors on a computer will not be able to transmit bundled signals.
+It is important with Immersive Engineering to place a Redstone Interface Connector on the computer and Redstone Connectors on the pipes. 
+
+> [!WARNING]
+> Normal Redstone Connectors on a computer will not be able to transmit bundled signals.
 
 Pipes are right clicked with a Mekanism Configurator to set them to be redstone sensitive, then an Immersive Engineering screwdriver is used to configure the colors of the connectors and set them as outputs (they default to inputs).
 
