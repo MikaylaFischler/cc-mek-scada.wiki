@@ -35,6 +35,8 @@ If you didn't configure your Supervisor for that number of turbines/boilers, the
 
 Multiple things can cause issues with waste management. Ensure all the redstone signals are configured correctly on the RTU Gateway (U_WASTE_ ports for normal mode, or F_WASTE_ ports **only** if you specifically enabled combined facility waste).
 
+If you haven't followed it already, here is the [Redstone Waste Setup Guide](Waste-Setup).
+
 You can check if the redstone signals are correct by using redstone lamps and trying different output modes (bundled or unbundled) on the RTU Gateway to find the source of the problem.
 
 Common causes include:
