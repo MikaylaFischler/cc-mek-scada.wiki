@@ -40,7 +40,7 @@ There are specific cases as well (usually apply after things had been previously
 
 ### My additional turbine/boiler isn't showing up.
 
-If you didn't configure your Supervisor for that number of turbines/boilers, they won't show up on the main display. Adding peripherals you didn't initially configure the Supervisor to expect will nto make them appear. The Supervisor needs to know ahead of time what the facility setup is, including the number of units, turbines, boilers, dynamic tanks, and more.
+If you didn't configure your Supervisor for that number of turbines/boilers, they won't show up on the main display. Adding peripherals you didn't initially configure the Supervisor to expect will not make them appear. The Supervisor needs to know ahead of time what the facility setup is, including the number of units, turbines, boilers, dynamic tanks, and more.
 
 ### My valves aren't working.
 
@@ -58,7 +58,6 @@ Common causes include:
 When using bundled redstone from Immersive Engineering:
 - Redstone Connectors must be set as output and with the correct color matching your configuration.
 - Redstone Interface Connectors must be used for the computer end of the connection. **Placing a non-interface Redstone Connector on the computer won't transmit the bundled signals.**
-
 
 ### My waste control isn't working.
 
