@@ -8,6 +8,37 @@ When you are unable to have HTTP enabled on a multiplayer server, you will need 
 
 ## Release Bundles
 
+### Compressed Installers (`cc-mek-scada` `v1.11.2`+)
+
+Attached to all [releases](https://github.com/MikaylaFischler/cc-mek-scada/releases) starting with `v1.1.18-beta` are a set of `.lua` files for off-line installation (for use when HTTP is disabled in the server/game's ComputerCraft configuration).
+
+> [!NOTE]
+> Since `v1.11.2`, these now contain compressed binary data at the end of the file in a comment, allowing for a single file install with a significantly reduced file size (from a 300KB common file plus up to a 500KB app file, down to a single <200KB file).
+
+You only need one per computer to install that particular app. Here is an example list of the released files for `v1.11.2`:
+* `coordinator_v1.11.2.lua`
+* `pocket_v1.11.2.lua`
+* `reactor-plc_v1.11.2.lua`
+* `rtu_v1.11.2.lua`
+* `supervisor_v1.11.2.lua`
+ 
+On each computer, you'll drag over the file matching the application you wish to install. Note that "drag over" means click and drag the file from your actual computer running the game into the game window itself onto the open terminal of the ComputerCraft computer you want to load it on to.
+
+Once transferred, you will run that file to trigger the install. Once that is completed, you'll find `ccmsim` (**cc**-**m**ek-**s**cada **i**nstallation **m**anager) as the substitute for the HTTP-dependent `ccmsi` application. It has fewer features due to having no network connectivity, but it still lets you manage your install.
+
+Supervisor **install** example for `v1.11.2`:
+1. Drag over `supervisor_v1.11.2.lua`
+1. Run `supervisor_v1.11.2.lua`
+
+Successive updates can be done by first executing `ccmsim update-rm` to delete the application but leave configurations. You would then repeat your initial process of dragging over the bundle file and running it. Doing it this way preserves your configuration.
+
+Supervisor **update** example for `v1.11.2`:
+1. `ccmsim update-rm`
+1. Drag over `supervisor_v1.11.2.lua`
+1. Run `supervisor_v1.11.2.lua`
+
+### Prior to `cc-mek-scada` `v1.11.2`
+
 Attached to all [releases](https://github.com/MikaylaFischler/cc-mek-scada/releases) starting with `v1.8.18-beta` are a set of large `.lua` files. Here is an example list of the released files for `v1.8.18-beta`:
 * `common_v1.8.18-beta.lua`
 * `coordinator_v1.8.18-beta.lua`
