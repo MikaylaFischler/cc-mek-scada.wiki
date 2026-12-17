@@ -24,7 +24,7 @@ You only need one per computer to install that particular app. Here is an exampl
  
 On each computer, you'll drag over the file matching the application you wish to install. Note that "drag over" means click and drag the file from your actual computer running the game into the game window itself onto the open terminal of the ComputerCraft computer you want to load it on to.
 
-Once transferred, you will run that file to trigger the install. Once that is completed, you'll find `ccmsim` (**cc**-**m**ek-**s**cada **i**nstallation **m**anager) as the substitute for the HTTP-dependent `ccmsi` application. It has fewer features due to having no network connectivity, but it still lets you manage your install.
+Once transferred, you will run that file to trigger the install. Once that is completed, you'll find `ccmsim` (**cc**-**m**ek-**s**cada **i**nstall **m**anager) as the substitute for the HTTP-dependent `ccmsi` application. It has fewer features due to having no network connectivity, but it still lets you manage your install.
 
 > [!TIP]
 > You don't have to type the whole file name, start typing the app, like `sup` for supervisor, and hit tab to autocomplete, then enter to run it if it correctly identified the `.lua` file.
