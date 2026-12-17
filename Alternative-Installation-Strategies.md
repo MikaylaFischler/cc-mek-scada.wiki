@@ -8,7 +8,7 @@ When you are unable to have HTTP enabled on a multiplayer server, you will need 
 
 ## Release Bundles
 
-### Compressed Installers (`cc-mek-scada` `v1.11.2`+)
+### Compressed Installers
 
 Attached to all [releases](https://github.com/MikaylaFischler/cc-mek-scada/releases) starting with `v1.1.18-beta` are a set of `.lua` files for off-line installation (for use when HTTP is disabled in the server/game's ComputerCraft configuration).
 
