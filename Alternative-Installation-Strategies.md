@@ -26,6 +26,9 @@ On each computer, you'll drag over the file matching the application you wish to
 
 Once transferred, you will run that file to trigger the install. Once that is completed, you'll find `ccmsim` (**cc**-**m**ek-**s**cada **i**nstallation **m**anager) as the substitute for the HTTP-dependent `ccmsi` application. It has fewer features due to having no network connectivity, but it still lets you manage your install.
 
+> [!TIP]
+> You don't have to type the whole file name, start typing the app, like `sup` for supervisor, and hit tab to autocomplete, then enter to run it if it correctly identified the `.lua` file.
+
 Supervisor **install** example for `v1.11.2`:
 1. Drag over `supervisor_v1.11.2.lua`
 1. Run `supervisor_v1.11.2.lua`
