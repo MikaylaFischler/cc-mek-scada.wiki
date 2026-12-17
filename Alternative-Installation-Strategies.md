@@ -10,7 +10,7 @@ When you are unable to have HTTP enabled on a multiplayer server, you will need 
 
 ### Compressed Installers
 
-Attached to all [releases](https://github.com/MikaylaFischler/cc-mek-scada/releases) starting with `v1.1.18-beta` are a set of `.lua` files for off-line installation (for use when HTTP is disabled in the server/game's ComputerCraft configuration).
+Attached to all [releases](https://github.com/MikaylaFischler/cc-mek-scada/releases) starting with `v1.11.2` are a set of `.lua` files for off-line installation (for use when HTTP is disabled in the server/game's ComputerCraft configuration).
 
 > [!NOTE]
 > Since `v1.11.2`, these now contain compressed binary data at the end of the file in a comment, allowing for a single file install with a significantly reduced file size (from a 300KB common file plus up to a 500KB app file, down to a single <200KB file).
